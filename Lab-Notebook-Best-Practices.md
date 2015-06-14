@@ -4,4 +4,10 @@ We have been using online lab notebooks since 2007 and the platforms and workflo
 ## Select an appropriate platform
 For most, Wordpress is recommended, specifically http://onsnetwork.org/.
 
-## ??
+## Make sure it is reproducible
+Document in a fashion where someone could replicate your work
+
+## Document daily
+A record of your work should be published the day of activity.
+
+## 
