@@ -10,4 +10,10 @@ Document in a fashion where someone could replicate your work
 ## Document daily
 A record of your work should be published the day of activity.
 
-## 
+## Maintain backup
+Have a copy of your notebook in another location. This could be done in several ways.
+- composing in text editor and hosting on GitHub
+- using IFTTT to post/save entries elsewhere
+- run script (ie wget) to archive contents
+
+
