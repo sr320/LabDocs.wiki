@@ -1,0 +1,7 @@
+We have been using online lab notebooks since 2007 and the platforms and workflows have certainly changed over the years. Below is a compendium of best practices based on our experience and the particular research we do. This is intended for those in our lab group. [Comments and suggestions are welcome](https://github.com/sr320/LabDocs/issues/new). 
+
+
+## Select an appropriate platform
+For most, Wordpress is recommended, specifically http://onsnetwork.org/.
+
+
