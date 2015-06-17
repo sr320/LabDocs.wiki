@@ -1,1 +1,1 @@
-[[link]]
+[[https://github.com/sr320/LabDocs/wiki/Common-Lab-Protocols]]
