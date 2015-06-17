@@ -10,7 +10,6 @@ Written 20160616 by Sam White.
 - Isopropanol/2-propanol (SOP)
 - 75% Ethanol made with 0.1% DEPC-treated H2O
 - 0.1% DEPC-treated H2O (SOP)
-- dry ice (SOP) or liquid nitrogen (SOP)
 - ice
 
 #####Personal Protective Equipment (PPE):
