@@ -25,7 +25,9 @@ Written 20160616 by Sam White.
 - Microfuge (capable of 12,000g)
 - Disposable mortar and "pestle" tubes ([Fisher: K7495200090](https://www.fishersci.com/shop/products/kimble-chase-kontes-pellet-pestle-disposable-pellet-pestle-100-microtubes-rnase-free-1-5ml/k7495200090?krypto=JJxJGZ1Bqeowj8y2IempqiF2Jn5UBXnAEOo%2FNY%2BICgo%3D&ddkey=http:Search))
 
-####Procedure (Total Time: ~ 1.5 - 2.5hrs)
+####Procedure
+#####Total Time: ~ 1.5 - 2.5hrs
+#####Cost/sample: ~ $1.50
 1. Read the manufacturer's [RNAzol RT protocol for Total RNA Isolation](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/MRC_RNAzol-RT-May-2014.pdf).
 2. Read <em>this</em> protocol.
 2. Verify sufficient quantities/availability of reagents/equipment.
