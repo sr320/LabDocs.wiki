@@ -55,6 +55,7 @@ Written 20160616 by Sam White.
 26. Removal residual ethanol.
 27. Immediately resuspend pellet in appropriate volume of 0.1% DEPC-H2O (volume is dependent upon pellet size, but 50uL is usually sufficient).
 28. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
+
 ***
 ###DNase RNA
 ####Standard Operating Protocol (SOP)
@@ -63,7 +64,7 @@ Written 20160616 by Sam White.
 
 ***
 #####Reagents:
-- Turbo DNA-free Kit ([Life Technologies: AM1907](http://www.lifetechnologies.com/order/catalog/product/AM1907?ICID=search-am1907)) - NOTE: This can be purchased at [UW Biochem Stores](http://128.95.12.98:88/stores/dataSearch.asp?to=search&cat=0)
+- Turbo DNA-free Kit ([Life Technologies: AM1907](http://www.lifetechnologies.com/order/catalog/product/AM1907?ICID=search-am1907)) - NOTE: This should be purchased at [UW Biochem Stores](http://128.95.12.98:88/stores/dataSearch.asp?to=search&cat=0)
 
 #####Personal Protective Equipment (PPE):
 - Gloves
