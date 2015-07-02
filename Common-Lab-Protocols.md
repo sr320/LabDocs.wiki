@@ -63,6 +63,7 @@ Written 20160616 by Sam White.
 
 #####Reagents:
 - Turbo DNA-free Kit ([Life Technologies: AM1907](http://www.lifetechnologies.com/order/catalog/product/AM1907?ICID=search-am1907)) - NOTE: This should be purchased at [UW Biochem Stores](http://128.95.12.98:88/stores/dataSearch.asp?to=search&cat=0)
+- DNase-free H2O (supplied in kit)
 
 #####Personal Protective Equipment (PPE):
 - Gloves
@@ -112,12 +113,12 @@ Written 20150702 by Sam White.
 - Gloves
 
 #####Equipment:
-- Pipettes (10 - 200uL)
+- Pipettes (10 - 1000uL)
 - Filtered pipette tips
 - 0.5mL snap-cap microfuge tubes ([Genesee: 22-178A](https://geneseesci.com/shop-online/product-details/923/?product=22-178A))
 - Sterile 1.7mL snap-cap microfuge tubes ([Genesee: 22-281S](https://geneseesci.com/shop-online/product-details/?product=22-281S))
-- Microfuge (capable of 10,000g)
 - Thermal cycler, water bath, or heating block capable of 37C OR 42C.
+- vortexer
 - ice
 
 ####Procedure
@@ -128,6 +129,8 @@ Written 20150702 by Sam White.
 1. Read the [manufacturer's protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Promega_MMLV_RT.pdf).
 2. Read <em>this</em> protocol.
 3. Verify sufficient quantities of reagents and samples before beginning.
+3. Wear clean gloves.
+3. Thaw all RNA and reagents on ice. Prepare all reactions on ice.
 3. Transfer 1ug of RNA to 0.5mL snap cap tubes or PCR plate. Adjust volumes of individual samples to 17.75uL with H2O.
 4. Add 0.25ug primer per 1ug of RNA in sample (= 0.5uL of Promega oligo dT Cat#C1101 in this example). Total volume (RNA + primers) should equal 18.25uL.
 5. Heat samples at 70C for 5 min in thermal cycler, heating block, or water bath.
@@ -142,10 +145,68 @@ Written 20150702 by Sam White.
 
     * 0.5 uL M-MLV RT per ug of RNA
 
-
 8. Mix well by flicking; do not vortex.
 9. Add 6.75uL of master mix to each reaction.
 10. Mix by pipetting; do not vortex.
 11. Incubate @ 42C for 1hr for oligo dT primers OR @ 37C for random primers.
 12. Heat inactivate @ 95C for 3 min.
 13. Spot spin and store @-20C.
+
+***
+###qPCR
+####Standard Operating Protocol (SOP)
+Written 20150702 by Sam White.
+
+#####Reagents:
+- SsoFast EvaGreen Supermix ([BioRad: 172-5203](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/BioRad_Sso_Fast_EvaGreen_Supermix.pdf))
+- Primer working stocks (10uM)
+- DNase-free H2O (NanoPure H2O)
+
+#####Personal Protective Equipment (PPE):
+- Gloves
+
+#####Equipment:
+- Pipettes (10 - 1000uL)
+- Filtered pipette tips
+- White PCR plates, non-skirted, low profile ([USA Scientific: 1402-9590](http://www.usascientific.com/non-skirted-96-well-PCR-plate-low-profile-white.aspx))
+- Optically clear strip caps ([USA Scientific: 1400-3800](http://www.usascientific.com/8-capstrip-0.2ml-tubes-flat-top.aspx))
+- Sterile 1.7mL snap-cap microfuge tubes ([Genesee: 22-281S](https://geneseesci.com/shop-online/product-details/?product=22-281S))
+- Real-time PCR machine
+- ice
+
+####Procedure
+#####Total Time: ~ 2.0 - 4.0hrs
+#####Cost/sample: ~ $0.42
+
+1. Read the [manufacturer's protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Promega_MMLV_RT.pdf).
+2. Read <em>this</em> protocol.
+3. Verify sufficient quantities of reagents and samples before beginning.
+4. Wear clean gloves.
+5. Prepare master mix. Be sure to make a master mix volume that will accommodate the following: all of your samples, two water (i.e. no template controls; NTC) samples, plus an extra 10% to accommodate pipetting errors. A single reaction is shown below:
+
+    |Component  |Volume(uL)    |Final Concentration    |
+    |----|----|----|
+    |2x SsoFast EvaGreen Supermix    |10    |1x    |
+    |Forward Primer (10uM)|0.5uL|0.2uM|
+    |Reverse Primer (10uM)|0.5uL|0.2uM|
+    |Water|Variable|Use to bring reaction volume up to 20uL (including template)|
+
+6. Distribute appropriate amount of master mix (volume of master mix + template = 20uL) to white PCR plate.
+7. Add template.
+8. Cap with optical PCR caps.
+9. Spin plate for 1min @ 3000g.
+10. Put plate in real-time PCR machine.
+11. Recommended cycling parameters (40 cycles) are listed below. They may need to be changed to accommodate your specific primers/samples. See manufacturer's protocol for recommendations.
+
+    Step 1 - 98C 2mins
+
+    Step 2 - 98C 5secs
+
+    Step 3 - 60C 5secs
+
+    Step 4 - Plate read
+
+    Step 5 - Got to Step 2 39 more times
+
+    Step 6 - Melt curve 65C - 95C, increment 0.5C, wait 2secs, plate read.
+***
