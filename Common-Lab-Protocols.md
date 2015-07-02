@@ -129,6 +129,8 @@ Written 20150702 by Sam White.
 
 2. Read <em>this</em> protocol.
 
+3. Verify sufficient quantities of reagents and samples before beginning.
+
 3. Transfer 1ug of RNA to 0.5mL snap cap tubes or PCR plate. Adjust volumes of individual samples to 17.75uL with H2O.
 
 4. Use 0.25ug primer per 1ug of RNA in sample (= 0.5uL of Promega oligo dT Cat#C1101 in this example). Total volume (RNA + primers) should equal 18.25uL.
