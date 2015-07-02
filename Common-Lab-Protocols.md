@@ -126,19 +126,12 @@ Written 20150702 by Sam White.
 <em>IMPORTANT: A single reaction volume = 25uL. The volume of RNA, primer(s) and M-MLV RT used in this protocol are <em>variable</em> and will be specific to your current experiment. The directions below apply to a reaction using 1ug of total RNA. You may need to make changes to accommodate your own conditions.</em>
 
 1. Read the [manufacturer's protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Promega_MMLV_RT.pdf).
-
 2. Read <em>this</em> protocol.
-
 3. Verify sufficient quantities of reagents and samples before beginning.
-
 3. Transfer 1ug of RNA to 0.5mL snap cap tubes or PCR plate. Adjust volumes of individual samples to 17.75uL with H2O.
-
-4. Use 0.25ug primer per 1ug of RNA in sample (= 0.5uL of Promega oligo dT Cat#C1101 in this example). Total volume (RNA + primers) should equal 18.25uL.
-
+4. Add 0.25ug primer per 1ug of RNA in sample (= 0.5uL of Promega oligo dT Cat#C1101 in this example). Total volume (RNA + primers) should equal 18.25uL.
 5. Heat samples at 70C for 5 min in thermal cycler, heating block, or water bath.
-
 6. Place samples on ice IMMEDIATELY.
-
 7. Make Master Mix:
 
     Per Reaction
@@ -151,13 +144,8 @@ Written 20150702 by Sam White.
 
 
 8. Mix well by flicking; do not vortex.
-
 9. Add 6.75uL of master mix to each reaction.
-
 10. Mix by pipetting; do not vortex.
-
 11. Incubate @ 42C for 1hr for oligo dT primers OR @ 37C for random primers.
-
 12. Heat inactivate @ 95C for 3 min.
-
 13. Spot spin and store @-20C.
