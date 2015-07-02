@@ -70,7 +70,7 @@ Written 20160616 by Sam White.
 - Gloves
 
 #####Equipment:
-- Pipettes (10 - 2000uL)
+- Pipettes (10 - 200uL)
 - Filtered pipette tips
 - 0.5mL snap-cap microfuge tubes ([Genesee: 22-178A](https://geneseesci.com/shop-online/product-details/923/?product=22-178A))
 - Sterile 1.7mL snap-cap microfuge tubes ([Genesee: 22-281S](https://geneseesci.com/shop-online/product-details/?product=22-281S))
@@ -99,3 +99,33 @@ Written 20160616 by Sam White.
 16. Place 0.5mL tube in an empty 1.7mL tube and centrifuge 10,000g for 1.5mins @ RT.
 17. Transfer supernatant to sterile 1.7mL tube. Do not transfer <em>any</em> inactivation reagent. If some is transferred, repeat steps 16 & 17.
 18. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
+
+***
+###Reverse Transcription
+####Standard Operating Protocol (SOP)
+Written 20150702 by Sam White.
+
+***
+#####Reagents:
+- M-MLV Reverse Transcriptase ([Promega: M1701](https://www.promega.com/products/pcr/rt-pcr/m_mlv-reverse-transcriptase/))
+- Primers (oligo dT: [Promega: C1101](https://www.promega.com/products/pcr/routine-pcr/oligonucleotides-and-primers_-cdna-synthesis-and-cloning/) OR random: [Promega: C1181](https://www.promega.com/products/pcr/routine-pcr/oligonucleotides-and-primers_-cdna-synthesis-and-cloning/))
+- 10mM dNTPs ([Promega: U1511](https://www.promega.com/products/pcr/routine-pcr/dntp-mix/))
+
+#####Personal Protective Equipment (PPE):
+- Gloves
+
+#####Equipment:
+- Pipettes (10 - 200uL)
+- Filtered pipette tips
+- 0.5mL snap-cap microfuge tubes ([Genesee: 22-178A](https://geneseesci.com/shop-online/product-details/923/?product=22-178A))
+- Sterile 1.7mL snap-cap microfuge tubes ([Genesee: 22-281S](https://geneseesci.com/shop-online/product-details/?product=22-281S))
+- Microfuge (capable of 10,000g)
+- Thermal cycler, water bath, or heating block capable of 37C OR 42C.
+- ice
+
+####Procedure
+#####Total Time: ~ 1.5 - 2.0hrs
+#####Cost/sample: ~ $1.50
+<em>IMPORTANT: A single reaction volume = 25uL. The volume of RNA, primer(s) and M-MLV RT used in this protocol are variable and will be specific to your current experiment. The directions below apply to a reaction using 1ug of total RNA. You may need to make changes to accommodate your own conditions.</em>
+1. Read the [manufacturer's protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Promega_MMLV_RT.pdf).
+2. 
