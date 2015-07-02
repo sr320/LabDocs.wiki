@@ -3,7 +3,6 @@
 ####Standard Operating Protocol (SOP)
 Written 20160616 by Sam White.
 
-***
 #####Reagents:
 - RNAzol RT ([MRC: RN 190](http://mrcgene.com/rna-isolation/rnazol-rt) (SOP)
 - Isopropanol/2-propanol (SOP)
@@ -62,7 +61,6 @@ Written 20160616 by Sam White.
 Written 20160616 by Sam White.
 
 
-***
 #####Reagents:
 - Turbo DNA-free Kit ([Life Technologies: AM1907](http://www.lifetechnologies.com/order/catalog/product/AM1907?ICID=search-am1907)) - NOTE: This should be purchased at [UW Biochem Stores](http://128.95.12.98:88/stores/dataSearch.asp?to=search&cat=0)
 
@@ -105,7 +103,6 @@ Written 20160616 by Sam White.
 ####Standard Operating Protocol (SOP)
 Written 20150702 by Sam White.
 
-***
 #####Reagents:
 - M-MLV Reverse Transcriptase ([Promega: M1701](https://www.promega.com/products/pcr/rt-pcr/m_mlv-reverse-transcriptase/))
 - Primers (oligo dT: [Promega: C1101](https://www.promega.com/products/pcr/routine-pcr/oligonucleotides-and-primers_-cdna-synthesis-and-cloning/) OR random: [Promega: C1181](https://www.promega.com/products/pcr/routine-pcr/oligonucleotides-and-primers_-cdna-synthesis-and-cloning/))
