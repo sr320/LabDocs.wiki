@@ -41,15 +41,15 @@ Written 20160616 by Sam White.
 13. Vortex 15s.
 14. Incubate at room temperature (RT) for 15mins.
 15. Centrifuge 12,000g for 15mins @ RT.
-16. Transfer aqueous phase (top layer) to sterile 1.7mL snap-cap tube. (Discard remaining liquid in RNAzol RT Hazardous Waste container in fume hood. Leave old tube open in fume hood over night and then discard in regular trash.)
+16. Transfer 750uL of supernatant (do not disturb pellet) to sterile 1.7mL snap-cap tube. (Discard remaining liquid in RNAzol RT Hazardous Waste container in fume hood. Leave old tube open in fume hood over night and then discard in regular trash.)
 17. Add 1 volume of isopropanol.
 18. Vortex 5s.
 19. Incubate @ RT for 15mins.
 20. Centrifuge 12,000g for 10mins @ RT.
 21. Discard supernatant; do not disturb pellet.
 22. Add 400uL of 75% ethanol, centrifuge 4,000g for 3mins @ RT.
-23. Repeat steps 19 and 20.
-24. Repeat step 19.
+23. Repeat steps 21 and 22.
+24. Repeat step 21.
 25. Centrifuge 4,000g for 1min @ RT.
 26. Removal residual ethanol.
 27. Immediately resuspend pellet in appropriate volume of 0.1% DEPC-H2O (volume is dependent upon pellet size, but 50uL is usually sufficient).
