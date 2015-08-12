@@ -31,7 +31,6 @@ Written 20160616 by Sam White.
 3. Read <em>this</em> protocol.
 4. Verify sufficient quantities/availability of reagents/equipment.
 5. Wear clean gloves and change gloves frequently.
-6. Aliquot required volumes of reagents into clean tubes. Store RNAzol RT on ice.
 7. Aliquot 500uL of RNAzol RT to pestle tubes and store on ice.
 8. Transfer tissue to pestle tubes containing RNAzol RT. 
 9. Homogenize immediately with disposable pestle. 
@@ -48,7 +47,7 @@ Written 20160616 by Sam White.
 20. Centrifuge 12,000g for 10mins @ RT.
 21. Discard supernatant; do not disturb pellet.
 22. Add 400uL of 75% ethanol, centrifuge 4,000g for 3mins @ RT.
-23. Repeat steps 21 and 22.
+23. Repeat steps 21 and 22 one time.
 24. Repeat step 21.
 25. Centrifuge 4,000g for 1min @ RT.
 26. Removal residual ethanol.
