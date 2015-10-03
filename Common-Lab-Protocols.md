@@ -1,7 +1,7 @@
 ### RNA Isolation 
 
 ####Standard Operating Protocol (SOP)
-Written 20160616 by Sam White.
+Written 20150616 by Sam White.
 
 #####Reagents:
 - RNAzol RT ([MRC: RN 190](http://mrcgene.com/rna-isolation/rnazol-rt) (SOP)
@@ -57,7 +57,7 @@ Written 20160616 by Sam White.
 ***
 ###DNase RNA
 ####Standard Operating Protocol (SOP)
-Written 20160616 by Sam White.
+Written 20150616 by Sam White.
 
 
 #####Reagents:
