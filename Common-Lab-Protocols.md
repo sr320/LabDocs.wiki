@@ -31,28 +31,28 @@ Written 20150616 by Sam White.
 3. Read <em>this</em> protocol.
 4. Verify sufficient quantities/availability of reagents/equipment.
 5. Wear clean gloves and change gloves frequently.
-7. Aliquot 500uL of RNAzol RT to pestle tubes and store on ice.
-8. Transfer tissue to pestle tubes containing RNAzol RT. 
-9. Homogenize immediately with disposable pestle. 
-10. Immediately add additional 500uL of RNAzol RT to pestle tube.
-11. Vortex 15s.
-12. Add 400uL of 0.1% DEPC-treated H2O.
-13. Vortex 15s.
-14. Incubate at room temperature (RT) for 15mins.
-15. Centrifuge 12,000g for 15mins @ RT.
-16. Transfer 750uL of supernatant (do not disturb pellet) to sterile 1.7mL snap-cap tube. (Discard remaining liquid in RNAzol RT Hazardous Waste container in fume hood. Leave old tube open in fume hood over night and then discard in regular trash.)
-17. Add 1 volume of isopropanol.
-18. Vortex 5s.
-19. Incubate @ RT for 15mins.
-20. Centrifuge 12,000g for 10mins @ RT.
-21. Discard supernatant; do not disturb pellet.
-22. Add 400uL of 75% ethanol, centrifuge 4,000g for 3mins @ RT.
-23. Repeat steps 21 and 22 one time.
-24. Repeat step 21.
-25. Centrifuge 4,000g for 1min @ RT.
-26. Removal residual ethanol.
-27. Immediately resuspend pellet in appropriate volume of 0.1% DEPC-H2O (volume is dependent upon pellet size, but 50uL is usually sufficient).
-28. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
+6. Aliquot 500uL of RNAzol RT to pestle tubes and store on ice.
+7. Transfer tissue to pestle tubes containing RNAzol RT. 
+8. Homogenize immediately with disposable pestle. 
+9. Immediately add additional 500uL of RNAzol RT to pestle tube.
+10. Vortex 15s.
+11. Add 400uL of 0.1% DEPC-treated H2O.
+12. Vortex 15s.
+13. Incubate at room temperature (RT) for 15mins.
+14. Centrifuge 12,000g for 15mins @ RT.
+15. Transfer 750uL of supernatant (do not disturb pellet) to sterile 1.7mL snap-cap tube. (Discard remaining liquid in RNAzol RT Hazardous Waste container in fume hood. Leave old tube open in fume hood over night and then discard in regular trash.)
+16. Add 1 volume of isopropanol.
+17. Vortex 5s.
+18. Incubate @ RT for 15mins.
+19. Centrifuge 12,000g for 10mins @ RT.
+20. Discard supernatant; do not disturb pellet.
+21. Add 400uL of 75% ethanol, centrifuge 4,000g for 3mins @ RT.
+22. Repeat steps 20 and 21 one time.
+23. Repeat step 20.
+24. Centrifuge 4,000g for 1min @ RT.
+25. Removal residual ethanol.
+26. Immediately resuspend pellet in appropriate volume of 0.1% DEPC-H2O (volume is dependent upon pellet size, but 50uL is usually sufficient).
+27. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
 
 ***
 ###DNase RNA
