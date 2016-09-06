@@ -135,7 +135,7 @@ Backup service(s): <a name="owl_backup"></a>
 
 `web`<a name="owl_web"></a>
 
-* Athaliana
+* [Athaliana](http://owl.fish.washington.edu/nightingales/)
 * btea
 * cicese
 * dlf
