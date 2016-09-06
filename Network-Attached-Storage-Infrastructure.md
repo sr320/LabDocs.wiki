@@ -2,6 +2,8 @@
 
 #### Directory Structure on Eagle
 
+`web`
+
 * andy
 * aqua_pag
 * Arabidopsis
