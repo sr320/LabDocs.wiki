@@ -1,8 +1,10 @@
 ### Description
 
-This page provides a basic overview of the two Synology servers in the Roberts Lab.
+This page provides a basic overview of the two Synology servers in the Roberts Lab ([Eagle](#eagle) and [Owl](#owl)), including information on backup strategies for [Eagle](#eagle_backup) and [Owl](#owl_backup), as well as top-level directory listings and descriptions for [Eagle](#eagle_directories) and [Owl](#owl_directories)
 
-Name: [Eagle](eagle.fish.washington.edu)
+---
+
+Name: [Eagle](eagle.fish.washington.edu) <a name="eagle"></a>
 
 Model(s): [DS413](https://www.synology.com/en-us/support/download/DS413)
 
@@ -12,12 +14,12 @@ Capacity: 8.05TB
 
 Redundancy: Synology Hybrid RAID (SHR)
 
-Backup service(s): 
+Backup service(s): <a name="<a name="owl_web"></a>"></a>
 
 * All files - UW Google Drive via Synology Cloud Sync app
 
 ---
-Name: [Owl](owl.fish.washington.edu)
+Name: [Owl](owl.fish.washington.edu) <a name="owl"></a>
 
 Model(s): [DS1812+](https://www.synology.com/en-us/support/download/DS1812+), [DX513](https://www.synology.com/en-us/products/DX513)
 
@@ -27,12 +29,13 @@ Capacity: Total - 50.69TB, DS1812+ - 29.12TB, DX513 - 36.4TB
 
 Redundancy: Synology Hybrid RAID (SHR)
 
-Backup service(s): 
+Backup service(s): <a name="<a name="owl_web"></a>"></a>
 
 * [`web`](#owl_web) - UW Google Drive via Synology Cloud Sync app
 * [`web/nightingales`](#nightingales) - Amazon Glacier via Synology Glacier app
 
-#### Directory Structure on Eagle
+---
+#### Directory Structure on Eagle <a name="eagle_directories"></a>
 
 `Archive`
 
@@ -119,8 +122,8 @@ Backup service(s):
 
 <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Space_Gremlin_1D789EFE.png" alt="Space_Gremlin_1D789EFE.png" width="50%"/>
 
-
-#### Directory Structure on Owl
+---
+#### Directory Structure on Owl <a name="owl_directories"></a>
 
 `homes`
 
