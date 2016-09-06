@@ -136,23 +136,23 @@ Backup service(s): <a name="owl_backup"></a>
 `web`<a name="owl_web"></a>
 
 * [Athaliana](http://owl.fish.washington.edu/nightingales/)
-* btea
-* cicese
+* [btea](http://owl.fish.washington.edu/btea)
+* [cicese](http://owl.fish.washington.edu/cicese)
 * dlf
-* eimd
-* halfshell
+* [eimd](http://owl.fish.washington.edu/eimd)
+* [halfshell](http://owl.fish.washington.edu/halfshell)
 * index.html
 * index.php
-* lilmax
+* [lilmax](http://owl.fish.washington.edu/lilmax)
 * [nightingales](http://owl.fish.washington.edu/nightingales/) <a name="nightingales"></a>
-* O_lurida_genome_assemblies_BGI
-* P_generosa_genome_assemblies_BGI
-* scaphapoda
-* symbiodinium
+* [O_lurida_genome_assemblies_BGI](http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI)
+* [P_generosa_genome_assemblies_BGI](http://owl.fish.washington.edu/P_generosa_genome_assemblies_BGI)
+* [scaphapoda](http://owl.fish.washington.edu/scaphapoda)
+* [symbiodinium](http://owl.fish.washington.edu/symbiodinium)
 * testing
-* web_images
-* wetgenes
-* whale
+* [web_images](http://owl.fish.washington.edu/web_images)
+* [wetgenes](http://owl.fish.washington.edu/wetgenes)
+* [whale](http://owl.fish.washington.edu/whale)
 
 ### Active Use
 
