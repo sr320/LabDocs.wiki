@@ -2,6 +2,25 @@
 
 #### Directory Structure on Eagle
 
+`Archive`
+
+* armina
+* ballyhoo
+* CLC_flatfile
+* CLC Software Downloads
+* filefish
+* fish.washington.edugenefish
+* NGS Raw Data
+* notebooks
+* sanger_sequencing
+* site_sucker
+* sr320_labnotebook_060113.enex
+* sr320_labnotebook_060113ev.enex
+* WikiArchive_sitesucker_060112.zip
+* Wiki Backups
+* Wiki_sitesucker_010213
+* Wikispaces_webdav
+
 `web`
 
 * andy
