@@ -14,20 +14,23 @@ Redundancy: Synology Hybrid RAID (SHR)
 
 Backup service(s): 
 
-* All files - UW Google Drive via Synology Cloud Sync
+* All files - UW Google Drive via Synology Cloud Sync app
 
 ---
 Name: [Owl](owl.fish.washington.edu)
 
-Model(s):
+Model(s): [DS1812+](https://www.synology.com/en-us/support/download/DS1812+), [DX513](https://www.synology.com/en-us/products/DX513)
 
-\#HDDs:
+\#HDDs: DS1812+ - 8, DX513 - 5
 
-Capacity:
+Capacity: Total - 50.69TB, DS1812+ - 29.12TB, DX513 - 36.4TB
 
-Redundancy:
+Redundancy: Synology Hybrid RAID (SHR)
 
-Backup service(s):
+Backup service(s): 
+
+* [`web`](#owl_web) - UW Google Drive via Synology Cloud Sync app
+* [`web/nightingales`](#nightingales) - Amazon Glacier via Synology Glacier app
 
 #### Directory Structure on Eagle
 
@@ -127,7 +130,7 @@ Backup service(s):
 
 `QuinnLab`
 
-`web`
+`web`<a name="owl_web"></a>
 
 * Athaliana
 * btea
@@ -138,7 +141,7 @@ Backup service(s):
 * index.html
 * index.php
 * lilmax
-* nightingales
+* nightingales <a name="nightingales"></a>
 * O_lurida_genome_assemblies_BGI
 * P_generosa_genome_assemblies_BGI
 * scaphapoda
