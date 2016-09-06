@@ -4,18 +4,20 @@ This page provides a basic overview of the two Synology servers in the Roberts L
 
 Name: [Eagle](eagle.fish.washington.edu)
 
-Model(s):
+Model(s): [DS413](https://www.synology.com/en-us/support/download/DS413)
 
-#HDDs: 
+#HDDs: 4
 
-Capacity:
+Capacity: 8.05TB
 
-Redundancy:
+Redundancy: Synology Hybrid RAID (SHR)
 
-Backup service(s):
+Backup service(s): 
+
+* All files - UW Google Drive via Synology Cloud Sync
 
 ---
-Name:[Owl](owl.fish.washington.edu)
+Name: [Owl](owl.fish.washington.edu)
 
 Model(s):
 
