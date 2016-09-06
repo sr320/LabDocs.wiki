@@ -23,9 +23,9 @@ Name: [Owl](owl.fish.washington.edu) <a name="owl"></a>
 
 Model(s): [DS1812+](https://www.synology.com/en-us/support/download/DS1812+), [DX513](https://www.synology.com/en-us/products/DX513)
 
-\#HDDs: DS1812+ - 8, DX513 - 5
+\#HDDs: DS1812+ = 8, DX513 = 5
 
-Capacity: Total - 50.69TB, DS1812+ - 29.12TB, DX513 - 36.4TB
+Capacity: Total = 50.69TB, DS1812+ = 29.12TB, DX513 = 36.4TB
 
 Redundancy: Synology Hybrid RAID (SHR)
 
@@ -90,7 +90,7 @@ Backup service(s): <a name="owl_backup"></a>
 * [emma](http://http://eagle.fish.washington.edu/emma)
 * favicon.ico
 * [fish310](http://http://eagle.fish.washington.edu/fish310)
-* [fish441](http://http://eagle.fish.washington.edu/fish4410
+* [fish441](http://http://eagle.fish.washington.edu/fish4410)
 * [fish546](http://http://eagle.fish.washington.edu/fish546)
 * [Geoduck](http://http://eagle.fish.washington.edu/Geoduck)
 * [graduation](http://http://eagle.fish.washington.edu/graduation)
