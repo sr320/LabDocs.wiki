@@ -88,6 +88,10 @@
 <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Space_Gremlin_1D789EFE.png" alt="Space_Gremlin_1D789EFE.png" width="50%"/>
 
 
+#### Directory Structure on Owl
+
+
+
 ### Active Use
 
 
