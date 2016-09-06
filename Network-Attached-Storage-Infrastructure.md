@@ -32,6 +32,13 @@
 
 `music`
 
+`photo`
+
+* oly_measurements_20151030
+* oly_measurements_20151115
+* Olympia Oyster Deployments
+* Taxa_SVG_Images
+
 `web`
 
 * andy
