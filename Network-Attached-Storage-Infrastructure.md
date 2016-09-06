@@ -21,6 +21,13 @@
 * Wiki_sitesucker_010213
 * Wikispaces_webdav
 
+`backup`
+
+* Bay3_backup
+* boot_images
+* Software
+* storage_analyzer_logs
+
 `web`
 
 * andy
