@@ -6,7 +6,7 @@ Name: [Eagle](eagle.fish.washington.edu)
 
 Model(s): [DS413](https://www.synology.com/en-us/support/download/DS413)
 
-#HDDs: 4
+\#HDDs: 4
 
 Capacity: 8.05TB
 
@@ -21,7 +21,7 @@ Name: [Owl](owl.fish.washington.edu)
 
 Model(s):
 
-#HDDs:
+\#HDDs:
 
 Capacity:
 
