@@ -144,7 +144,7 @@ Backup service(s): <a name="owl_backup"></a>
 * index.html
 * index.php
 * lilmax
-* nightingales <a name="nightingales"></a>
+* [nightingales](http://owl.fish.washington.edu/nightingales/) <a name="nightingales"></a>
 * O_lurida_genome_assemblies_BGI
 * P_generosa_genome_assemblies_BGI
 * scaphapoda
