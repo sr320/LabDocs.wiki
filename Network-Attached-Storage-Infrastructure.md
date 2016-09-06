@@ -1,5 +1,32 @@
 ### Description
 
+This page provides a basic overview of the two Synology servers in the Roberts Lab.
+
+Name: [Eagle](eagle.fish.washington.edu)
+
+Model(s):
+
+#HDDs: 
+
+Capacity:
+
+Redundancy:
+
+Backup service(s):
+
+---
+Name:[Owl](owl.fish.washington.edu)
+
+Model(s):
+
+#HDDs:
+
+Capacity:
+
+Redundancy:
+
+Backup service(s):
+
 #### Directory Structure on Eagle
 
 `Archive`
