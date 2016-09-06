@@ -90,7 +90,15 @@
 
 #### Directory Structure on Owl
 
+`homes`
 
+`NetBackup`
+
+`photo`
+
+`QuinnLab`
+
+`web`
 
 ### Active Use
 
