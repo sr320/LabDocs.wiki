@@ -74,7 +74,7 @@ Backup service(s): <a name="owl_backup"></a>
 `photo`
 
 * [oly_measurements_20151030](http://eagle.fish.washington.edu/photo/#!Albums/album_6f6c795f6d6561737572656d656e74735f3230313531303330)
-* oly_measurements_20151115](http://eagle.fish.washington.edu/photo/#!Albums/album_6f6c795f6d6561737572656d656e74735f3230313531313135)
+* [oly_measurements_20151115](http://eagle.fish.washington.edu/photo/#!Albums/album_6f6c795f6d6561737572656d656e74735f3230313531313135)
 * [Olympia Oyster Deployments](http://eagle.fish.washington.edu/photo/#!Albums/album_4f6c796d706961204f7973746572204465706c6f796d656e7473)
 * [Taxa_SVG_Images](http://eagle.fish.washington.edu/photo/#!Albums/album_546178615f5356475f496d61676573)
 
