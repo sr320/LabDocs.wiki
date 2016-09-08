@@ -8,7 +8,7 @@ This page provides a basic overview of the two Synology servers in the Roberts L
 
 ---
 
-Name: [Eagle](eagle.fish.washington.edu) <a name="eagle"></a>
+Name: [Eagle](http://eagle.fish.washington.edu) <a name="eagle"></a>
 
 Model(s): [DS413](https://www.synology.com/en-us/support/download/DS413)
 
@@ -23,7 +23,7 @@ Backup service(s): <a name="eagle_backup"></a>
 * All files - Real-time backup to UW Google Drive via Synology Cloud Sync app
 
 ---
-Name: [Owl](owl.fish.washington.edu) <a name="owl"></a>
+Name: [Owl](http://owl.fish.washington.edu) <a name="owl"></a>
 
 Model(s): [DS1812+](https://www.synology.com/en-us/support/download/DS1812+), [DX513](https://www.synology.com/en-us/products/DX513)
 
