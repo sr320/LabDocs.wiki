@@ -1,6 +1,10 @@
 ### Description
 
-This page provides a basic overview of the two Synology servers in the Roberts Lab ([Eagle](#eagle) and [Owl](#owl)), including information on backup strategies for [Eagle](#eagle_backup) and [Owl](#owl_backup), as well as top-level directory listings and descriptions for [Eagle](#eagle_directories) and [Owl](#owl_directories)
+This page provides a basic overview of the two Synology servers in the Roberts Lab ([Eagle](#eagle) and [Owl](#owl)), including:
+* [backup strategies for Eagle](#eagle_backup)
+* [backup strategies for Owl](#owl_backup)
+* [top-level directory listings and descriptions for Eagle](#eagle_directories)
+* [top-level directory listings and descriptions for Owl](#owl_directories)
 
 ---
 
