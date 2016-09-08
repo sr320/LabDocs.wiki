@@ -20,7 +20,7 @@ Redundancy: Synology Hybrid RAID (SHR)
 
 Backup service(s): <a name="eagle_backup"></a>
 
-* All files - UW Google Drive via Synology Cloud Sync app
+* All files - Real-time backup to UW Google Drive via Synology Cloud Sync app
 
 ---
 Name: [Owl](owl.fish.washington.edu) <a name="owl"></a>
@@ -35,8 +35,8 @@ Redundancy: Synology Hybrid RAID (SHR)
 
 Backup service(s): <a name="owl_backup"></a>
 
-* [`web`](#owl_web) - UW Google Drive via Synology Cloud Sync app
-* [`web/nightingales`](#nightingales) - Amazon Glacier via Synology Glacier app
+* [`web`](#owl_web) - Real-time backup to UW Google Drive via Synology Cloud Sync app
+* [`web/nightingales`](#nightingales) - Weekly backup to Amazon Glacier via Synology Glacier app
 
 ---
 #### Directory Structure on Eagle <a name="eagle_directories"></a>
