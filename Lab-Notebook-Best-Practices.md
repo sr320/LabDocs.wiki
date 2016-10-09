@@ -20,3 +20,16 @@ Have a copy of your notebook in another location. This could be done in several 
 - run script (ie wget) to archive contents
 
 
+
+
+# Data Management
+Data including intermediate analysis needs be have a url. This most often means it will live on a NAS.
+
+_Archiving data_  
+In many instances you will be generating new data, taking photos, or there will be some other file type that you will need to include in your notebook. There are a couple of means to upload data to eagle. The most straight forward means is to navigate to <http://owl.fish.washington.edu/>, click on `login`, enter in the given username and password. Navigate to >File Station > web > vvvvvvv. Create a folder in vvvvvvvand upload your content in this folder. Then you can go to <http://eagle.fish.washington.edu/scaphapoda/> and view any file. Within in the wiki you can embed files using the given url of a file on eagle.
+
+<img src="https://www.evernote.com/shard/s10/sh/d60ac518-b71e-4c12-9295-61a2036cecb8/a42eab5e1b4bf3d07f6a345dab5c7bb1/deep/0/Screenshot%206/8/13%2012:14%20PM.png" alt="Screenshot%206/8/13%2012:14%20PM" width = 50% />
+
+_Please refrain from using any non alpha-numeric (including spaces) in file and folder names_
+
+
