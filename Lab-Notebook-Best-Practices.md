@@ -19,9 +19,6 @@ Have a copy of your notebook in another location. This could be done in several 
 - using IFTTT to post/save entries elsewhere
 - run script (ie wget) to archive contents
 
-
-
-
 # Data Management
 Data including intermediate analysis needs be have a url. This most often means it will live on a NAS.
 
