@@ -47,9 +47,6 @@ _All folders need to contain a readme file._
 
 The readme files should be plain text (i.e. do not create/edit the file with a word processor like Microsoft Word or LibreOffice Writer) and should describe the contents of the folder. If there are directories in the same folder as your readme file, the directory names should be listed and a brief description of their contents should be provided.
 
-
-<img src="https://www.evernote.com/shard/s10/sh/d60ac518-b71e-4c12-9295-61a2036cecb8/a42eab5e1b4bf3d07f6a345dab5c7bb1/deep/0/Screenshot%206/8/13%2012:14%20PM.png" alt="Screenshot%206/8/13%2012:14%20PM" width = 50% />
-
-_Please refrain from using any non alpha-numeric (including spaces) in file and folder names_
+_Please refrain from using any non alpha-numeric (including spaces) in file and folder names._
 
 
