@@ -33,6 +33,7 @@ Using the Owl NAS to store your data:
 
   1. Navigate to <http://owl.fish.washington.edu/>
   2. Click on `Web Browser login`.
+    1. If it's your first time visiting this page, your browser will present you with a warning about an insecure site or bad certificate. That's OK. Click on the option to add an exception for this site.
   3. Enter username and password. (NOTE: If it's your first time accessing your account, please change your password by clicking on the silhouette in the upper right corner, then "Personal" in the dropdown menu).
   4. Navigate to File Station > web > your_folder (If you don't see the File Station icon, click on the icon of four squares in the upper left corner and select File Station from the subsequent menu).
   5. Click-and-drag files from your computer to your ```owl/web``` folder.
