@@ -219,3 +219,25 @@ Adapted from:
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2763296/
 
 http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0013100
+
+#####Reagents:
+- DNAzol (Molecular Research Center)
+- TE
+- 100% EtOH
+- 70% EtOH
+- phenol:chloroform:IAA (25:24:1)
+- 5x MeDIP Buffer (50mM Na2HPO4, 700mM NaCl, 0.25% Triton-X 100)
+- anti-methyl cytidine antibody (Diagenode; 5-mC monoclonal antibody cl. b)
+- Protein A/G Plus Agarose beads (Santa Cruz Biotech)
+- 3M sodium acetate (pH = 5.2)
+- MeDIP Digestion Buffer (50mM Tris-HCl, pH=8.0, 10mM EDTA, pH=8.0, 0.5% SDS)
+
+#####Personal Protective Equipment (PPE):
+- Gloves
+
+#####Equipment:
+
+
+####Procedure
+#####Total Time: 3 days
+#####Cost/sample:
