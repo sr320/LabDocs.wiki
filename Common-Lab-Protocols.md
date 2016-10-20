@@ -208,4 +208,14 @@ Written 20150702 by Sam White.
     Step 5 - Got to Step 2 39 more times
 
     Step 6 - Melt curve 65C - 95C, increment 0.5C, wait 2secs, plate read.
+
 ***
+###MeDIP (Methylated DNA Immunoprecipitation)
+####Standard Operating Protocol (SOP)
+Written 20130513 by Sam White
+
+Adapted from:
+
+http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2763296/
+
+http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0013100
