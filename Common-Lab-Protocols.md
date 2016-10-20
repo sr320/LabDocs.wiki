@@ -231,6 +231,7 @@ http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0013100
 - Protein A/G Plus Agarose beads (Santa Cruz Biotech)
 - 3M sodium acetate (pH = 5.2)
 - MeDIP Digestion Buffer (50mM Tris-HCl, pH=8.0, 10mM EDTA, pH=8.0, 0.5% SDS)
+- Proteinase K [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#proteinase_k)
 
 #####Personal Protective Equipment (PPE):
 - Gloves
