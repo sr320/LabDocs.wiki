@@ -13,3 +13,5 @@
 [phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
 
 [Proteinase K](#proteinase_k)
+
+[Sodium acetate](#sodium_acetate)
