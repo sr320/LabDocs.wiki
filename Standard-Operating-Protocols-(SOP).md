@@ -124,13 +124,25 @@
 
 ###[phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
 
-<em>**Purpose:**</em>
+<em>**Purpose:**</em> Used for purification of nucleic acids.
 
-<em>**Specific Hazards:**</em>
+<em>**Specific Hazards:**</em> Phenol:chloroform:IAA is corrosive and harmful if inhaled.
 
-<em>**Personal Protective Equipment:**</em>
+<em>**Personal Protective Equipment:**</em> 
+
+- REQUIRED:
+  - Gloves
+  - Chemical fume hood
+
+- WHEN SPLASH POTENTIAL EXISTS
+  - Safety googles
+  - Lab Coat
 
 <em>**Waste Disposal:**</em>
+- Liquid Waste:
+  - Transfer liquid waste to labeled container designated for phenol:chloroform:IAA waste.
+- Solid Waste:
+  - Tubes/tip/gloves with residual phenol:chloroform:IAA should be stored in chemical fume hood for no less than 24hrs and then disposed in regular trash.
 
 <em>**Prepared by:**</em> Sam White, 20161024
 
