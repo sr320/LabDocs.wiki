@@ -54,11 +54,21 @@
 
 <em>**Purpose:**</em> Used as an RNase inhibitor during handling and storage of RNA.
 
-<em>**Specific Hazards:**</em>
+<em>**Specific Hazards:**</em> Skin irritant.
 
 <em>**Personal Protective Equipment:**</em>
+- REQUIRED:
+  - Gloves
+
+- WHEN SPLASH POTENTIAL EXISTS
+  - Safety googles
+  - Lab Coat
 
 <em>**Waste Disposal:**</em>
+- Liquid Waste:
+  - Transfer liquid waste to labeled container designated for DEPC waste.
+- Solid Waste:
+  - Tubes/tip/gloves with residual DEPC should be stored in chemical fume hood for no less than 24hrs and then disposed in regular trash.
 
 <em>**Prepared by:**</em> Sam White, 20161024
 
