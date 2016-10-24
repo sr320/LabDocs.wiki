@@ -122,7 +122,7 @@
 
 ---
 
-###[phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
+###[Phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
 
 <em>**Purpose:**</em> Used for purification of nucleic acids.
 
@@ -177,3 +177,25 @@
 <em>**Prepared by:**</em> Sam White, 20161024
 
 ---
+
+###[Ethidium bromide (EtBr)](#ethidium_bromide)
+
+<em>**Purpose:**</em> Use for staining nucleic acids in agarose gels.
+
+<em>**Specific Hazards:**</em> Mutagen and potential carcinogen.
+
+<em>**Personal Protective Equipment:**</em>
+- REQUIRED:
+  - Gloves
+- WHEN SPLASH POTENTIAL EXISTS
+  - Safety googles
+  - Lab Coat
+
+<em>**Waste Disposal:**</em>
+NOTE: Disposal instructions are only for dilute EtBr concentrations (< 10ug/mL) that are used in the lab. Concentrations higher than this are hazardous waste and should be placed in a labeled, dedicated container.
+- Liquid Waste:
+  - Dispose in sink.
+- Solid Waste:
+  - Tubes/tip/gloves/gels with should be double bagged, labelled "non-hazardous", and then disposed in regular trash.
+
+<em>**Prepared by:**</em> Sam White, 20161024
