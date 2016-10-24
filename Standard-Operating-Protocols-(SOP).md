@@ -52,7 +52,7 @@
 
 ###[0.1% DEPC-H2O](#depc_h2o)
 
-<em>**Purpose:**</em>
+<em>**Purpose:**</em> Used as an RNase inhibitor during handling and storage of RNA.
 
 <em>**Specific Hazards:**</em>
 
