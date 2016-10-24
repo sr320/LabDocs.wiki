@@ -150,13 +150,15 @@
 
 ###[Proteinase K](#proteinase_k)
 
-<em>**Purpose:**</em>
+<em>**Purpose:**</em> Enzyme used to degrade proteins during DNA isolation.
 
-<em>**Specific Hazards:**</em>
+<em>**Specific Hazards:**</em> None.
 
 <em>**Personal Protective Equipment:**</em>
+- REQUIRED:
+  - Gloves
 
-<em>**Waste Disposal:**</em>
+<em>**Waste Disposal:**</em> No requirements.
 
 <em>**Prepared by:**</em> Sam White, 20161024
 
