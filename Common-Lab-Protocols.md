@@ -4,10 +4,10 @@
 Written 20150616 by Sam White.
 
 #####Reagents:
-- RNAzol RT ([MRC: RN 190](http://mrcgene.com/rna-isolation/rnazol-rt) [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#rnazol_rt)
-- Isopropanol/2-propanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#isopropanol)
+- RNAzol RT ([MRC: RN 190](http://mrcgene.com/rna-isolation/rnazol-rt)) [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#rnazol_rt)
+- Isopropanol (2-propanol) [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#isopropanol)
 - 75% Ethanol made with 0.1% DEPC-treated H2O
-- 0.1% DEPC-treated H2O [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#depc_h2o)
+- 0.1% DEPC-treated H2O [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#depc)
 - ice
 
 #####Personal Protective Equipment (PPE):
