@@ -26,51 +26,100 @@
 
 ---
 
-[Isopropanol/2-propanol](#isopropanol)
+###[Isopropanol/2-propanol](#isopropanol)
 
 <em>**Purpose:**</em>
+
 <em>**Specific Hazards:**</em>
+
 <em>**Personal Protective Equipment:**</em>
+
 <em>**Waste Disposal:**</em>
 
-[0.1% DEPC-H2O](#depc_h2o)
+<em>**Prepared by:**</em> Sam White, 20161024
+
+---
+
+###[0.1% DEPC-H2O](#depc_h2o)
 
 <em>**Purpose:**</em>
+
 <em>**Specific Hazards:**</em>
+
 <em>**Personal Protective Equipment:**</em>
+
 <em>**Waste Disposal:**</em>
 
-[DNAzol](#dnazol)
+<em>**Prepared by:**</em> Sam White, 20161024
+
+---
+
+###[DNAzol](#dnazol)
 
 <em>**Purpose:**</em>
+
 <em>**Specific Hazards:**</em>
+
 <em>**Personal Protective Equipment:**</em>
+
 <em>**Waste Disposal:**</em>
 
-[Ethanol](#ethanol)
+<em>**Prepared by:**</em> Sam White, 20161024
+
+---
+
+###[Ethanol](#ethanol)
 
 <em>**Purpose:**</em>
+
 <em>**Specific Hazards:**</em>
+
 <em>**Personal Protective Equipment:**</em>
+
 <em>**Waste Disposal:**</em>
 
-[phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
+<em>**Prepared by:**</em> Sam White, 20161024
+
+---
+
+###[phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
 
 <em>**Purpose:**</em>
+
 <em>**Specific Hazards:**</em>
+
 <em>**Personal Protective Equipment:**</em>
+
 <em>**Waste Disposal:**</em>
 
-[Proteinase K](#proteinase_k)
+<em>**Prepared by:**</em> Sam White, 20161024
+
+---
+
+###[Proteinase K](#proteinase_k)
 
 <em>**Purpose:**</em>
+
 <em>**Specific Hazards:**</em>
+
 <em>**Personal Protective Equipment:**</em>
+
 <em>**Waste Disposal:**</em>
 
-[Sodium acetate](#sodium_acetate)
+<em>**Prepared by:**</em> Sam White, 20161024
+
+---
+
+###[Sodium acetate](#sodium_acetate)
 
 <em>**Purpose:**</em>
+
 <em>**Specific Hazards:**</em>
+
 <em>**Personal Protective Equipment:**</em>
+
 <em>**Waste Disposal:**</em>
+
+<em>**Prepared by:**</em> Sam White, 20161024
+
+---
