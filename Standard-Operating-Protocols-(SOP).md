@@ -76,13 +76,24 @@
 
 ###[DNAzol](#dnazol)
 
-<em>**Purpose:**</em>
+<em>**Purpose:**</em> DNAzol is used for separating DNA from cells.
 
-<em>**Specific Hazards:**</em>
+<em>**Specific Hazards:**</em> DNAzol is corrosive.
 
-<em>**Personal Protective Equipment:**</em>
+<em>**Personal Protective Equipment:**</em> 
+
+- REQUIRED:
+  - Gloves
+
+- WHEN SPLASH POTENTIAL EXISTS
+  - Safety googles
+  - Lab Coat
 
 <em>**Waste Disposal:**</em>
+- Liquid Waste:
+  - Transfer liquid waste to labeled container designated for DNAzol waste.
+- Solid Waste:
+  - Tubes/tip/gloves with residual DNAzol should be stored in chemical fume hood for no less than 24hrs and then disposed in regular trash.
 
 <em>**Prepared by:**</em> Sam White, 20161024
 
