@@ -166,13 +166,19 @@
 
 ###[Sodium acetate](#sodium_acetate)
 
-<em>**Purpose:**</em>
+<em>**Purpose:**</em> Used to precipitate nucleic acids.
 
-<em>**Specific Hazards:**</em>
+<em>**Specific Hazards:**</em> Skin irritant.
 
 <em>**Personal Protective Equipment:**</em>
+- REQUIRED:
+  - Gloves
 
 <em>**Waste Disposal:**</em>
+- Liquid Waste:
+  - Dispose in sink.
+- Solid Waste:
+  - Tubes/tip/gloves with residual sodium acetate can be disposed in regular trash.
 
 <em>**Prepared by:**</em> Sam White, 20161024
 
