@@ -50,16 +50,16 @@
 
 ---
 
-###[0.1% DEPC-H2O](#depc_h2o)
+###[Diethylpyrocarbonate (DEPC)](#depc)
 
 <em>**Purpose:**</em> Used as an RNase inhibitor during handling and storage of RNA.
 
-<em>**Specific Hazards:**</em> Skin irritant.
+<em>**Specific Hazards:**</em> Skin irritant and harmful if inhaled.
 
 <em>**Personal Protective Equipment:**</em>
 - REQUIRED:
   - Gloves
-
+  - Chemical fume hood
 - WHEN SPLASH POTENTIAL EXISTS
   - Safety googles
   - Lab Coat
