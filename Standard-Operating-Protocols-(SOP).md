@@ -1,5 +1,11 @@
 ##Roberts Lab SOPs
 
+### [University of Washington Lab Safety Manual](https://www.ehs.washington.edu/manuals/lsm/index.shtm)
+
+### Chemical Material Safety Data Sheets (MSDS) on [MyChem website](https://www.ehs.washington.edu/epomychem/index.shtm).
+
+---
+
 ###[RNAzol RT](#rnazol_rt)
 
 <em>**Purpose:**</em> RNAzol RT is used for separating RNA from cells.
