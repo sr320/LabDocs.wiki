@@ -1,3 +1,3 @@
-Welcome to the LabDocs wiki!
+Welcome to the Roberts Lab LabDocs wiki!
 
-This will work because I cloned it outside of the LabDocs repo.
+Use the menu bar to the right to explore important info about the Roberts Lab.
