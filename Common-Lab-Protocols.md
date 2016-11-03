@@ -1,4 +1,4 @@
-### RNA Isolation 
+### <a name="rna_isolation"></a>RNA Isolation 
 
 ####Standard Operating Protocol (SOP)
 Written 20150616 by Sam White.
@@ -55,7 +55,7 @@ Written 20150616 by Sam White.
 27. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
 
 ***
-###DNase RNA
+###<a name="dnase"></a>DNase RNA
 ####Standard Operating Protocol (SOP)
 Written 20150616 by Sam White.
 
@@ -99,7 +99,7 @@ Written 20150616 by Sam White.
 18. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
 
 ***
-###Reverse Transcription
+###<a name="reverse_transcription"></a>Reverse Transcription
 ####Standard Operating Protocol (SOP)
 Written 20150702 by Sam White.
 
@@ -152,7 +152,7 @@ Written 20150702 by Sam White.
 13. Spot spin and store @-20C.
 
 ***
-###qPCR
+###<a name="qPCR"></a>qPCR
 ####Standard Operating Protocol (SOP)
 Written 20150702 by Sam White.
 
@@ -210,7 +210,7 @@ Written 20150702 by Sam White.
     Step 6 - Melt curve 65C - 95C, increment 0.5C, wait 2secs, plate read.
 
 ***
-###MeDIP (Methylated DNA Immunoprecipitation)
+###<a name="medip"></a>MeDIP (Methylated DNA Immunoprecipitation)
 ####Standard Operating Protocol (SOP)
 Written 20130513 by Sam White
 
