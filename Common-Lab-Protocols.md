@@ -289,3 +289,5 @@ DAY 3
 7. Discard supernatant, pulse spin, remove residual supernatant, and briefly air dry pellet for 5mins at RT.
 8. Resuspend methylated DNA in 50uL TE. Resuspend each unmethylated DNA fraction in 25uL and then pool.
 9. Quantify DNAs.
+
+---
