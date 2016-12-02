@@ -44,12 +44,15 @@ Geneious (5.3.6)
 
 ###Computer: RoadRunner/Ostrich
 ####OS: OS X (10.11.6)
+
 FastQC (0.11.5)
 
      path = /Users/Shared/bioinformatics/FastQC/
+
 Trimmomatic (0.30)
 
      path = /Users/Shared/bioinformatics/Trimmomatic-0.36/
+
 Trinotate (3.0.1)
 
      path = /Users/Shared/bioinformatics/Trinotate-3.0.1/
@@ -57,7 +60,8 @@ Trinotate (3.0.1)
 bedtools (2.26.0)
 
      path = /Users/Shared/bioinformatics/bedtools2/
-bismark (0.15.0)
+
+bismark (0.16.3)
 
      path = /Users/Shared/bioinformatics/bismark_v0.15.0/
 bowtie (1.1.2)
