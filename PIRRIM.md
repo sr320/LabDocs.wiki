@@ -17,9 +17,19 @@ Hint: Search [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d
 
 ---
 ### Step 2 - Place Order
+Use eProcurement (i.e. Ariba) to place a "Catalog" order from approved vendors list.
 
+1. Create requisition.
+2. Select vendor.
+3. Click "Buy from supplier"
+4. Add items to cart and checkout (this returns you to eProcurement interface).
+5. Enter title in format: yyddmm - vendor
+6. Change budget number in "Line Items" section
+7. Change commodity code in "Line Items" section to proper category for each item.
+8. Double-check order details and press "Submit"
 
-### Step 2 - Update Purchasing Log
+---
+### Step 3 - Update Purchasing Log
 
 
 [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit#gid=0)
