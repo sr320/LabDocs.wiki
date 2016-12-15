@@ -37,5 +37,15 @@ Note: After eProcurement order confirmation email is received, please add the PO
 
 ---
 ### Step 4 - Receiving
-[Roberts Lab Inventory](https://docs.google.com/spreadsheets/d/11RA_mlLB-3m_GySnTTuDazDdOi0bCxJu2VERuX9Qfx8/edit#gid=0)
+
+For eProcurement Orders:
+
+1. Retain packing slip - sign, date, and turn in to designated bin in FSH 116.
+2. Inspect items to identify storage conditions.
+3. Store items in appropriate locations.
+4. Update any/all of the following:
+  1. [Roberts Lab Inventory](https://docs.google.com/spreadsheets/d/11RA_mlLB-3m_GySnTTuDazDdOi0bCxJu2VERuX9Qfx8/edit#gid=0)
+  2. [Enter chemicals in MyChem](https://cspc.admin.uw.edu/mychem/uwnetid/home/greeting.aspx)
+  3. [-80 Inventory Map](https://docs.google.com/spreadsheets/d/1Qsvz3QTURlPF_hX05BQxjom3484WuMfqQ1ILl9LEljU/edit?usp=sharing)
+5. Add receipt date to [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit#gid=0)
 
