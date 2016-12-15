@@ -36,5 +36,6 @@ Use eProcurement (i.e. Ariba) to place a "Catalog" order from approved vendors l
 Note: After eProcurement order confirmation email is received, please add the PO number (begins with "EI") provided in the confirmation email to the "Ref. #" column,
 
 ---
+### Step 4 - Receiving
 [Roberts Lab Inventory](https://docs.google.com/spreadsheets/d/11RA_mlLB-3m_GySnTTuDazDdOi0bCxJu2VERuX9Qfx8/edit#gid=0)
 
