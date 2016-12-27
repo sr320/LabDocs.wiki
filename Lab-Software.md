@@ -142,3 +142,37 @@ trinity (2.3.2)
      path = /Users/Shared/bioinformatics/trinityrnaseq-Trinity-V2.3.2
 
 ----
+###Computer: Emu
+####OS: Ubuntu 16.04
+
+Bismark (0.16.3)
+
+     path = /home/shared/Bismark
+
+BSMap (2.90)
+
+     path = /home/shared/bsmap
+
+Comet (2016.01 rev2)
+
+     path = /home/shared/comet
+
+FastQC (0.11.5)
+
+     path = /home/shared/fastQC
+
+Pecan (?)
+
+     path = /home/shared/pecan
+
+ReAdW (4.3.1)
+
+     path = /home/shared/ReAdW
+
+Trim Galore (0.4.2)
+
+     path = /home/shared/trimgalore
+
+XInteract (v5.0, part of the Trans-Proteomic Pipeline)
+
+     path = /usr/tpp_install/tpp/bin/
