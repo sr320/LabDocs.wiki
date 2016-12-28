@@ -155,11 +155,11 @@ BSMap (2.90)
 
 Comet (2016.01 rev2)
 
-     path = /home/shared/comet
+     path = /home/shared/comet/comet.2016012.linux.exe
 
 FastQC (0.11.5)
 
-     path = /home/shared/fastQC
+     path = /home/shared/fastQC/fastqc/
 
 Pecan (?)
 
@@ -167,7 +167,7 @@ Pecan (?)
 
 ReAdW (4.3.1)
 
-     path = /home/shared/ReAdW
+     path = /home/shared/ReAdW/ReAdW.2016012.msfilereader.exe
 
 Trim Galore (0.4.2)
 
