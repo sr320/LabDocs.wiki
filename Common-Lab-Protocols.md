@@ -4,10 +4,10 @@
 Written 20150616 by Sam White.
 
 #####Reagents:
-- RNAzol RT ([MRC: RN 190](http://mrcgene.com/rna-isolation/rnazol-rt)) [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#rnazol_rt)
-- Isopropanol (2-propanol) [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#isopropanol)
+- RNAzol RT ([MRC: RN 190](http://mrcgene.com/rna-isolation/rnazol-rt)) [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#rnazol_rt)
+- Isopropanol (2-propanol) [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#isopropanol)
 - 75% Ethanol made with 0.1% DEPC-treated H2O
-- 0.1% DEPC-treated H2O [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#depc)
+- 0.1% DEPC-treated H2O [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#depc)
 - ice
 
 #####Personal Protective Equipment (PPE):
@@ -221,17 +221,17 @@ http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2763296/
 http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0013100
 
 #####Reagents:
-- DNAzol (Molecular Research Center) [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#dnazol)
+- DNAzol (Molecular Research Center) [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#dnazol)
 - TE [(SOP)]()
-- Ice cold 100% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#ethanol)
-- 70% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#ethanol)
-- phenol:chloroform:IAA (25:24:1) [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#phenol_chloroform_IAA)
+- Ice cold 100% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#ethanol)
+- 70% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#ethanol)
+- phenol:chloroform:IAA (25:24:1) [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#phenol_chloroform_IAA)
 - 5x MeDIP Buffer (50mM Na2HPO4, 700mM NaCl, 0.25% Triton-X 100)
 - anti-methyl cytidine antibody (Diagenode; 5-mC monoclonal antibody cl. b)
 - Protein A/G Plus Agarose beads (Santa Cruz Biotech)
 - 3M sodium acetate (pH = 5.2)
 - MeDIP Digestion Buffer (50mM Tris-HCl, pH=8.0, 10mM EDTA, pH=8.0, 0.5% SDS)
-- Proteinase K [(SOP)](https://github.com/sr320/LabDocs/wiki/Standard-Operating-Protocols-(SOP)#proteinase_k)
+- Proteinase K [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#proteinase_k)
 
 #####Personal Protective Equipment (PPE):
 - Gloves
