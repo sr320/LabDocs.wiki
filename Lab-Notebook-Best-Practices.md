@@ -19,3 +19,5 @@ Have a copy of your notebook in another location. This could be done in several 
 - using IFTTT to post/save entries elsewhere
 - run script (ie wget) to archive contents
 
+## Follow [Data Managment plan](https://github.com/sr320/LabDocs/wiki/Data-Management)
+The Data Managment plan provides information on where to store files, how to handle data generated during analysis, and how to create well-documented, and properly named, files and folders.
