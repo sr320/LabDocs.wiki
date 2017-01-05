@@ -4,37 +4,37 @@ This page list all the major products in Pub-a-thon 2017.
 ***
 
 
-Juvenile Geoduck OA Exposure 
+Juvenile Geoduck OA Exposure     
 repo-URL:
 
 
-Oly GBS (Stand alone)
+Oly GBS (Stand alone).   
 repo-URL:
 
 
-Oly Pop Gen (2bRAD - BS)
+Oly Pop Gen (2bRAD - BS).   
 repo-URL:
 
 
-Coral Epi RAD
+Coral Epi RAD.   
 repo-URL:
 
 
 
-Geoduck Transcriptome
+Geoduck Transcriptome.   
 
 
 
 
-Oyster Hatchery Larvae Proteomics
+Oyster Hatchery Larvae Proteomics.   
 repo-URL:
 
 
-Geoduck / Oyster DNR proteomics
+Geoduck / Oyster DNR proteomics.   
 repo-URL:
 
 
-Oly paper MEGAN
+Oly paper MEGAN.   
 repo-URL:
 
 
