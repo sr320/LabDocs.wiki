@@ -21,8 +21,8 @@ repo-URL:
 
 
 
-Geoduck Transcriptome.   
-
+Geoduck Transcriptome.    
+repo-URL:
 
 
 
