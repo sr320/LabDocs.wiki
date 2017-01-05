@@ -4,7 +4,7 @@ This page list all the major products in Pub-a-thon 2017.
 ***
 
 
-Juvenile Geoduck OA Exposure     
+Juvenile Geoduck OA Exposure: Growth and Methylation  
 repo-URL:
 
 
@@ -34,16 +34,18 @@ Geoduck / Oyster DNR proteomics.
 repo-URL:
 
 
-Oly paper MEGAN.   
+Oly paper Megan.  
 repo-URL:
 
 
 
 Reviews
+_several options_
 
 
 
-Temperature Epigenetics
+
+Temperature Epigenetics Study
 
 
 
