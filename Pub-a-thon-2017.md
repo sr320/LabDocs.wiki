@@ -22,7 +22,7 @@ repo-URL:
 
 
 Geoduck Transcriptome.    
-repo-URL:https://osf.io/3xf6m/
+repo-URL: https://osf.io/3xf6m/
 
 
 
