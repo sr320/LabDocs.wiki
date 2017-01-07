@@ -28,9 +28,10 @@ Juvenile Geoduck OA Exposure: Growth and Methylation
 repo-URL: 
 
 
-Oly Gene Expression     
-repo-URL: https://github.com/RobertsLab/paper-Olurida-gene
-
+**Differential response to stress in Ostrea lurida (Carpenter 1864)**    
+repo-URL: https://github.com/RobertsLab/paper-Olurida-gene    
+preprint:  https://peerj.com/preprints/1595/       
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 Oly GBS (Stand alone).   
 repo-URL:    
