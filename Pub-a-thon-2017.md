@@ -22,7 +22,7 @@ repo-URL:
 
 
 Geoduck Transcriptome.    
-repo-URL:
+repo-URL:https://osf.io/3xf6m/
 
 
 
@@ -35,6 +35,10 @@ repo-URL:
 
 
 Oly paper Megan.  
+repo-URL:
+
+
+C.gigas methylation analysis     
 repo-URL:
 
 
