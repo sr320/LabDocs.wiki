@@ -5,7 +5,11 @@ This page list all the major products in Pub-a-thon 2017.
 
 
 Juvenile Geoduck OA Exposure: Growth and Methylation  
-repo-URL:
+repo-URL: 
+
+
+Oly Gene Expression     
+repo-URL: https://github.com/RobertsLab/paper-Olurida-gene
 
 
 Oly GBS (Stand alone).   
