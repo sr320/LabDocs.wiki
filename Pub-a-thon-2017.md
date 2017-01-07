@@ -5,13 +5,15 @@ This page list all the major products in Pub-a-thon 2017.
 
 
 
-Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation    
+**Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation**    
 repo-URL:    
 preprint: https://doi.org/10.1101/094615   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
-in%20progress-orange.svg
+**A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters**    
+repo-URL:    
+preprint: https://www.dropbox.com/s/7bt44wi7i1j63zt/AnesthesiaPaper_Final.docx?dl=0   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 
