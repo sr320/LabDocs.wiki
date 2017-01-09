@@ -9,10 +9,10 @@ Incoming Phone Number: 1-206-685-7806
 >inside of the room for 15 seconds.
 
 Current numbers programmed to be called in the event of an alarm state:
-- 1: 206-866-5141
-- 2: Programmed with non-telephone number. Perhaps a beeper code?
-- 3: 206-914-3735
-- 4: 206-685-3273
+- 1: 206-866-5141 : Steven
+- 2: Sam
+- 3: 206-914-3735 :
+- 4: 206-685-3273 : Sam
 
 Alarms:
 - 1: Temperature sensor for ambient temperature inside of room.
