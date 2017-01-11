@@ -24,9 +24,9 @@ preprint: https://peerj.com/preprints/704/
 
 
 
-Juvenile Geoduck OA Exposure: Growth and Methylation  
-repo-URL: https://github.com/hputnam/project_juvenile_geoduck_OA
-writing: https://www.authorea.com/users/73479/articles/117835/_show_article
+**Juvenile Geoduck OA Exposure: Growth and Methylation**  
+repo-URL: https://github.com/hputnam/project_juvenile_geoduck_OA     
+draft: https://www.authorea.com/users/73479/articles/117835/_show_article     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 **Differential response to stress in Ostrea lurida (Carpenter 1864)**    
