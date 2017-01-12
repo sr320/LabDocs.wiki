@@ -44,7 +44,8 @@ repo-URL:
 
 
 Coral Epi RAD.   
-repo-URL: https://github.com/jldimond/Branching-Porites     
+repo-URL: https://github.com/jldimond/Branching-Porites
+working draft: https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6daiojRl1MSwbEL1Hdak/edit?usp=sharing     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
