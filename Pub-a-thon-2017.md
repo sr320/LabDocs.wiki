@@ -35,7 +35,7 @@ preprint:  https://peerj.com/preprints/1595/
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 Oly GBS (Stand alone).   
-repo-URL:    
+repo-URL: [https://github.com/kubu4/paper_oly_gbs](https://github.com/kubu4/paper_oly_gbs)
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 Oly Pop Gen (2bRAD - BS).   
