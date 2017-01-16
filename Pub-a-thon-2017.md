@@ -63,7 +63,7 @@ repo-URL:
 
 
 Geoduck / Oyster DNR proteomics.   
-repo-URL: https://github.com/laurahspencer/DNR_OA_Paper  
+repo-URL: [github](https://github.com/laurahspencer/DNR_OA_Paper) & [Authorea](https://www.authorea.com/users/117272/articles/150186)
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
