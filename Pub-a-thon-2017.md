@@ -80,7 +80,7 @@ repo-URL:
 
 
 Transgenerational inheritance of climate adaptability in Ostrea lurida  
-Repo-URL: [Github Repo](https://github.com/laurahspencer/O.lurida_Temp-OA_Gonad)
+Repo-URL: [Github Repo](https://github.com/laurahspencer/O.lurida_Temp-OA_Gonad)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
