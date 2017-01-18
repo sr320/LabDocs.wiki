@@ -75,7 +75,8 @@ repo-URL:
 
 
 C.gigas methylation analysis     
-repo-URL:    
+[Github repository](https://github.com/RobertsLab/paper-gigas-metaanalysis/blob/master/README.md)
+View on [Authorea](https://www.authorea.com/users/139965/articles/150696)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
