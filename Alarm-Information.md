@@ -33,3 +33,5 @@ To add/change phone numbers (The sensaphone can hold 4 phone numbers):
 - Enter Phone number on number pad
 - Press Enter
 - Sensaphone should respond with "Enter" if number updated correctly.
+
+VWR Fridge Alarm set points: -60* High, -90* Low.
