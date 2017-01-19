@@ -17,7 +17,7 @@ Current numbers programmed to be called in the event of an alarm state:
 Alarms:
 - 1: Temperature sensor for ambient temperature inside of room.
 - 2: Power on/off sensor for power being supplied to freezer 1
-- 3: Currently not operational, but power sensor for freezer 2
+- 3: Power on/off sensor for power being supplied to freezer 2
 - 4: Not hooked to anything.
 
 Alarm meaning and acknowledgement: 
