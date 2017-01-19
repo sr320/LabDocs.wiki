@@ -69,7 +69,8 @@ repo-URL: [github](https://github.com/RobertsLab/Paper-DNR-Proteomics) & [Author
 
 
 Oly paper Megan.  
-repo-URL:    
+repo-URL: [Github repository](https://github.com/MeganHintz/Paper---Oly-fingerprinting)
+[googledoc](https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing)
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
