@@ -70,7 +70,7 @@ repo-URL:
 
 **Geoduck / Oyster DNR proteomics**       
 repo-URL:  https://github.com/RobertsLab/Paper-DNR-Proteomics    
-draft: https://www.authorea.com/users/117272/articles/150186     
+draft: https://docs.google.com/a/uw.edu/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit?usp=sharing    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  -  Paperpile
 
 
@@ -82,7 +82,7 @@ draft: https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY
 
 **C.gigas methylation analysis**     
 repo-URL: https://github.com/RobertsLab/paper-gigas-metaanalysis
-draft: https://www.authorea.com/users/139965/articles/150696         
+draft: https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing       
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
