@@ -1,7 +1,7 @@
-This page list all the major products in Pub-a-thon 2017.
+**This page list all the major products in Pub-a-thon 2017.**
 
 
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/videoseries?list=PLLDVqNxOKWsRXl3dLq-8sZRBppaWugEQh" frameborder="0" allowfullscreen></iframe>
+[Video Recording of Pub-a-thon Events! 🍺 ](https://www.youtube.com/playlist?list=PLLDVqNxOKWsRXl3dLq-8sZRBppaWugEQh)
 
 ***
 
