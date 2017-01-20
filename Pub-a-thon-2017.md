@@ -43,7 +43,7 @@ draft:
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
-**Coral Epi RAD **  
+**Coral Epi RAD**  
 repo-URL: https://github.com/jldimond/Branching-Porites    
 draft: https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6daiojRl1MSwbEL1Hdak/edit?usp=sharing     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
@@ -68,29 +68,20 @@ draft: https://www.authorea.com/users/117272/articles/150186
 
 **Oly paper Megan**      
 repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting      
-draft: (https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing    
+draft: https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
-C.gigas methylation analysis     
-[Github repository](https://github.com/RobertsLab/paper-gigas-metaanalysis/blob/master/README.md)
-View on [Authorea](https://www.authorea.com/users/139965/articles/150696)    
+**C.gigas methylation analysis**     
+repo-URL: https://github.com/RobertsLab/paper-gigas-metaanalysis
+draft: https://www.authorea.com/users/139965/articles/150696         
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
-Transgenerational inheritance of climate adaptability in Ostrea lurida  
-Repo-URL: [Github Repo](https://github.com/laurahspencer/O.lurida_Temp-OA_Gonad)  
+Climate adaptability in Ostrea lurida  
+Repo-URL: https://github.com/laurahspencer/O.lurida_Temp-OA_Gonad     
+draft:        
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
-Reviews
-_several options_
-
-
-
-
-Temperature Epigenetics Study
-
-
-
-Family Specific Methylation
+MORE?
