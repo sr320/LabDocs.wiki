@@ -14,12 +14,15 @@ draft:
 preprint: https://doi.org/10.1101/094615   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
+---
 
 **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters**    
 repo-URL:  
 draft:      
 preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+
+---
 
 **Evidence of Ostrea lurida (Carpenter 1864) population structure in Puget Sound, WA**    
 repo-URL: https://github.com/RobertsLab/OluridaSurvey2014      
