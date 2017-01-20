@@ -25,7 +25,7 @@ preprint: https://peerj.com/preprints/704/
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 **Puget Sound Oly Larval Performance**  
-repo-URL: https://github.com/hputnam/project_juvenile_geoduck_OA  
+repo-URL:   
 draft: https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
