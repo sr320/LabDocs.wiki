@@ -48,7 +48,7 @@ draft: https://www.authorea.com/users/4974/articles/149442
 **Oly Pop Gen (2bRAD - BS)**      
 repo-URL:    
 draft:    
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  -  Mendeley
 
 
 **Coral Epi RAD**  
@@ -71,13 +71,13 @@ repo-URL:
 **Geoduck / Oyster DNR proteomics**       
 repo-URL:  https://github.com/RobertsLab/Paper-DNR-Proteomics    
 draft: https://www.authorea.com/users/117272/articles/150186     
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  -  Paperpile
 
 
 **Oly paper Megan**      
 repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting      
 draft: https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing    
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  - Paperpile
 
 
 **C.gigas methylation analysis**     
