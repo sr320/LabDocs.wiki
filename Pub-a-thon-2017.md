@@ -6,7 +6,7 @@ This page list all the major products in Pub-a-thon 2017.
 
 
 **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation**    
-repo-URL:    
+repo-URL:https://github.com/sr320/supp-geoduck-proteomics         
 preprint: https://doi.org/10.1101/094615   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
@@ -17,11 +17,9 @@ preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 **Evidence of Ostrea lurida (Carpenter 1864) population structure in Puget Sound, WA**    
-repo-URL:     
+repo-URL: https://github.com/RobertsLab/OluridaSurvey2014         
 preprint: https://peerj.com/preprints/704/           
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
-
-
 
 
 **Juvenile Geoduck OA Exposure: Growth and Methylation**  
@@ -34,46 +32,44 @@ repo-URL: https://github.com/RobertsLab/paper-Olurida-gene
 preprint:  https://peerj.com/preprints/1595/       
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-Oly GBS (Stand alone).   
+**Oly GBS**    
 repo-URL: https://github.com/kubu4/paper_oly_gbs     
 draft: https://www.authorea.com/users/4974/articles/149442     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
-Oly Pop Gen (2bRAD - BS).   
+**Oly Pop Gen (2bRAD - BS)**      
 repo-URL:    
+draft:    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
-Coral Epi RAD.   
-repo-URL: https://github.com/jldimond/Branching-Porites
-working draft: https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6daiojRl1MSwbEL1Hdak/edit?usp=sharing     
+**Coral Epi RAD **  
+repo-URL: https://github.com/jldimond/Branching-Porites    
+draft: https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6daiojRl1MSwbEL1Hdak/edit?usp=sharing     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
-
-Geoduck Transcriptome.    
+**Geoduck Transcriptome**     
 repo-URL: https://osf.io/3xf6m/    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
-Oyster Hatchery Larvae Proteomics.   
+**Oyster Hatchery Larvae Proteomics**       
 repo-URL:    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
 
-Geoduck / Oyster DNR proteomics.   
-repo-URL: [github](https://github.com/RobertsLab/Paper-DNR-Proteomics) & [Authorea](https://www.authorea.com/users/117272/articles/150186)  
+**Geoduck / Oyster DNR proteomics**       
+repo-URL:  https://github.com/RobertsLab/Paper-DNR-Proteomics    
+draft: https://www.authorea.com/users/117272/articles/150186     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 
-
-Oly paper Megan.  
-repo-URL: [Github repository](https://github.com/MeganHintz/Paper---Oly-fingerprinting) 
-&& Link to: 
-[googledoc](https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing)
+**Oly paper Megan**      
+repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting      
+draft: (https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
-
 
 
 C.gigas methylation analysis     
