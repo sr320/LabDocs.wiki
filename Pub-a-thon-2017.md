@@ -3,6 +3,7 @@
 
 [Video Recording of Pub-a-thon Events! 🍺 ](https://www.youtube.com/playlist?list=PLLDVqNxOKWsRXl3dLq-8sZRBppaWugEQh)
 
+[G+ Discussion](https://plus.google.com/u/0/communities/113620706114893538778/stream/81bc1d79-28e5-4233-a509-6044a51bba4d)
 ***
 
 
