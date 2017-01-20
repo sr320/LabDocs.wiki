@@ -6,18 +6,21 @@ This page list all the major products in Pub-a-thon 2017.
 
 
 **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation**    
-repo-URL:https://github.com/sr320/supp-geoduck-proteomics         
+repo-URL:https://github.com/sr320/supp-geoduck-proteomics     
+draft:         
 preprint: https://doi.org/10.1101/094615   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 
 **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters**    
-repo-URL:    
+repo-URL:  
+draft:      
 preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 **Evidence of Ostrea lurida (Carpenter 1864) population structure in Puget Sound, WA**    
-repo-URL: https://github.com/RobertsLab/OluridaSurvey2014         
+repo-URL: https://github.com/RobertsLab/OluridaSurvey2014      
+draft:       
 preprint: https://peerj.com/preprints/704/           
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
@@ -28,7 +31,8 @@ draft: https://www.authorea.com/users/73479/articles/117835/_show_article
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 **Differential response to stress in Ostrea lurida (Carpenter 1864)**    
-repo-URL: https://github.com/RobertsLab/paper-Olurida-gene    
+repo-URL: https://github.com/RobertsLab/paper-Olurida-gene  
+draft:  (see repo)      
 preprint:  https://peerj.com/preprints/1595/       
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
