@@ -102,7 +102,7 @@ draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA
 ---
 
 14)  **C.gigas methylation analysis**     
-repo-URL: https://github.com/RobertsLab/paper-gigas-metaanalysis
+repo-URL: https://github.com/RobertsLab/paper-gigas-metaanalysis      
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing)       
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
