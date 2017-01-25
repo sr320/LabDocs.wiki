@@ -110,7 +110,7 @@ draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDa
 
 15) **Climate adaptability in Ostrea lurida**  
 Repo-URL: https://github.com/laurahspencer/O.lurida_Temp-OA_Gonad     
-draft:        
+draft: [on GoogleDocs](https://docs.google.com/document/d/1zQf4XiqQrEG0r3dHTzfgk2vP1jJ15giUT6SaqS0OTyc/edit?usp=sharing)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 ---
