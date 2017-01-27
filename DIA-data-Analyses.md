@@ -20,7 +20,9 @@ You will need:
 
 Sonia has instructions here: https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe, but honestly, I had a hard time following them. I gave her suggestions for edits, but I'm not sure if she included them. Below is the command I run for Pecan.
 
+```
 pecanpie -o [directory to create] -b [background proteome.txt] -n [blib file name] --isolationSchemeType BOARDER --pecanMemRequest [Gb] [mzML file path list name] [peptide file path name] [isolation scheme file name] --fido --jointPercolator
+```
 
 This step will be fast, but is just setting up the real pecan run. Navigate to your newly created directory and run pecan: ./run_search.sh
 
