@@ -35,7 +35,7 @@ preprint: https://peerj.com/preprints/704/
 4) **Puget Sound Oly Larval Performance**  
 repo-URL: https://github.com/ksil91/PS-Oly-Larvae-Growth  
 draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing)      
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg) - Paperpile
 
 ---
 
@@ -64,7 +64,7 @@ draft: https://www.authorea.com/users/4974/articles/149442
 8) **Oly Pop Gen (2bRAD - BS)**      
 repo-URL:    
 draft:    
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  -  Mendeley
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  - Paperpile
 
 ---
 
