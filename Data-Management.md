@@ -4,7 +4,6 @@ This page is intended to document all aspects of data management, from the day-t
 # Daily Data on Owl
 Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
 
----
 
 
 Using the Owl NAS to store your data:
