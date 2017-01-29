@@ -35,7 +35,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 #NGS Data Management Plan
 
-**Raw Data**
+**Raw Data**    
 1) As sequencing facility provdes data, files are downloaded to our local NAS (owl), in the root `nightingales` directory.  http://owl.fish.washington.edu/nightingales/
 
 2) The [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is updated.
@@ -45,7 +45,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 - deleting all rows in the Nightingales Google Fusion Table (Edit > Delete all rows)
 - Importing data from the Nightingales Google Spreadsheet (File > Import more rows...)
 
-**Backup**
+**Backup**    
 * The Google Docs spreadsheet [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is backed up on a regular basis? by downloading tab-delimited file and pushing to LabDocs Repository, with the file name `Nightingales.tsv`
 
 * The nightingales directory on owl is backed up to Amazon Glacier. This is accessible by .......?
