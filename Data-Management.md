@@ -1,8 +1,11 @@
+This page is intended to document all aspects of data management, from the day-to-day, formal NGS and proteomics plans, and general archiving options.
+
+
+# Daily Data on Owl
 Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
 
 ---
 
-_Archiving data_
 
 Using the Owl NAS to store your data:
 
@@ -28,3 +31,32 @@ _All folders need to contain a readme file._
 The readme files should be plain text (i.e. do not create/edit the file with a word processor like Microsoft Word or LibreOffice Writer) and should describe the contents of the folder. If there are directories in the same folder as your readme file, the directory names should be listed and a brief description of their contents should be provided.
 
 _Please refrain from using any non alpha-numeric (including spaces) in file and folder names._
+
+---
+
+#NGS Data Management Plan
+
+**Raw Data**
+1) As sequencing facility provdes data, files are downloaded to our local NAS (owl), in the root `nightingales` directory.  http://owl.fish.washington.edu/nightingales/
+
+2) The [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is updated.
+
+3) Update the Nightingales Google Fusion Table with new information from the Nightingales Google Spreadsheet.  This is accomplished by:
+
+- deleting all rows in the Nightingales Google Fusion Table (Edit > Delete all rows)
+- Importing data from the Nightingales Google Spreadsheet (File > Import more rows...)
+
+**Backup**
+* The Google Docs spreadsheet [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is backed up on a regular basis? by downloading tab-delimited file and pushing to LabDocs Repository, with the file name `Nightingales.tsv`
+
+* The nightingales directory on owl is backed up to Amazon Glacier. This is accessible by .......?
+
+
+
+**SRA Upload**
+...
+
+
+---
+
+# Proteomics Data Management Plan
