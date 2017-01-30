@@ -36,14 +36,22 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 #NGS Data Management Plan
 
 **Raw Data**    
-1) As sequencing facility provdes data, files are downloaded to our local NAS (owl), in the root `nightingales` directory.  http://owl.fish.washington.edu/nightingales/
+1. As sequencing facility provdes data, files are downloaded to our local NAS (owl), in the correct species subdirectory within `nightingales`.  http://owl.fish.washington.edu/nightingales/
 
-2) The [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is updated.
+2. MD5 checksums are generated and compared to those supplied by the sequencing facility.
 
-3) Update the Nightingales Google Fusion Table with new information from the Nightingales Google Spreadsheet.  This is accomplished by:
+  1. Append the generated MD5 checksums to the `checksums.md5` file. If that file does not yet exist, create it, and add the generated checksums to the new `checksums.md5` file.
 
-- deleting all rows in the Nightingales Google Fusion Table (Edit > Delete all rows)
-- Importing data from the Nightingales Google Spreadsheet (File > Import more rows...)
+3. The [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is updated.
+
+  1. Each library (i.e. each sample with a unique sequencing barcode) is entered in its own row.
+  2. Each library receives a unique, incremented `Library_ID` number.
+  3. Each library receives a `Library_name`; this may or may not be unique.
+
+4. Update the Nightingales Google Fusion Table with new information from the Nightingales Google Spreadsheet.  This is accomplished by:
+
+  1. Deleting all rows in the Nightingales Google Fusion Table (Edit > Delete all rows)
+  2. Importing data from the Nightingales Google Spreadsheet (File > Import more rows...)
 
 **Backup**    
 * The Google Docs spreadsheet [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is backed up on a regular basis? by downloading tab-delimited file and pushing to LabDocs Repository, with the file name `Nightingales.tsv`
