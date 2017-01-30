@@ -59,3 +59,11 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 ---
 
 # Proteomics Data Management Plan
+
+**Raw Data**    
+1) As sequencing facility provides data, files are downloaded to our local NAS (owl), in the root `phainopepla` directory.  http://owl.fish.washington.edu/phainopepla/
+
+As opposed to the NGS data, these data will be organized based on date.
+
+2) The [Spreadsheet](https://docs.google.com/) is updated.
+
