@@ -45,6 +45,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 3. The [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is updated.
 
   1. Each library (i.e. each sample with a unique sequencing barcode) is entered in its own row.
+  2. `SeqID` is the base name of the sequencing file (i.e. no file extensions like ".fq.gz" or ".gz")
   2. Each library receives a unique, incremented `Library_ID` number.
   3. Each library receives a `Library_name`; this may or may not be unique.
 
