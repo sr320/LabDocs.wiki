@@ -115,4 +115,7 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/1zQf4XiqQrEG0r3dHTzfgk
 
 ---
 
+16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
 MORE?
