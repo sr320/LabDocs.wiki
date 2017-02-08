@@ -82,8 +82,8 @@ repo-URL: https://osf.io/3xf6m/
 --- 
 
 11) **Oyster Hatchery Larvae Proteomics**       
-repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae 
-draft: [Google Doc](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRbyfmFUEQoyLej-O5a978/edit?usp=sharing)
+repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae  
+draft: [Google Doc](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRbyfmFUEQoyLej-O5a978/edit?usp=sharing)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 ---
