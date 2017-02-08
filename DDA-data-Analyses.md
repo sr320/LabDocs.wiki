@@ -11,18 +11,28 @@ for file in ~/Documents/rhonda2016oyster/trochophora/C_gigas_proteome2016/201612
 ```
 
 
-
-
 2. Search files against a protein sequence database using Comet. 
-You will need: 
 
-- Comet installed and an appropriate comet.params file
+For this step you will need three items:
 
-- Your raw experimental files (excluding blanks and QCs) in one directory
+- A protein database for your target organism, i.e. Crassostrea gigas proteome (contigs.fasta.transdecoder.pep) with the addition of three contaminant files (contam.other, contam.human, and contam.bovin).
 
-- a protein sequence fasta file that you expect is a good match to your acquired data
+- .mzXML files in one directory (excluding blanks and QCs)
 
-I usually soft link my files to a specific search directory (link -s). The comet.params file must be in the same directory. Make sure your parameters reflect the type of data you have and that the database path is correct. More details can be found on the UWPR website. It is good practice to include a decoy search.
+- A comet.params files which I downloaded from this website. I chose the comet.params.high-low high res MS1 and low res MS2 e.g. Velos-Orbitrap.
+
+All these files need to be in the same directory. Comet will produce pep.xml files for all your samples.
+
+Example code to conduct  searches:
+
+`!/home/shared/comet/comet.2016012.linux.exe -PPcomet.params.high-low -Dcontigs_contam.fasta.transdecoder.pep 20161205_Sample_*.mzXML`
+
+
+
+
+
+
+Notes: Make sure your parameters reflect the type of data you have and that the database path is correct. More details can be found on the UWPR website. It is good practice to include a decoy search.
 If searching all files in the directory, you can simply type: runCometQ *.raw
 
 
