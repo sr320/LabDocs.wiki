@@ -23,10 +23,10 @@ I usually run TPP in the same directory as my Comet searches. You need to run it
 I use a p-value cut-off for my peptide probability of 0.9, but this can be changed depending on what you want.
 For each file, run: xinteract -p0.9 -OAp -dDECOY_ -N[file name without pep.xml] file name.pep.xml
 
-3. ABACUS will correlate protein inferences across your sample files so that a single protein will be associated with each peptide.
+3. [ABACUS](http://onlinelibrary.wiley.com/doi/10.1002/pmic.201000650/abstract) will correlate protein inferences across your sample files so that a single protein will be associated with each peptide.
 You will need:
 
-- ABACUS installed
+- [ABACUS installed](https://sourceforge.net/projects/abacustpp/files/)
 
 - interact -....pep.xml files from TPP
 
