@@ -1,5 +1,19 @@
-Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). @Ellior2 will be following these steps, Laura and Yaamini will be doing something slightly different and should see notes on DIA analysis.
-1. Search files against a protein sequence database using Comet. 
+Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). 
+
+---
+1. Data has to be converted:
+
+The MS creates .raw files and to run peptide searches in Comet you should convert the files into .mzXML files.
+
+Example of code:    
+```
+for file in ~/Documents/rhonda2016oyster/trochophora/C_gigas_proteome2016/20161205Sample*.raw do no_path=${file##*/} no_ext=${no_path%.raw} WINEPREFIX=~/.wine32 wine ReAdW.2016010.msfilereader.exe "no_ext".mzXML done
+```
+
+
+
+
+2. Search files against a protein sequence database using Comet. 
 You will need: 
 
 - Comet installed and an appropriate comet.params file
