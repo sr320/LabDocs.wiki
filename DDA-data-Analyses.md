@@ -1,4 +1,4 @@
-Here are general guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). @Ellior2 will be following these steps, Laura and Yaamini will be doing something slightly different and should see notes on DIA analysis.
+Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). @Ellior2 will be following these steps, Laura and Yaamini will be doing something slightly different and should see notes on DIA analysis.
 1. Search files against a protein sequence database using Comet. 
 You will need: 
 
