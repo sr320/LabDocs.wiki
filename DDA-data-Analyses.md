@@ -31,4 +31,5 @@ You will need:
 - interact -....pep.xml files from TPP
 
 - An Abacus parameters file
-Details can be found on the UWPR tools page. Once ABACUS runs, you will have a .tsv file with all your files joined together and corresponding spectral counts and normalized spectral abundance factor (NSAF), which will be your proxy for protein abundance.
+
+Example usage be found on the [UWPR tools page](http://proteomicsresource.washington.edu/protocols06/Abacus/) (note: the usage is specific to UWPR and may not be directly applicable to our usage). Once ABACUS runs, you will have a .tsv file with all your files joined together and corresponding spectral counts and normalized spectral abundance factor (NSAF), which will be your proxy for protein abundance.
