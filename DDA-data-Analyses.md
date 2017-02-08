@@ -110,3 +110,8 @@ See Jupyter notebook
 
 Written on February 5, 2017
   
+
+---
+via Rhonda's paper
+Mass Spectrometry and Bioinformatics
+We used shotgun proteomics, a gel-free data-dependent method using high performance liquid chromatography (HPLC) and tandem mass spectrometry (MS/MS) to identify larval mortality protein biomarkers. This technique was pioneered for the application in Pacific oysters in the Roberts lab at the University of Washington and published in Timmins-Schiffman et al 2013 and 2014. Resulting peptides were analyzed using the high resolution and accurate Orbitrap Fusion Lumos Mass Spectrometer at the University of Washington Proteomics Resource. The raw files were searched against a Pacific oyster protein database using Comet (Eng et al. 2012). The Trans Proteomic Pipeline (Eng et al. 1994; Eng et al. 2008) was used to calculate statistics associated with peptide to protein matches (p-value cut-off for peptide probability used was 0.9). We used Abacus (Fermin et al. 2011) to correlate protein inferences across samples and obtain a single protein identification for each peptide. Using Qspec (Choi et al. 2008) we identified differentially expressed proteins between living and dying oyster seed.
