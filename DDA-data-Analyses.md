@@ -3,7 +3,7 @@ Guidelines for analysis of data dependent acquisition acquired mass spectra (or,
 ---
 ### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
 
-  - Linux only
+  - Linux only (_if using Windows, do not need to convert_)
   - Requires wine
   - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW); this is part of the [Trans-Proteomic Pipeline (TPP) package](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).    
 
@@ -15,6 +15,7 @@ WINEPREFIX=~/.wine32 ReAdW.2016010.msfilereader.exe \
 20161205_Sample_1.mzXML
 ```
 
+uncertified example:    
 ```
 for file in *.raw
     do
