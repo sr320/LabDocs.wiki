@@ -165,6 +165,10 @@ Pecan (?)
 
      path = /home/shared/pecan
 
+ProteinDigestionSimulator (2.2.6318.19320)
+
+     path = /home/shared/ProtDigSim (note: This only works for the srlab user account)
+
 ReAdW (4.3.1)
 
      path = /home/shared/ReAdW/ReAdW.2016012.msfilereader.exe
