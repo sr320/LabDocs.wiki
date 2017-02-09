@@ -1,9 +1,9 @@
 Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). 
 
+Instructions are specifically written for use on the Roberts Lab computer called Emu. Emu runs Linux (Ubuntu 16.04LTS). These instructions will not work on other lab computers.
 ---
 ### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
 
-  - Linux only (_if using Windows, do not need to convert_)
   - Requires wine
   - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW); this is part of the [Trans-Proteomic Pipeline (TPP) package](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).    
 
