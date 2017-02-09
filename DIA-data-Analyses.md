@@ -1,5 +1,9 @@
-This is the workflow that @Ellior2 is following for OOSP and that @laurahspencer and @yaaminiv will be following for their data. I think it is a little less intuitive than the DDA pipeline, but I will try to explain it.
-1. Using PECAN, create a peptide spectral library from your data. PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment.
+Note this might be a little less intuitive than the DDA pipeline.
+
+
+### 1). Using PECAN, create a peptide spectral library from your data. 
+
+PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment.
 You will need:
 
 - PECAN installed
