@@ -11,7 +11,7 @@ for file in *.raw
     do
     no_path=${file##*/}
     no_ext=${no_path%.raw}
-    WINEPREFIX=~/.wine32 wine ReAdW.2016010.msfilereader.exe "$no_ext".mzXML
+    WINEPREFIX=~/.wine32 wine ReAdW.2016010.msfilereader.exe "$file" "$no_ext".mzXML
     done
 ```
 
@@ -23,7 +23,7 @@ Runs a for loop that looks for any ```.raw``` files in the current directory.
 
 ```no_ext=${no_path%.raw}``` - This removes the ```.raw``` extension from the filename stored in the ```no_path``` variable. It saves this extension-less filename in a new variable called ```no_ext```.
 
-```WINEPREFIX=~/.wine32 wine ReAdW.2016010.msfilereader.exe "$no_ext".mzXML``` - Calls the ```wine``` program to run the ```ReAdW``` program. Operates on the current file stored in the variable ```$no_ext``` and appends a new extension, ```.mzXML```
+```WINEPREFIX=~/.wine32 wine ReAdW.2016010.msfilereader.exe "$no_ext".mzXML``` - Calls the ```wine``` program to run the ```ReAdW``` program. Operates on the current file (```$file```), and writes the output to a new file using the value stored in the variable ```$no_ext``` and appends a new extension, ```.mzXML```
 
 ---
 
