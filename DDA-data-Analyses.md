@@ -20,7 +20,7 @@ for file in *.raw
 
 Explanation:
 
-Runs a for loop that looks for any ```.raw``` files in the current directory.
+```for file in *.raw``` - Runs a for loop that looks for any ```.raw``` files in the current directory. Each file is stored in a the variable called ```file```.
 
 ```no_path=${file##*/}``` - This removes the path from the current .raw file and stores it in the variable called ```no_path```
 
