@@ -1,7 +1,7 @@
 Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). 
 
 ---
-Convert mass spec (MS) .raw files .mzXML files for use in Comet
+### Convert mass spec (MS) .raw files .mzXML files for use in Comet
   - Linux only
   - Requires wine
   - Requires [ReAdW](); this is part of the [Trans-Proteomic Pipeline (TPP) package](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).
@@ -27,7 +27,7 @@ Runs a for loop that looks for any ```.raw``` files in the current directory.
 
 ---
 
-Search files against a protein sequence database using Comet. 
+### Search files against a protein sequence database using Comet. 
 
 For this step you will need three items:
 
