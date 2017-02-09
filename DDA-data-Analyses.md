@@ -1,7 +1,7 @@
 Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). 
 
 ---
-### Convert mass spec (MS) .raw files .mzXML files for use in Comet
+### 1) Convert mass spec (MS) .raw files .mzXML files for use in Comet
   - Linux only
   - Requires wine
   - Requires [ReAdW](); this is part of the [Trans-Proteomic Pipeline (TPP) package](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).
@@ -27,7 +27,7 @@ Runs a for loop that looks for any ```.raw``` files in the current directory.
 
 ---
 
-### Search files against a protein sequence database using Comet. 
+### 2) Search files against a protein sequence database using Comet. 
 
 For this step you will need three items:
 
@@ -44,26 +44,22 @@ Example code to conduct  searches:
 `!/home/shared/comet/comet.2016012.linux.exe -PPcomet.params.high-low -Dcontigs_contam.fasta.transdecoder.pep 20161205_Sample_*.mzXML`
 
 
-
-
-
-
 Notes: Make sure your parameters reflect the type of data you have and that the database path is correct. More details can be found on the UWPR website. It is good practice to include a decoy search.
 If searching all files in the directory, you can simply type: runCometQ *.raw
 
 
 ---
-2. Calculate statistics associated with peptide and protein IDs using the Trans Proteomic Pipeline (Peptide and Protein Prophet). 
+### 3) Calculate statistics associated with peptide and protein IDs using the Trans Proteomic Pipeline (Peptide and Protein Prophet). 
 What you will need:
 
 - TPP installed
-
 - pep.xml search results from Comet
-I usually run TPP in the same directory as my Comet searches. You need to run it on each file individually, but each analysis is relatively fast.
-I use a p-value cut-off for my peptide probability of 0.9, but this can be changed depending on what you want.
-For each file, run: xinteract -p0.9 -OAp -dDECOY_ -N[file name without pep.xml] file name.pep.xml
 
-3. [ABACUS](http://onlinelibrary.wiley.com/doi/10.1002/pmic.201000650/abstract) will correlate protein inferences across your sample files so that a single protein will be associated with each peptide.
+Notes: Commonly run TPP in the same directory as my Comet searches. You need to run it on each file individually, but each analysis is relatively fast. Common to use p-value cut-off for peptide probability of 0.9, but this can be changed depending on what you want. For each file, run: `xinteract -p0.9 -OAp -dDECOY_ -N[file name without pep.xml] file name.pep.xml`
+
+---
+
+### 4) [ABACUS](http://onlinelibrary.wiley.com/doi/10.1002/pmic.201000650/abstract) will correlate protein inferences across your sample files so that a single protein will be associated with each peptide.
 You will need:
 
 - [ABACUS installed](https://sourceforge.net/projects/abacustpp/files/)
