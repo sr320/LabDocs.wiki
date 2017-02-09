@@ -7,7 +7,7 @@ Guidelines for analysis of data dependent acquisition acquired mass spectra (or,
 
   - Linux only
   - Requires wine
-  - Requires [ReAdW](); this is part of the [Trans-Proteomic Pipeline (TPP) package](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).    
+  - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW); this is part of the [Trans-Proteomic Pipeline (TPP) package](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).    
 
 
 Example of code:    
