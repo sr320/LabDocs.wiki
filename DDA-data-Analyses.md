@@ -1,6 +1,7 @@
 Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). 
 
-Instructions are specifically written for use on the Roberts Lab computer called Emu. Emu runs Linux (Ubuntu 16.04LTS). These instructions will not work on other lab computers.
+<em>Instructions are specifically written for use on the Roberts Lab computer called Emu. Emu runs Linux (Ubuntu 16.04LTS). These instructions will not work on other lab computers.</em>
+
 ---
 ### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
 
