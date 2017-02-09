@@ -1,7 +1,7 @@
 Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). 
 
 ---
-### 1) Convert mass spec (MS) .raw files .mzXML files for use in Comet
+### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
 
 ## NOTE: this step is disputed by Emma and needs resolution.
 
