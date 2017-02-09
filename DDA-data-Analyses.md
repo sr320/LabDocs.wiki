@@ -14,6 +14,17 @@ for file in *.raw
     WINEPREFIX=~/.wine32 wine ReAdW.2016010.msfilereader.exe "$no_ext".mzXML
     done
 ```
+
+Explanation:
+
+Runs a for loop that looks for any ```.raw``` files in the current directory.
+
+```no_path=${file##*/}``` - This removes the path from the current .raw file and stores it in the variable called ```no_path```
+
+```no_ext=${no_path%.raw}``` - This removes the ```.raw``` extension from the filename stored in the ```no_path``` variable. It saves this extension-less filename in a new variable called ```no_ext```.
+
+```WINEPREFIX=~/.wine32 wine ReAdW.2016010.msfilereader.exe "$no_ext".mzXML``` - Calls the ```wine``` program to run the ```ReAdW``` program. Operates on the current file stored in the variable ```$no_ext``` and appends a new extension, ```.mzXML```
+
 ---
 
 Search files against a protein sequence database using Comet. 
