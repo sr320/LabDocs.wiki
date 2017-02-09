@@ -22,7 +22,7 @@ Explanation:
 
 ```for file in *.raw``` - Runs a for loop that looks for any ```.raw``` files in the current directory. Each file is stored in a the variable called ```file```.
 
-```no_path=${file##*/}``` - This removes the path from the current .raw file and stores it in the variable called ```no_path```
+```no_path=${file##*/}``` - This removes the path from the current .raw file and stores just the filename in the variable called ```no_path```
 
 ```no_ext=${no_path%.raw}``` - This removes the ```.raw``` extension from the filename stored in the ```no_path``` variable. It saves this extension-less filename in a new variable called ```no_ext```.
 
