@@ -6,7 +6,7 @@ Guidelines for analysis of data dependent acquisition acquired mass spectra (or,
 ### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
 
   - Requires wine
-  - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW); this is part of the [Trans-Proteomic Pipeline (TPP) package](http://tools.proteomecenter.org/wiki/index.php?title=Software:TPP).    
+  - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW).    
 
 
 Example of code:    
@@ -21,7 +21,7 @@ for file in *.raw
 
 Explanation:
 
-```for file in *.raw``` - Runs a for loop that looks for any ```.raw``` files in the current directory. Each file is stored in a the variable called ```file```.
+```for file in *.raw``` - Runs a for loop that looks for any ```.raw``` files in the current directory. Each file is stored in the variable called ```file```.
 
 ```no_path=${file##*/}``` - This removes the path from the current .raw file and stores just the filename in the variable called ```no_path```
 
