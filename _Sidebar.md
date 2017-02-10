@@ -6,3 +6,8 @@
 * [Reverse Transcription](https://github.com/sr320/LabDocs/wiki/Common-Lab-Protocols#reverse_transcription)
 * [qPCR](https://github.com/sr320/LabDocs/wiki/Common-Lab-Protocols#qpcr)
 * [MeDIP](https://github.com/sr320/LabDocs/wiki/Common-Lab-Protocols#medip)
+
+
+#####Informatic Protocols
+*  [DDA Analyses](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses)
+*  [DIA Analyses](https://github.com/sr320/LabDocs/wiki/DIA-data-Analyses)
