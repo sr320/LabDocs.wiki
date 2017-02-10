@@ -91,8 +91,8 @@ Example:
 ```
 /usr/tpp_install/tpp/bin/xinteract \
 -dDECOY_ \
--N20161205_sample_1 \
-20161205_sample_1.pep.xml \
+-N20161205_Sample_1 \
+20161205_Sample_1.pep.xml \
 -p0.9 \
 -OAp
 ```
