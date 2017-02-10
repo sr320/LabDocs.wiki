@@ -53,11 +53,16 @@ Downloaded from this website. I chose the comet.params.high-low high res MS1 and
 
 All these files need to be in the same directory. Comet will produce pep.xml files for all your samples.
 
-*2a* Example code to conduct searches:
+**2a** Example code to conduct searches:
 
-`!/home/shared/comet/comet.2016012.linux.exe -PPcomet.params.high-low -Dcontigs_contam.fasta.transdecoder.pep 20161205_Sample_*.mzXML`
+```
+/home/shared/comet/comet.2016012.linux.exe \
+-PPcomet.params.high-low \
+-Dcontigs_contam.fasta.transdecoder.pep \
+20161205_Sample_*.mzXML
+```
 
-*2b* Example code to conduct searches:
+**2b** Example code to conduct searches:
 ```
 WINEPREFIX=~/.wine32 wine \
 /home/shared/comet/comet.2016012.win32.exe \
