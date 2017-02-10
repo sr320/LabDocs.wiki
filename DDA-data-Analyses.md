@@ -63,7 +63,7 @@ _Note: this step is multi-threaded_
 20161205_Sample_1.mzXML
 ```
 
-**2b** Example code to conduct searches:
+~~**2b** Example code to conduct searches:~~
 ```
 WINEPREFIX=~/.wine32 wine \
 /home/shared/comet/comet.2016012.win32.exe \
