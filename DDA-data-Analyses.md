@@ -55,7 +55,7 @@ Downloaded from this website. I chose the comet.params.high-low high res MS1 and
 All these files need to be in the same directory. Comet will produce pep.xml files for all your samples.
 
 **2a** Example code to conduct searches:
-
+_Note: this step is multi-threaded_
 ```
 /home/shared/comet/comet.2016012.linux.exe \
 -Pcomet.params.high-low \
