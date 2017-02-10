@@ -57,9 +57,9 @@ All these files need to be in the same directory. Comet will produce pep.xml fil
 
 ```
 /home/shared/comet/comet.2016012.linux.exe \
--PPcomet.params.high-low \
--Dcontigs_contam.fasta.transdecoder.pep \
-20161205_Sample_*.mzXML
+-Pcomet.params.high-low \
+-Ddatabase_CgCont.fa \
+20161205_Sample_1.mzXML
 ```
 
 **2b** Example code to conduct searches:
