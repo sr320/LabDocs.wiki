@@ -12,9 +12,9 @@ Guidelines for analysis of data dependent acquisition acquired mass spectra (or,
 Examples of code:    
 
 ```
--WINEPREFIX=~/.wine32 ReAdW.2016010.msfilereader.exe \		
--20161205_Sample_1.raw \		
--20161205_Sample_1.mzXML		
+WINEPREFIX=~/.wine32 ReAdW.2016010.msfilereader.exe \		
+20161205_Sample_1.raw \		
+20161205_Sample_1.mzXML		
 ```
 
 ```
