@@ -1,4 +1,9 @@
 #####[Home](https://github.com/sr320/LabDocs/wiki)
+
+#####Informatic Protocols
+*  [DDA Analyses](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses)
+*  [DIA Analyses](https://github.com/sr320/LabDocs/wiki/DIA-data-Analyses)
+
 #####[Lab Notebook Best Practices](https://github.com/sr320/LabDocs/wiki/Lab-Notebook-Best-Practices)
 #####[Lab Protocols](https://github.com/sr320/LabDocs/wiki/Common-Lab-Protocols)
 * [RNA Isolation](https://github.com/sr320/LabDocs/wiki/Common-Lab-Protocols#rna_isolation)
@@ -8,6 +13,3 @@
 * [MeDIP](https://github.com/sr320/LabDocs/wiki/Common-Lab-Protocols#medip)
 
 
-#####Informatic Protocols
-*  [DDA Analyses](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses)
-*  [DIA Analyses](https://github.com/sr320/LabDocs/wiki/DIA-data-Analyses)
