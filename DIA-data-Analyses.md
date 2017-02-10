@@ -1,6 +1,8 @@
 Note this might be a little less intuitive than the DDA pipeline.
 
 
+### 1) Convert Raw data to mzML.
+
 ### 1). Using PECAN, create a peptide spectral library from your data. 
 
 PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment.
