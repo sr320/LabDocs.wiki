@@ -4,6 +4,7 @@ Guidelines for analysis of data dependent acquisition acquired mass spectra (or,
 
 ---
 ### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
+_This step is optional. You can use .raw files with Comet see Step 2b_
 
   - Requires wine
   - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW).    
@@ -44,16 +45,26 @@ For this step you will need three items:
 
 - A protein database for your target organism, i.e. Crassostrea gigas proteome (contigs.fasta.transdecoder.pep) with the addition of three contaminant files (contam.other, contam.human, and contam.bovin).
 
-- .mzXML files in one directory (excluding blanks and QCs)
+- .mzXML files in one directory (excluding blanks and QCs) - 2a
+- .raw files in one directory (excluding blanks and QCs) - 2b 
 
-- A comet.params files which I downloaded from this website. I chose the comet.params.high-low high res MS1 and low res MS2 e.g. Velos-Orbitrap.
+- A comet.params file.
+Downloaded from this website. I chose the comet.params.high-low high res MS1 and low res MS2 e.g. Velos-Orbitrap.
 
 All these files need to be in the same directory. Comet will produce pep.xml files for all your samples.
 
-Example code to conduct  searches:
+*2a* Example code to conduct searches:
 
 `!/home/shared/comet/comet.2016012.linux.exe -PPcomet.params.high-low -Dcontigs_contam.fasta.transdecoder.pep 20161205_Sample_*.mzXML`
 
+*2b* Example code to conduct searches:
+```
+WINEPREFIX=~/.wine32 wine \
+/home/shared/comet/comet.2016012.win32.exe \
+-Pcomet.params.high-low \
+-Ddatabase_CgCont.fa \
+*.raw
+```
 
 Notes: Make sure your parameters reflect the type of data you have and that the database path is correct. More details can be found on the UWPR website. It is good practice to include a decoy search.
 If searching all files in the directory, you can simply type: runCometQ *.raw
