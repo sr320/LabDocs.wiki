@@ -85,9 +85,15 @@ What you will need:
 
 Notes: Commonly run TPP in the same directory as my Comet searches. You need to run it on each file individually, but each analysis is relatively fast. Common to use p-value cut-off for peptide probability of 0.9, but this can be changed depending on what you want. For each file, run: `xinteract -p0.9 -OAp -dDECOY_ -N[file name without pep.xml] file name.pep.xml`
 
+[xinteract man page](https://gist.github.com/sr320/39f620271896a380f87086d4b61aabd8)
+
 Example:    
 ```
-!/usr/tpp_install/tpp/bin/xinteract -dDECOY_ -N20161205_sample_1 20161205_sample_1.pep.xml -p0.9 -OAp
+!/usr/tpp_install/tpp/bin/xinteract \
+-dDECOY_ \
+-N20161205_sample_1 20161205_sample_1.pep.xml \
+-p0.9 \
+-OAp
 ```
 
 ---
