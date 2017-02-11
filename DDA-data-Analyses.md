@@ -5,7 +5,7 @@ Guidelines for analysis of data dependent acquisition acquired mass spectra (or,
 
 ---
 ### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
-_This step is optional. You can use .raw files with Comet see Step 2b_
+
 
   - Requires wine
   - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW).    
