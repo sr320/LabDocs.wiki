@@ -87,12 +87,23 @@ Notes: Commonly run TPP in the same directory as my Comet searches. You need to 
 
 [xinteract man page](https://gist.github.com/sr320/39f620271896a380f87086d4b61aabd8)
 
-Example:    
+Examples:    
 ```
 /usr/tpp_install/tpp/bin/xinteract \
 -dDECOY_ \
 -N20161205_Sample_1 \
 20161205_Sample_1.pep.xml \
+-p0.9 \
+-OAp
+```
+
+```
+find *xml | \
+xargs basename -s .xml | \
+xargs -I {} /usr/tpp_install/tpp/bin/xinteract \
+-dDECOY_ \
+-N{} \
+{}.xml \
 -p0.9 \
 -OAp
 ```
