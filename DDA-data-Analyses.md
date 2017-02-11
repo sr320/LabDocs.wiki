@@ -99,11 +99,11 @@ Examples:
 
 ```
 find *xml | \
-xargs basename -s .xml | \
+xargs basename -s .pep.xml | \
 xargs -I {} /usr/tpp_install/tpp/bin/xinteract \
 -dDECOY_ \
 -N{} \
-{}.xml \
+{}.pep.xml \
 -p0.9 \
 -OAp
 ```
