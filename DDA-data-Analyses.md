@@ -132,7 +132,12 @@ Once ABACUS runs, you will have a .tsv file with all your files joined together 
 
 Example:     
 
-`!/usr/tpp_install/tpp/bin/ProteinProphet interact*.pep.xml interact-COMBINED.prot.xml`
+```
+/usr/tpp_install/tpp/bin/ProteinProphet \
+interact*.pep.xml \
+interact-COMBINED.prot.xml \
+&>> output.error.PP.log
+```
 
 Make Abacus parameter file, then
 
