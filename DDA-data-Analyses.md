@@ -105,7 +105,8 @@ xargs -I {} /usr/tpp_install/tpp/bin/xinteract \
 -N{} \
 {}.pep.xml \
 -p0.9 \
--OAp
+-OAp \
+&>> output.error.log
 ```
 
 ---
