@@ -143,6 +143,13 @@ Make Abacus parameter file, then
 
 `java -Xmx16g -jar /home/shared/abacus/abacus.jar -p ~/Documents/rhonda/Abacus_parameters.txt`
 
+or
+
+```
+java -Xmx16g -jar /home/shared/abacus/abacus.jar -p \
+Abacus.params
+```
+
 ### 5) Qspec spectral counter which is a web-based program found here. 
 
 Input files need to be in .txt file format. This program finds differntially abundant proteins by giving you a log fold change and z-statistic for each protein. A protein is generally considered significant if it has a log fold change of at least absolute value of 0.5 and a z-stat of at least absolute value of 2.
