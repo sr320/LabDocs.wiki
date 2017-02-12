@@ -163,7 +163,7 @@ FastQC (0.11.5)
 
 Pecan (?)
 
-     path = /home/shared/pecan
+     path = /usr/local/bin/pecan
 
 ProteinDigestionSimulator (2.2.6318.19320)
 
