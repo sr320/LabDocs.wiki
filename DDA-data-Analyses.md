@@ -1,13 +1,12 @@
-Guidelines for analysis of data dependent acquisition acquired mass spectra (or, shotgun proteomics). 
+Guidelines for analysis of **data dependent** acquisition acquired mass spectra (or, shotgun proteomics). 
 
-> Instructions are specifically written for use on the Roberts Lab computer called Emu. Emu runs Linux (Ubuntu 16.04LTS).
-> Currently only the following steps have been validated: Step 1, Step 2a, Step 3.
+> Instructions are written for use on the Roberts Lab computer called Emu. Emu runs Linux (Ubuntu 16.04LTS).
 
 ---
 ### 1) Convert mass spec (MS) .raw files to .mzXML files for use in Comet
 
 
-  - Requires wine
+  - Requires wine (Windows emulator)
   - Requires [ReAdW](http://tools.proteomecenter.org/wiki/index.php?title=Software:ReAdW).    
 
 
@@ -44,17 +43,16 @@ Explanation:
 
 For this step you will need three items:
 
-- A protein database for your target organism, i.e. Crassostrea gigas proteome (contigs.fasta.transdecoder.pep) with the addition of three contaminant files (contam.other, contam.human, and contam.bovin).
+- A protein database for your target organism, [i.e. Crassostrea gigas proteome (contigs.fasta.transdecoder.pep) with the addition of three contaminant files ([contam.other](https://github.com/sr320/nb-2017/blob/master/C_gigas/data/contam.other.fa), [contam.human](https://github.com/sr320/nb-2017/blob/master/C_gigas/data/contam.human.fa), and [contam.bovin](https://github.com/sr320/nb-2017/blob/master/C_gigas/data/contam.bovin.fa).]
 
-- .mzXML files in one directory (excluding blanks and QCs) - 2a
-- .raw files in one directory (excluding blanks and QCs) - 2b 
+- .mzXML files in one directory (_excluding blanks and QCs_)
 
 - A comet.params file.
 Downloaded from this website. I chose the comet.params.high-low high res MS1 and low res MS2 e.g. Velos-Orbitrap.
 
 All these files need to be in the same directory. Comet will produce pep.xml files for all your samples.
 
-**2a** Example code to conduct searches:
+Examples code to conduct searches:
 _Note: this step is multi-threaded_
 ```
 /home/shared/comet/comet.2016012.linux.exe \
@@ -63,18 +61,31 @@ _Note: this step is multi-threaded_
 20161205_Sample_1.mzXML
 ```
 
-~~**2b** Example code to conduct searches:~~
 ```
-WINEPREFIX=~/.wine32 wine \
-/home/shared/comet/comet.2016012.win32.exe \
--Pcomet.params.high-low \
--Ddatabase_CgCont.fa \
-*.raw
+/home/shared/comet/comet.2016012.linux.exe \
+-Pcomet.params.high-low_de \
+-DCg-Giga_cont_AA.fa \
+*.mzXML \
+&>> output.error.comet.log
 ```
 
 Notes: Make sure your parameters reflect the type of data you have and that the database path is correct. More details can be found on the UWPR website. It is good practice to include a decoy search.
-If searching all files in the directory, you can simply type: runCometQ *.raw
 
+A bit of what comet parameter file looks like:
+```
+# comet_version 2016.01 rev. 0
+# Comet MS/MS search engine parameters file.
+# Everything following the '#' symbol is treated as a comment.
+
+database_name = /home/steven/bioinfo/021017b/Cg_Giga_cont_AA.fa
+decoy_search = 1                       # 0=no (default), 1=concatenated search, 2=separate search
+
+num_threads = 0                       # 0=poll CPU to set num threads; else specify num threads directly (max 64)
+
+#
+# masses
+#
+```
 
 ---
 ### 3) Calculate statistics associated with peptide and protein IDs using the Trans Proteomic Pipeline (Peptide and Protein Prophet). 
@@ -150,8 +161,33 @@ java -Xmx16g -jar /home/shared/abacus/abacus.jar -p \
 Abacus.params
 ```
 
+`head` of example abacus parameter file:
+
+```
+#
+# ABACUS parameter file
+# Generated on: 2017Feb07_1919
+#
+
+# Name to give the database
+dbName=ABACUSDB
+
+# Name of protXML file corresponding to merged/combined results
+combinedFile=/home/steven/bioinfo/021217/interact-COMBINED.prot.xml
+
+# The directory that contains the pepXML and protXML files
+srcDir=/home/steven/bioinfo/021217
+
+# The name of the file where results will be saved to
+outputFile=/home/steven/bioinfo/021217/ABACUS_output.tsv
+
+```
+
+
+
+
 ### 5) Qspec spectral counter which is a web-based program found here. 
 
-Input files need to be in .txt file format. This program finds differntially abundant proteins by giving you a log fold change and z-statistic for each protein. A protein is generally considered significant if it has a log fold change of at least absolute value of 0.5 and a z-stat of at least absolute value of 2.
+Input files need to be in .txt file format. This program finds differentially abundant proteins by giving you a log fold change and z-statistic for each protein. A protein is generally considered significant if it has a log fold change of at least absolute value of 0.5 and a z-stat of at least absolute value of 2.
 
 
