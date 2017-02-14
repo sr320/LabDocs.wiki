@@ -183,7 +183,7 @@ outputFile=/home/steven/bioinfo/021217/ABACUS_output.tsv
 
 ```
 
-#### 4b) At this point it would make since to run NMDS to confirm technical replicates are tight. 
+#### 4b) At this point it would make sense to run NMDS to confirm technical replicates are tight. 
 
 Example _might_ be available using [this R code](https://github.com/sr320/supp-geoduck-proteomics/blob/master/R-code/geoduck-gonad-nmds.R) see line 68. Original table [here](https://github.com/sr320/supp-geoduck-proteomics/blob/master/data/Detected-geoduck-proteins.csv)
 
