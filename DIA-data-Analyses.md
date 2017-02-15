@@ -1,12 +1,16 @@
-*Note this might be a little less intuitive than the DDA pipeline. Additionally, the pipeline relies heavily on Windows-based programs.*
+# DIA Analyses
 
-**Basic overview of the DIA pipeline**:
+Data-Independent Mass Spectrometry is a bottom-up proteomics method that separately gathers MS/MS spectra and MS survey spectra. The following workflow describes how to analyze DIA data.
+
+### **Basic overview of the DIA pipeline**:
 
 1) Use PECAN to create a peptide spectral library from data 
 
 2) Get peptide and protein abundance information from Skyline 
 
 This wiki is based partly on the following [Evernote entry](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe). 
+
+*Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies heavily on Windows-based programs.*
 
 # PECAN
 PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
