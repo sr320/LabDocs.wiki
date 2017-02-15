@@ -17,7 +17,7 @@ PECAN correlates your acquired peptide spectra to a database of known sequences 
 
 ### 1. Instal PECAN on the desired machine.
 
-### 2. Install MSConvert on the desired machine.
+### 2. Install MSConvert on the same machine.
 
 ### 3. Convert .raw data files to mzML files using MSConvert
 Output files from a mass spectrometer are in the .raw format, but PECAN requires mzML files. MSConvert is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
