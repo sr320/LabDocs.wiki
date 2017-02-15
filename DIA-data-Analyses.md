@@ -1,21 +1,33 @@
-Note this might be a little less intuitive than the DDA pipeline.
+*Note this might be a little less intuitive than the DDA pipeline. Additionally, the pipeline relies heavily on Windows-based programs.*
 
+The basic overview of the DIA pipeline is to 1) use PECAN to create a peptide spectral library from data and 2) get peptide and protein abundance information from Skyline. This wiki is based partly on the following [Evernote entry](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe). 
 
-### 1) Convert Raw data to mzML.
+# PECAN
+PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
 
-### 1). Using PECAN, create a peptide spectral library from your data. 
+### 1. Instal PECAN on the desired machine.
 
-PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment.
-You will need:
+### 2. Install MSConvert on the desired machine.
 
-- PECAN installed
+### 3. Convert .raw data files to mzML files using MSConvert
+Output files from a mass spectrometer are in the .raw format, but PECAN requires mzML files. MSConvert is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
 
-- raw data files converted to mzML using MSConvert
+Below are the settings required for MSConvert:
 
-- the peptides you want to find in your data - this can be all the peptides in the proteome, in which case you will need to in silico tryptic digest your proteome. The peptide list should be tab delimited with protein name and peptide sequence. Be sure to include your QC peptides.
+![MSConvert-settings](https://raw.githubusercontent.com/sr320/LabDocs/master/img/MSConvert-settings.png)
 
+After the .raw files are converted to mzML files, upload the zML files to the desired folder. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
+
+### 4. Identify peptides you want to find in data
+If you want to identify all of the peptides from a proteome in your data, you will need to do an in silico tryptic digest of the proteome. **The peptide list should be tab delimited, with protein name and peptide sequence.** Quality control peptides should also be appended to this list.
+
+Settings for the in silico tryptic digest (will update on this page soon): https://github.com/sr320/LabDocs/issues/483
+FASTA file of quality control peptides: owl.fish.washington.edu/spartina/January_2017_DNR_Raw_Data/Other_files/P00000_Pierce_prtc.fasta
+
+### 5. 
 - a background proteome - tab delimited file with protein name and peptide sequence. May be the same file as your peptide list.
 
+### 6. 
 - an estimate of the memory needed - I always just ask Sonia, who sits behind me, but I will ask her how to derive a valid estimate
 
 - mzML file path list: I create this using nano in my directory and it is just a list of the path to each mzML that you will include in your analysis.
@@ -24,7 +36,7 @@ You will need:
 
 - isolation scheme: create using nano; list of DIA precursor isolation windows. This will be experiment dependent. You will need to look at your method file to figure this out.
 
-Sonia has instructions here: https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe, but honestly, I had a hard time following them. I gave her suggestions for edits, but I'm not sure if she included them. Below is the command I run for Pecan.
+### 7. Using PECAN, create a peptide spectral library from your data. 
 
 ```
 pecanpie -o [directory to create] -b [background proteome.txt] -n [blib file name] --isolationSchemeType BOARDER --pecanMemRequest [Gb] [mzML file path list name] [peptide file path name] [isolation scheme file name] --fido --jointPercolator
