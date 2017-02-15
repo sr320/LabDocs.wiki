@@ -31,19 +31,22 @@ Settings for the in silico tryptic digest (will update on this page soon): https
 
 FASTA file of quality control peptides: owl.fish.washington.edu/spartina/January_2017_DNR_Raw_Data/Other_files/P00000_Pierce_prtc.fasta
 
-### 5. 
-- a background proteome - tab delimited file with protein name and peptide sequence. May be the same file as your peptide list.
+### 5. Identify a background proteome
+The background proteome should be a tab delimited file with protein names and associated peptide sequences. It can be the same file as the peptide list in Step 4.
 
-### 6. 
-- an estimate of the memory needed - I always just ask Sonia, who sits behind me, but I will ask her how to derive a valid estimate
-
+### 6. Create an mzML file path list
 - mzML file path list: I create this using nano in my directory and it is just a list of the path to each mzML that you will include in your analysis.
 
+### 7. Create a peptide path file
 - peptide path file: create using nano; file path to your peptide list
 
+### 8. Obtain the isolation scheme
 - isolation scheme: create using nano; list of DIA precursor isolation windows. This will be experiment dependent. You will need to look at your method file to figure this out.
 
-### 7. Using PECAN, create a peptide spectral library from your data. 
+### 9. Estimate the memory needed
+- an estimate of the memory needed - I always just ask Sonia, who sits behind me, but I will ask her how to derive a valid estimate
+
+### 10. Using PECAN, create a peptide spectral library from your data.
 
 ```
 pecanpie -o [directory to create] -b [background proteome.txt] -n [blib file name] --isolationSchemeType BOARDER --pecanMemRequest [Gb] [mzML file path list name] [peptide file path name] [isolation scheme file name] --fido --jointPercolator
