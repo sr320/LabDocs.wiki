@@ -1,6 +1,7 @@
 *Note this might be a little less intuitive than the DDA pipeline. Additionally, the pipeline relies heavily on Windows-based programs.*
 
-The basic overview of the DIA pipeline is to:
+Basic overview of the DIA pipeline:
+
 1) use PECAN to create a peptide spectral library from data 
 and 2) get peptide and protein abundance information from Skyline. 
 
