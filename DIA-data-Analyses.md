@@ -28,6 +28,7 @@ After the .raw files are converted to mzML files, upload the zML files to the de
 If you want to identify all of the peptides from a proteome in your data, you will need to do an in silico tryptic digest of the proteome. **The peptide list should be tab delimited, with protein name and peptide sequence.** Quality control peptides should also be appended to this list.
 
 Settings for the in silico tryptic digest (will update on this page soon): https://github.com/sr320/LabDocs/issues/483
+
 FASTA file of quality control peptides: owl.fish.washington.edu/spartina/January_2017_DNR_Raw_Data/Other_files/P00000_Pierce_prtc.fasta
 
 ### 5. 
