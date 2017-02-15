@@ -1,9 +1,10 @@
 *Note this might be a little less intuitive than the DDA pipeline. Additionally, the pipeline relies heavily on Windows-based programs.*
 
-Basic overview of the DIA pipeline:
+**Basic overview of the DIA pipeline**:
 
-1) use PECAN to create a peptide spectral library from data 
-and 2) get peptide and protein abundance information from Skyline. 
+1) Use PECAN to create a peptide spectral library from data 
+
+2) Get peptide and protein abundance information from Skyline 
 
 This wiki is based partly on the following [Evernote entry](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe). 
 
@@ -50,6 +51,8 @@ pecanpie -o [directory to create] -b [background proteome.txt] -n [blib file nam
 This step will be fast, but is just setting up the real pecan run. Navigate to your newly created directory and run pecan: ./run_search.sh
 
 Pecan takes a while to run, especially if you are looking for all possible peptides in your proteome.
+
+#Skyline
 
 2. Get protein and peptide abundance information from Skyline.
 You will need:
