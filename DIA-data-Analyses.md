@@ -1,6 +1,10 @@
 *Note this might be a little less intuitive than the DDA pipeline. Additionally, the pipeline relies heavily on Windows-based programs.*
 
-The basic overview of the DIA pipeline is to 1) use PECAN to create a peptide spectral library from data and 2) get peptide and protein abundance information from Skyline. This wiki is based partly on the following [Evernote entry](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe). 
+The basic overview of the DIA pipeline is to:
+1) use PECAN to create a peptide spectral library from data 
+and 2) get peptide and protein abundance information from Skyline. 
+
+This wiki is based partly on the following [Evernote entry](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe). 
 
 # PECAN
 PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
