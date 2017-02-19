@@ -31,7 +31,20 @@ After the .raw files are converted to mzML files, upload the zML files to the de
 ### 4. Identify peptides you want to find in data
 If you want to identify all of the peptides from a proteome in your data, you will need to do an in silico tryptic digest of the proteome. **The peptide list should be tab delimited, with protein name and peptide sequence.** Quality control peptides should also be appended to this list.
 
-Settings for the in silico tryptic digest (will update on this page soon): https://github.com/sr320/LabDocs/issues/483
+Settings for the in silico tryptic digest, as discussed on [Issue #483](https://github.com/sr320/LabDocs/issues/483)
+To execute digest, on tab 2 select "Parse and Digest"
+
+Tab #1 - note: "Delimited Input File Options" depends on the format of your fasta file. This one only has protein ID and sequence.
+![PDS tab 1](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings1.png?raw=true)
+
+Tab #2
+![PDS tab 2](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings2.png?raw=true)
+
+Tab #3 (use default settings)
+![PDS tab 3](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings3.png?raw=true)
+
+Tab #4 (use default settings)
+![PDS tab 4](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings4.png?raw=true)
 
 FASTA file of quality control peptides: owl.fish.washington.edu/spartina/January_2017_DNR_Raw_Data/Other_files/P00000_Pierce_prtc.fasta
 
