@@ -324,6 +324,8 @@ This protocol is written for DNA isolation from Graham-positive bacteria. Graham
 
 This protocol has not been tested for isolation of DNA from eukaryotic organisms captured on water filters.
 
+DAY 1
+
 1. Add 400uL of Buffer AL to tube(s).
 
 2. Cut water filter(s) into ~13 equal size strips (assuming filters are ~50mm diameter).
@@ -336,10 +338,12 @@ This protocol has not been tested for isolation of DNA from eukaryotic organisms
 
 6. Incubate O/N at 56C.
 
-7. Add 400uL of 100% EtOH to tube(s).
+DAY 2
 
-8. Vortex at high speed for ~30 seconds.
+1. Add 400uL of 100% EtOH to tube(s).
 
-9. Follow manufacturer's protocol for remainder of procedure.
+2. Vortex at high speed for ~30 seconds.
 
-10. Elution volume of 100uL of Buffer AE is recommended, but should be adjusted empirically for a given sample type.
+3. Follow manufacturer's protocol for remainder of procedure.
+
+4. Elution volume of 100uL of Buffer AE is recommended, but should be adjusted empirically for a given sample type.
