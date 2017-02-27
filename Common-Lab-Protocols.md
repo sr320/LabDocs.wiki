@@ -299,7 +299,7 @@ Based on [DNeasy Blood & Tissue Kit protocol](https://github.com/sr320/LabDocs/b
 
 
 #####Reagents:
-- DNeasy Blood & Tissue Kit ([Qiagen: 69504 (50 sample prep)](https://www.qiagen.com/us/shop/sample-technologies/dna/dna-preparation/dneasy-blood-and-tissue-kit/?autoSuggest=true#orderinginformation))
+- DNeasy Blood & Tissue Kit ([Qiagen: 69504 (50 sample prep)](https://www.qiagen.com/us/shop/sample-technologies/dna/dna-preparation/dneasy-blood-and-tissue-kit/?autoSuggest=true#orderinginformation)) ([SOP](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#qiagen_kits))
 
 - 100% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#ethanol)
 
