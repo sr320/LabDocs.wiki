@@ -291,3 +291,24 @@ DAY 3
 9. Quantify DNAs.
 
 ---
+###<a name="DNA_isolation_from_water_filters"></a>DNA Isolation from Water Filters
+####Standard Operating Protocol (SOP)
+Written 20170227 by Sam White
+
+
+#####Reagents:
+- Qiagen DNeasy Blood & Tissue Kit
+
+#####Personal Protective Equipment (PPE):
+- Gloves
+
+#####Equipment:
+- Room temp microfuge
+- 2mL snap-cap tubes
+
+
+####Procedure
+#####Total Time: 2 days
+#####Cost/sample:
+
+Notes: This protocol uses twice the volume of the Qiagen-supplied reagent, Buffer AL. Depending on needs, additional Buffer AL may be required in order to process an entire kit's worth of samples.
