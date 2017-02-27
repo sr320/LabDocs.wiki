@@ -328,17 +328,23 @@ NOTES:
 
 DAY 1
 
-1. Add 400uL of Buffer AL to tube(s).
+1. Read the SOPs for each of the reagents used in this protocol.
 
-2. Cut water filter(s) into ~13 equal size strips (assuming filters are ~50mm diameter).
+2. Read the manufacturer's [DNeasy Blood & Tissue Kit protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Qiagen_DNeasy_Blood_and_Tissue.pdf)
 
-3. Insert strips into tube(s) with collection-side facing out.
+3. Read <em>this</em> protocol.
 
-4. Add 50uL of Proteinase K to tube(s).
+4. Add 400uL of Buffer AL to tube(s).
 
-5. Vortex at high speed for ~30 seconds.
+5. Cut water filter(s) into ~13 equal size strips (assuming filters are ~50mm diameter).
 
-6. Incubate O/N at 56C.
+6. Insert strips into tube(s) with collection-side facing out.
+
+7. Add 50uL of Proteinase K to tube(s).
+
+8. Vortex at high speed for ~30 seconds.
+
+9. Incubate O/N at 56C.
 
 DAY 2
 
