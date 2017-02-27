@@ -297,7 +297,7 @@ Written 20170227 by Sam White
 
 
 #####Reagents:
-- Qiagen DNeasy Blood & Tissue Kit
+- [DNeasy Blood & Tissue Kit](https://www.qiagen.com/us/shop/sample-technologies/dna/dna-preparation/dneasy-blood-and-tissue-kit/?autoSuggest=true#orderinginformation) (Qiagen; 50 sample prep cat: 69504)
 
 #####Personal Protective Equipment (PPE):
 - Gloves
