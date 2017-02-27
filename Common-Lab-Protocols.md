@@ -295,24 +295,51 @@ DAY 3
 ####Standard Operating Protocol (SOP)
 Written 20170227 by Sam White
 
+Based on [DNeasy Blood & Tissue Kit protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Qiagen_DNeasy_Blood_and_Tissue.pdf)
+
 
 #####Reagents:
-- [DNeasy Blood & Tissue Kit](https://www.qiagen.com/us/shop/sample-technologies/dna/dna-preparation/dneasy-blood-and-tissue-kit/?autoSuggest=true#orderinginformation) (Qiagen; 50 sample prep cat: 69504)
+- DNeasy Blood & Tissue Kit ([Qiagen: 69504 (50 sample prep)](https://www.qiagen.com/us/shop/sample-technologies/dna/dna-preparation/dneasy-blood-and-tissue-kit/?autoSuggest=true#orderinginformation))
+
+- 100% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#ethanol)
 
 #####Personal Protective Equipment (PPE):
 - Gloves
 
 #####Equipment:
+- Heating block/incubator at 56C
 - Room temp microfuge
-- 2mL snap-cap tubes
+- 2mL microfuge tubes ([Genesee: 22-283A](https://geneseesci.com/shop-online/product-details/?product=22-283A))
 
 
 ####Procedure
 #####Total Time: 2 days
-#####Cost/sample:
+#####Cost/sample: ~$2.75
 
 Notes: This protocol uses twice the volume of the Qiagen-supplied reagent, Buffer AL. Depending on needs, additional Buffer AL may be required in order to process an entire kit's worth of samples.
+
+This protocol uses twice the volume of the Qiagen-supplied reagent, . Depending on needs, additional Proteinase K may be required in order to process an entire kit's worth of samples.
 
 This protocol is written for DNA isolation from Graham-positive bacteria. Graham-negative bacteria requires Buffer ATL.
 
 This protocol has not been tested for isolation of DNA from eukaryotic organisms captured on water filters.
+
+1. Add 400uL of Buffer AL to tube(s).
+
+2. Cut water filter(s) into ~13 equal size strips (assuming filters are ~50mm diameter).
+
+3. Insert strips into tube(s) with collection-side facing out.
+
+4. Add 50uL of Proteinase K to tube(s).
+
+5. Vortex at high speed for ~30 seconds.
+
+6. Incubate O/N at 56C.
+
+7. Add 400uL of 100% EtOH to tube(s).
+
+8. Vortex at high speed for ~30 seconds.
+
+9. Follow manufacturer's protocol for remainder of procedure.
+
+10. Elution volume of 100uL of Buffer AE is recommended, but should be adjusted empirically for a given sample type.
