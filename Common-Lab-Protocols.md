@@ -312,3 +312,7 @@ Written 20170227 by Sam White
 #####Cost/sample:
 
 Notes: This protocol uses twice the volume of the Qiagen-supplied reagent, Buffer AL. Depending on needs, additional Buffer AL may be required in order to process an entire kit's worth of samples.
+
+This protocol is written for DNA isolation from Graham-positive bacteria. Graham-negative bacteria requires Buffer ATL.
+
+This protocol has not been tested for isolation of DNA from eukaryotic organisms captured on water filters.
