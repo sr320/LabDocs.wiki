@@ -316,13 +316,15 @@ Based on [DNeasy Blood & Tissue Kit protocol](https://github.com/sr320/LabDocs/b
 #####Total Time: 2 days
 #####Cost/sample: ~$2.75
 
-Notes: This protocol uses twice the volume of the Qiagen-supplied reagent, Buffer AL. Depending on needs, additional Buffer AL may be required in order to process an entire kit's worth of samples.
+NOTES: 
 
-This protocol uses twice the volume of the Qiagen-supplied reagent, . Depending on needs, additional Proteinase K may be required in order to process an entire kit's worth of samples.
+- _This protocol uses twice the volume of the Qiagen-supplied reagent, Buffer AL. Depending on needs, additional Buffer AL may be required in order to process an entire kit's worth of samples._
 
-This protocol is written for DNA isolation from Graham-positive bacteria. Graham-negative bacteria requires Buffer ATL.
+- _This protocol uses twice the volume of the Qiagen-supplied reagent, . Depending on needs, additional Proteinase K may be required in order to process an entire kit's worth of samples._
 
-This protocol has not been tested for isolation of DNA from eukaryotic organisms captured on water filters.
+- _This protocol is written for DNA isolation from Graham-positive bacteria. Graham-negative bacteria requires Buffer ATL._
+
+- _This protocol has not been tested for isolation of DNA from eukaryotic organisms captured on water filters._
 
 DAY 1
 
