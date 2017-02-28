@@ -29,14 +29,16 @@ Below are the settings required for MSConvert:
 After the .raw files are converted to mzML files, upload the zML files to the desired folder. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
 ### 4. Obtain a list of peptides you want to identify in your sample.
-The peptide list must be a tab delimited FASTA file, with protein name and protein sequence. When interested in all proteins in the sample (characteristic of shotgun proteomics), the this list is a reference transcriptome for the organism of interest. 
+The peptide list must be a tab delimited FASTA file, with protein name and protein sequence. When interested in all proteins in the sample (characteristic of shotgun proteomics), the this list is a reference transcriptome for the organism of interest. Here are some shortcuts to reference transcriptomes of interest:
 
-**C. gigas transcriptome**:
-**O. lurida transcriptome**:
-**P. generosa transcriptome**:
+[C. gigas transcriptome]()
+
+[O. lurida transcriptome](http://owl.fish.washington.edu/halfshell/bu-data-genomic/tentacle/OlyO_v6_transcriptome.fa)
+
+[P. generosa transcriptome]()
 
 ### 5. Append Quality Control peptides to your background list.
-Quality Control peptides can vary on a case-by-case basis. The QC peptide list for the January 2017 Lumos run can be found [here](owl.fish.washington.edu/spartina/January_2017_DNR_Raw_Data/Other_files/P00000_Pierce_prtc.fasta)
+Quality Control peptides can vary on a case-by-case basis. A tabular version of the QC peptide list for the January 2017 Lumos run can be found [here](owl.fish.washington.edu/generosa/Generosa_DNR/Pierce_PRTC.tabular)
 
 The final file, after appending the QC peptides, will contain both the peptides of interest list QC peptides in a tab delimited FASTA format with protein name and sequence.
 
