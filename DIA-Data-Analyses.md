@@ -46,25 +46,21 @@ The final file, after appending the QC peptides, will contain both the peptides 
 
 ### 7. Run an in silico tryptic digest of your peptides of interest + QC peptides.
 
-Settings for the in silico tryptic digest, as discussed on [Issue #483](https://github.com/sr320/LabDocs/issues/483).
-
-Tab #1
-
-*Note: "Delimited Input File Options" depends on the format of your fasta file. This one only has protein ID and sequence.*
+Settings for the in silico tryptic digest, as discussed on [Issue #483](https://github.com/sr320/LabDocs/issues/483). Each screenshot refers to a different tab in the program window. The screenshots are sequentially (Tab #1-Tab #4).
 
 ![PDS tab 1](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings1.png?raw=true)
 
-Tab #2
+*Note: "Delimited Input File Options" depends on the format of your fasta file. This one only has protein ID and sequence.*
 
 ![PDS tab 2](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings2.png?raw=true)
 
-Tab #3 (use default settings)
-
 ![PDS tab 3](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings3.png?raw=true)
 
-Tab #4 (use default settings)
+*Note: Use default settings*
 
 ![PDS tab 4](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings4.png?raw=true)
+
+*Note: Use default settings*
 
 To execute digest, on select "Parse and Digest" on Tab #2.
 
