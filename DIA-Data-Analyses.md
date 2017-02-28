@@ -15,7 +15,7 @@ This wiki is based partly on the following [Evernote entry](https://www.evernote
 # PECAN
 PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
 
-### 1. Instal PECAN on the desired machine.
+### 1. Instal [PECAN](https://bitbucket.org/maccosslab/pecan/overview) on the desired machine.
 
 ### 2. Install [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) on the same machine.
 
