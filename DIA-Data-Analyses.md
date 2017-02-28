@@ -33,8 +33,6 @@ The peptide list must be a tab delimited FASTA file, with protein name and prote
 
 [C. gigas proteome](http://owl.fish.washington.edu/halfshell/bu-git-repos/nb-2017/C_gigas/data/Cg_Gigaton_proteins.fa)
 
-[C. gigas proteome with human contaminants](http://owl.fish.washington.edu/halfshell/bu-git-repos/nb-2017/C_gigas/data/Cg_Giga_cont_AA.fa)
-
 [P. generosa proteome]()
 
 ### 5. Append Quality Control peptides to your background list.
