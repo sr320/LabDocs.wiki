@@ -49,6 +49,7 @@ The final file, after appending the QC peptides, will contain both the peptides 
 Settings for the in silico tryptic digest, as discussed on [Issue #483](https://github.com/sr320/LabDocs/issues/483).
 
 Tab #1
+
 *Note: "Delimited Input File Options" depends on the format of your fasta file. This one only has protein ID and sequence.*
 
 ![PDS tab 1](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings1.png?raw=true)
