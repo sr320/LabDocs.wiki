@@ -29,7 +29,7 @@ Below are the settings required for MSConvert:
 After the .raw files are converted to mzML files, upload the zML files to the desired folder. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
 ### 4. Obtain a list of peptides you want to identify in your sample.
-The peptide list must be a tab delimited FASTA file, with protein name and protein sequence. When interested in all proteins in the sample (characteristic of shotgun proteomics), this list is a reference proteome for the organism of interest. Here are some shortcuts to reference proteome of interest:
+The peptide list must be a tab delimited file, with protein name and protein sequence. When interested in all proteins in the sample (characteristic of shotgun proteomics), this list is a reference proteome for the organism of interest. Here are some shortcuts to reference proteome of interest:
 
 [C. gigas proteome](http://owl.fish.washington.edu/halfshell/bu-git-repos/nb-2017/C_gigas/data/Cg_Gigaton_proteins.fa)
 
@@ -38,7 +38,7 @@ The peptide list must be a tab delimited FASTA file, with protein name and prote
 ### 5. Append Quality Control peptides to your background list.
 Quality Control peptides can vary on a case-by-case basis. A tabular version of the QC peptide list for the January 2017 Lumos run can be found [here](owl.fish.washington.edu/generosa/Generosa_DNR/Pierce_PRTC.tabular)
 
-The final file, after appending the QC peptides, will contain both the peptides of interest list QC peptides in a tab delimited FASTA format with protein name and sequence.
+The final file, after appending the QC peptides, will contain both the peptides of interest list QC peptides in a tab delimited format with protein name and sequence.
 
 ### 6. Install a [Protein Digestion Simulator](https://omics.pnl.gov/software/protein-digestion-simulator) on the same Windows machine.
 
