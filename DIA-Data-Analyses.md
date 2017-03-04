@@ -86,9 +86,19 @@ PECAN will ask you to input a GB estimate of the memory you need. If your estima
 ### 13. Using PECAN, create a peptide spectral library from your data.
 
 ```
-pecanpie -o [directory to create] -b [background proteome.txt] -n [blib file name] --isolationSchemeType BOARDER --pecanMemRequest [Gb] [mzML file path list name] [peptide file path name] [isolation scheme file name] --fido --jointPercolator
+pecanpie -o [directory to create] \ # This is the directory you will navigate to afterwards to run a search.
+-b [background proteome] \ # Specified in Step 8
+-n [blib file name] \ # The name of the file you will use in Skyline. No need to include a `.blib` extension.
+-s [species] \ # The species may need to be configured beforehand every time this command is run.
+--isolationSchemeType BOARDER \
+--pecanMemRequest [GB estimate] \ # Specified in Step 12
+[mzML file path list name] \ # Specified in Step 10
+[peptide file path name] \ # Specified in Step 9
+[isolation scheme file name] # Specified in Step 11
+--fido --jointPercolator
 
 ```
+
 
 This step will be fast, but is just setting up the real PECAN run. Navigate to your newly created directory (specified by the `-o` argument and run the following code: `./run_search.sh`
 
