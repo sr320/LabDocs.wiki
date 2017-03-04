@@ -96,13 +96,20 @@ pecanpie -o [directory to create] \ # This is the directory you will navigate to
 [peptide file path name] \ # Specified in Step 9
 [isolation scheme file name] # Specified in Step 11
 --fido --jointPercolator
-
 ```
 
+This step will be fast, but is just setting up the real PECAN run. Navigate to your newly created directory (specified by the `-o` argument and run the actual search: 
 
-This step will be fast, but is just setting up the real PECAN run. Navigate to your newly created directory (specified by the `-o` argument and run the following code: `./run_search.sh`
+```
+cd [directory specified by the -o argument for pecanpie] \
+./run_search.sh`
+```
 
-PECAN takes a while to run for this step, especially if you are looking for all possible peptides in your proteome.
+The search takes a while to run, especially if you are looking for all possible peptides in your proteome. You can check the status of your job with the following code:
+
+```
+qstat -f
+```
 
 #Skyline
 
