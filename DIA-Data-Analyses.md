@@ -87,14 +87,14 @@ PECAN will ask you to input a GB estimate of the memory you need. If your estima
 
 ```
 pecanpie -o [directory to create] \ # This is the directory you will navigate to afterwards to run a search.
--b [background proteome] \ # Specified in [Step 8](https://github.com/sr320/LabDocs/wiki/DIA-Data-Analyses#8-identify-a-background-proteome)
+-b [background proteome] \ # Specified in Step 8
 -n [blib file name] \ # The name of the file you will use in Skyline. No need to include a `.blib` extension.
 -s [species] \ # The species may need to be configured beforehand every time this command is run.
 --isolationSchemeType BOARDER \
---pecanMemRequest [GB estimate] \ # Specified in [Step 12](https://github.com/sr320/LabDocs/wiki/DIA-Data-Analyses#12-estimate-the-memory-needed)
-[mzML file path list name] \ # Specified in [Step 10](https://github.com/sr320/LabDocs/wiki/DIA-Data-Analyses#10-create-an-mzml-file-path-list)
-[peptide file path name] \ # Specified in [Step 9](https://github.com/sr320/LabDocs/wiki/DIA-Data-Analyses#9-create-a-peptide-path-file)
-[isolation scheme file name] # Specified in [Step 11](https://github.com/sr320/LabDocs/wiki/DIA-Data-Analyses#11-obtain-the-isolation-scheme)
+--pecanMemRequest [GB estimate] \ # Specified in Step 12
+[mzML file path list name] \ # Specified in Step 10
+[peptide file path name] \ # Specified in Step 9
+[isolation scheme file name] # Specified in Step 11
 --fido --jointPercolator
 ```
 
