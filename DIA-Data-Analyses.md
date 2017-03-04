@@ -16,9 +16,11 @@ This wiki is based partly on the following [Evernote entry](https://www.evernote
 # 1. Convert Raw files with MSConvert
 Output files from a mass spectrometer are in the `.raw` format, but PECAN requires `.mzML` files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
 
-Below are the settings required for MSConvert:
+Below are the settings for MSConvert:
 
 ![MSConvert-settings](https://raw.githubusercontent.com/sr320/LabDocs/master/img/MSConvert-settings.png)
+
+Note that these [settings might vary based on version](https://github.com/sr320/LabDocs/issues/486)
 
 After the `.raw` files are converted to `.mzML` files, upload the mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
