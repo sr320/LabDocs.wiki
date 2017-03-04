@@ -10,17 +10,18 @@ Data-Independent Mass Spectrometry is a bottom-up proteomics method that separat
 
 This wiki is based partly on the following [Evernote entry](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe). 
 
-*Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies heavily on Windows-based programs, so it is best to designate a Windows computer for all analyses.*
+*Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies on Windows-based programs.
 
 ---
-# 1. Convert Raw files with MSConvert
+#Step 1. Convert Raw files with MSConvert
 Output files from a mass spectrometer are in the `.raw` format, but PECAN requires `.mzML` files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
 
 Below are the settings required for MSConvert:
 
 ![MSConvert-settings](https://raw.githubusercontent.com/sr320/LabDocs/master/img/MSConvert-settings.png)
 
-Note that these setting [might vary]( based on version
+Note that these setting [might vary](https://github.com/sr320/LabDocs/issues/486) based on version.
+
 After the `.raw` files are converted to `.mzML` files, upload the mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
 ---
