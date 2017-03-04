@@ -211,3 +211,27 @@ NOTE: Disposal instructions are only for dilute EtBr concentrations (< 10ug/mL) 
   - Tubes/tip/gloves/gels with should be double bagged, labelled "non-hazardous", and then disposed in regular trash.
 
 <em>**Prepared by:**</em> Sam White, 20161024
+
+---
+###[Qiagen Kits](#qiagen_kits)
+
+<em>**Purpose:**</em> Use for isolation of nucleic acids.
+
+<em>**Specific Hazards:**</em> Harmful, irritant.
+
+NOTE: Do not combine kit reagents with bleach (sodium hypchlorite)!
+
+<em>**Personal Protective Equipment:**</em>
+- REQUIRED:
+  - Gloves
+- WHEN SPLASH POTENTIAL EXISTS
+  - Safety googles
+  - Lab Coat
+
+<em>**Waste Disposal:**</em>
+- Liquid Waste:
+  - Transfer liquid waste to labeled container designated for Qiagen Kit waste.
+- Solid Waste:
+  - Tubes/tip/gloves with residual sodium acetate can be disposed in regular trash.
+
+<em>**Prepared by:**</em> Sam White, 20170227

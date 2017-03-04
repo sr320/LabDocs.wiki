@@ -291,3 +291,67 @@ DAY 3
 9. Quantify DNAs.
 
 ---
+###<a name="DNA_isolation_from_water_filters"></a>DNA Isolation from Water Filters
+####Standard Operating Protocol (SOP)
+Written 20170227 by Sam White
+
+Based on [DNeasy Blood & Tissue Kit protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Qiagen_DNeasy_Blood_and_Tissue.pdf)
+
+
+#####Reagents:
+- DNeasy Blood & Tissue Kit ([Qiagen: 69504 (50 sample prep)](https://www.qiagen.com/us/shop/sample-technologies/dna/dna-preparation/dneasy-blood-and-tissue-kit/?autoSuggest=true#orderinginformation)) ([SOP](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#qiagen_kits))
+
+- 100% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#ethanol)
+
+#####Personal Protective Equipment (PPE):
+- Gloves
+
+#####Equipment:
+- Heating block/incubator at 56C
+- Room temp microfuge
+- 2mL microfuge tubes ([Genesee: 22-283A](https://geneseesci.com/shop-online/product-details/?product=22-283A))
+
+
+####Procedure
+#####Total Time: 2 days
+#####Cost/sample: ~$2.75
+
+NOTES: 
+
+- _This protocol uses twice the volume of the Qiagen-supplied reagent, Buffer AL. Depending on needs, additional Buffer AL may be required in order to process an entire kit's worth of samples._
+
+- _This protocol uses twice the volume of the Qiagen-supplied reagent, . Depending on needs, additional Proteinase K may be required in order to process an entire kit's worth of samples._
+
+- _This protocol is written for DNA isolation from Graham-positive bacteria. Graham-negative bacteria requires Buffer ATL._
+
+- _This protocol has not been tested for isolation of DNA from eukaryotic organisms captured on water filters._
+
+DAY 1
+
+1. Read the SOPs for each of the reagents used in this protocol.
+
+2. Read the manufacturer's [DNeasy Blood & Tissue Kit protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Qiagen_DNeasy_Blood_and_Tissue.pdf)
+
+3. Read <em>this</em> protocol.
+
+4. Add 400uL of Buffer AL to tube(s).
+
+5. Cut water filter(s) into ~13 equal size strips (assuming filters are ~50mm diameter).
+
+6. Insert strips into tube(s) with collection-side facing out.
+
+7. Add 50uL of Proteinase K to tube(s).
+
+8. Vortex at high speed for ~30 seconds.
+
+9. Incubate O/N at 56C.
+
+DAY 2
+
+1. Add 400uL of 100% EtOH to tube(s).
+
+2. Vortex at high speed for ~30 seconds.
+
+3. Follow manufacturer's protocol for remainder of procedure.
+
+4. Elution volume of 100uL of Buffer AE is recommended, but should be adjusted empirically for a given sample type.

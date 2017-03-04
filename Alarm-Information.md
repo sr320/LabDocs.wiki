@@ -1,7 +1,7 @@
 Description of active alarms in the lab, how to configure, and what phone calls mean.
 
 
-Alarm: Sensaphone Model 1104
+#Alarm: Sensaphone Model 1104
 User Manual [here](http://www.sensaphone.com/legacy-products/1104Manual.pdf)
 
 Incoming Phone Number: 1-206-685-7806
@@ -35,3 +35,17 @@ To add/change phone numbers (The sensaphone can hold 4 phone numbers):
 - Sensaphone should respond with "Enter" if number updated correctly.
 
 VWR Fridge Alarm set points: -60* High, -90* Low.
+
+---
+
+#Alarm: Avtech
+
+Alarms:
+- 1: FTR-209 Freezer [High Alarm: 5, Low Alarm: -50]
+- 2: FTR-209 Refrigerator [High Alarm: 15, Low Alarm: -5]
+- 3: FTR-213 Freezer [High Alarm: 5, Low Alarm: -50]
+- 4: FTR-213 Refrigerator [High Alarm: 15, Low Alarm: -5]
+
+Current numbers programmed to be called in the event of an alarm state:
+- 1: 206-866-5141 : Steven
+- 2: 206-685-3273 : Sam
