@@ -10,55 +10,109 @@ Data-Independent Mass Spectrometry is a bottom-up proteomics method that separat
 
 This wiki is based partly on the following [Evernote entry](https://www.evernote.com/shard/s347/sh/edcb06ab-d008-418f-b28f-52f6614f1c39/2984ab55f427fcfe). 
 
-*Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies on Windows-based programs.*
+*Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies heavily on Windows-based programs, so it is best to designate a Windows computer for all analyses.*
 
-# PECAN
-PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
-
-### 1. Instal PECAN on the desired machine.
-
-### 2. Install MSConvert on the same machine.
-
-### 3. Convert .raw data files to mzML files using MSConvert
-Output files from a mass spectrometer are in the .raw format, but PECAN requires mzML files. MSConvert is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
+---
+# 1. Convert Raw files with MSConvert
+Output files from a mass spectrometer are in the `.raw` format, but PECAN requires `.mzML` files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
 
 Below are the settings required for MSConvert:
 
 ![MSConvert-settings](https://raw.githubusercontent.com/sr320/LabDocs/master/img/MSConvert-settings.png)
 
-After the .raw files are converted to mzML files, upload the zML files to the desired folder. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
+After the `.raw` files are converted to `.mzML` files, upload the mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
-### 4. Identify peptides you want to find in data
-If you want to identify all of the peptides from a proteome in your data, you will need to do an in silico tryptic digest of the proteome. **The peptide list should be tab delimited, with protein name and peptide sequence.** Quality control peptides should also be appended to this list.
+---
 
-Settings for the in silico tryptic digest (will update on this page soon): https://github.com/sr320/LabDocs/issues/483
+# PECAN
+PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
 
-FASTA file of quality control peptides: owl.fish.washington.edu/spartina/January_2017_DNR_Raw_Data/Other_files/P00000_Pierce_prtc.fasta
+### 1. Install [PECAN](https://bitbucket.org/maccosslab/pecan/overview) on the desired machine.
 
-### 5. Identify a background proteome
-The background proteome should be a tab delimited file with protein names and associated peptide sequences. It can be the same file as the peptide list in Step 4.
+### 
 
-### 6. Create an mzML file path list
-- mzML file path list: I create this using nano in my directory and it is just a list of the path to each mzML that you will include in your analysis.
+### 4. Obtain a list of peptides you want to identify in your sample.
+The peptide list must be a tab delimited file, with protein name and protein sequence. When interested in all proteins in the sample (characteristic of shotgun proteomics), this list is a reference proteome for the organism of interest. Here are some shortcuts to reference proteomes of interest:
 
-### 7. Create a peptide path file
-- peptide path file: create using nano; file path to your peptide list
+[C. gigas proteome](http://owl.fish.washington.edu/halfshell/bu-git-repos/nb-2017/C_gigas/data/Cg_Gigaton_proteins.fa)
 
-### 8. Obtain the isolation scheme
-- isolation scheme: create using nano; list of DIA precursor isolation windows. This will be experiment dependent. You will need to look at your method file to figure this out.
+[P. generosa proteome]()
 
-### 9. Estimate the memory needed
-- an estimate of the memory needed - I always just ask Sonia, who sits behind me, but I will ask her how to derive a valid estimate
+### 5. Append Quality Control peptides to your background list.
+Quality Control peptides can vary on a case-by-case basis. A tabular version of the QC peptide list for the January 2017 Lumos run can be found [here](owl.fish.washington.edu/generosa/Generosa_DNR/Pierce_PRTC.tabular)
 
-### 10. Using PECAN, create a peptide spectral library from your data.
+The final file, after appending the QC peptides, will contain both the peptides of interest list QC peptides in a tab delimited format with protein name and sequence.
+
+### 6. Install a [Protein Digestion Simulator](https://omics.pnl.gov/software/protein-digestion-simulator) on the same Windows machine.
+
+### 7. Run an in silico tryptic digest of your peptides of interest + QC peptides.
+
+Settings for the in silico tryptic digest, as discussed on [Issue #483](https://github.com/sr320/LabDocs/issues/483). Each screenshot refers to a different tab in the program window. The screenshots are sequential (Tab #1-Tab #4).
+
+![PDS tab 1](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings1.png?raw=true)
+
+*Note: "Delimited Input File Options" depends on the format of your fasta file. This one only has protein ID and sequence.*
+
+![PDS tab 2](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings2.png?raw=true)
+
+![PDS tab 3](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings3.png?raw=true)
+
+*Note: Use default settings*
+
+![PDS tab 4](https://github.com/RobertsLab/Paper-DNR-Proteomics/blob/master/images/2017-02-19_final-Digest-Settings4.png?raw=true)
+
+*Note: Use default settings*
+
+To execute digest, on select "Parse and Digest" on Tab #2.
+
+### 8. Identify a background proteome
+The background proteome should be a `.txt` list with protein names and sequences. It can be the same file as the one generated by the protein digest in [Step 4](https://github.com/sr320/LabDocs/wiki/DIA-Data-Analyses#4-obtain-a-list-of-peptides-you-want-to-identify-in-your-sample).
+
+### 9. Create a peptide path file
+This should be a `.txt` file with the path for the peptide list generated by the protein digest.
+
+[example peptide path file](https://github.com/RobertsLab/project-oyster-oa/blob/master/analyses/2018-02-28-PECAN/PECAN-inputs/2017-03-03-background-peptides-path-list.txt)
+
+### 10. Create an `.mzML` file path list
+Similar to the peptide path file, this should be a `.txt` file with the path for each of your `.mzML` files you want to analyze.
+
+[example `.mzmL` path file](https://github.com/RobertsLab/project-oyster-oa/blob/master/analyses/2018-02-28-PECAN/PECAN-inputs/2017-03-03-mzML-file-path-list.txt)
+
+### 11. Obtain the isolation scheme
+The isolation scheme is a list of DIA precursor windows with m/z ratios used to analyze samples. The isolation schemes are experiment-dependent, so you need to look at your mass spectrometry method file to figure it out. The final isolation scheme should be formatted as a `.csv` file. The m/z ratios should be paired.
+
+[example isolation scheme](https://github.com/RobertsLab/project-oyster-oa/blob/master/analyses/2018-02-28-PECAN/PECAN-inputs/2017-03-03-isolation-windows.csv)
+
+### 12. Estimate the memory needed
+PECAN will ask you to input a GB estimate of the memory you need. If your estimate is too low, the program will suggest a higher memory for you to use.
+
+### 13. Using PECAN, create a peptide spectral library from your data.
 
 ```
-pecanpie -o [directory to create] -b [background proteome.txt] -n [blib file name] --isolationSchemeType BOARDER --pecanMemRequest [Gb] [mzML file path list name] [peptide file path name] [isolation scheme file name] --fido --jointPercolator
+pecanpie -o [directory to create] \ # This is the directory you will navigate to afterwards to run a search.
+-b [background proteome] \ # Specified in Step 8
+-n [blib file name] \ # The name of the file you will use in Skyline. No need to include a `.blib` extension.
+-s [species] \ # The species may need to be configured beforehand every time this command is run.
+--isolationSchemeType BOARDER \
+--pecanMemRequest [GB estimate] \ # Specified in Step 12
+[mzML file path list name] \ # Specified in Step 10
+[peptide file path name] \ # Specified in Step 9
+[isolation scheme file name] # Specified in Step 11
+--fido --jointPercolator
 ```
 
-This step will be fast, but is just setting up the real pecan run. Navigate to your newly created directory and run pecan: ./run_search.sh
+This step will be fast, but is just setting up the real PECAN run. Navigate to your newly created directory (specified by the `-o` argument and run the actual search: 
 
-Pecan takes a while to run, especially if you are looking for all possible peptides in your proteome.
+```
+cd [directory specified by the -o argument for pecanpie] \
+./run_search.sh`
+```
+
+The search takes a while to run, especially if you are looking for all possible peptides in your proteome. You can check the status of your job with the following code:
+
+```
+qstat -f
+```
 
 #Skyline
 
