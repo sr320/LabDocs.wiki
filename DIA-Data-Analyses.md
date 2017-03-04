@@ -87,6 +87,7 @@ The isolation scheme is a list of DIA precursor windows with m/z ratios used to 
 
 ```
 pecanpie -o [directory to create] -b [background proteome.txt] -n [blib file name] --isolationSchemeType BOARDER --pecanMemRequest [Gb] [mzML file path list name] [peptide file path name] [isolation scheme file name] --fido --jointPercolator
+
 ```
 
 This step will be fast, but is just setting up the real pecan run. Navigate to your newly created directory and run pecan: ./run_search.sh
