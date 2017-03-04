@@ -20,6 +20,7 @@ Below are the settings required for MSConvert:
 
 ![MSConvert-settings](https://raw.githubusercontent.com/sr320/LabDocs/master/img/MSConvert-settings.png)
 
+Note that these setting [might vary]( based on version
 After the `.raw` files are converted to `.mzML` files, upload the mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
 ---
