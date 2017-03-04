@@ -12,21 +12,24 @@ This wiki is based partly on the following [Evernote entry](https://www.evernote
 
 *Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies heavily on Windows-based programs, so it is best to designate a Windows computer for all analyses.*
 
-# PECAN
-PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
-
-### 1. Instal [PECAN](https://bitbucket.org/maccosslab/pecan/overview) on the desired machine.
-
-### 2. Install [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) on the same machine.
-
-### 3. Convert `.raw` data files to `.mzML` files using MSConvert
-Output files from a mass spectrometer are in the `.raw` format, but PECAN requires `.mzML` files. MSConvert is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
+---
+# 1. Convert Raw files with MSConvert
+Output files from a mass spectrometer are in the `.raw` format, but PECAN requires `.mzML` files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
 
 Below are the settings required for MSConvert:
 
 ![MSConvert-settings](https://raw.githubusercontent.com/sr320/LabDocs/master/img/MSConvert-settings.png)
 
-After the `.raw` files are converted to `.mzML` files, upload the zML files to the desired folder. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
+After the `.raw` files are converted to `.mzML` files, upload the mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
+
+---
+
+# PECAN
+PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
+
+### 1. Install [PECAN](https://bitbucket.org/maccosslab/pecan/overview) on the desired machine.
+
+### 
 
 ### 4. Obtain a list of peptides you want to identify in your sample.
 The peptide list must be a tab delimited file, with protein name and protein sequence. When interested in all proteins in the sample (characteristic of shotgun proteomics), this list is a reference proteome for the organism of interest. Here are some shortcuts to reference proteomes of interest:
