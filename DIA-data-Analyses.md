@@ -26,6 +26,10 @@ After the `.raw` files are converted to `.mzML` files, upload the mzML files to 
 
 ---
 
+# Step 2. Prepare Peptide Database
+This is done be identifying "reference proteome" and performing in silico digestion. 
+
+
 # PECAN
 PECAN correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
 
