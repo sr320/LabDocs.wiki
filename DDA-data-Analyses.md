@@ -183,12 +183,14 @@ outputFile=/home/steven/bioinfo/021217/ABACUS_output.tsv
 
 ```
 
-#### 4b) At this point it would make sense to run NMDS to confirm technical replicates are tight. 
+**Following ABACUS there are two directions that data should be examined. First is considering all the data in analysis such as NMDS, heat maps, Excel etc. Similarly NMDS should be used to confirm technical replicates are tight.**
 
-Example _might_ be available using [this R code](https://github.com/sr320/supp-geoduck-proteomics/blob/master/R-code/geoduck-gonad-nmds.R) see line 68. Original table [here](https://github.com/sr320/supp-geoduck-proteomics/blob/master/data/Detected-geoduck-proteins.csv)
+### 5) NMDS 
 
-### 5) Qspec spectral counter which is a web-based program found here. 
+Technical replicates should be examined. Example _might_ be available using [this R code](https://github.com/sr320/supp-geoduck-proteomics/blob/master/R-code/geoduck-gonad-nmds.R) see line 68. Original table [here](https://github.com/sr320/supp-geoduck-proteomics/blob/master/data/Detected-geoduck-proteins.csv). For NMDS, heat maps, etc: the `ADJNSAF` data column should be used. 
 
-Input files need to be in .txt file format. This program finds differentially abundant proteins by giving you a log fold change and z-statistic for each protein. A protein is generally considered significant if it has a log fold change of at least absolute value of 0.5 and a z-stat of at least absolute value of 2.
+### 6) Qspec 
+
+Qspec compares two treatment. For qpsec use the `NUMSPECSTOT` column from Abacus. Input files need to be in .txt file format. This program finds differentially abundant proteins by giving you a log fold change and z-statistic for each protein. A protein is generally considered significant if it has a log fold change of at least absolute value of 0.5 and a z-stat of at least absolute value of 2.
 
 
