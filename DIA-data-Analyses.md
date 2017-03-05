@@ -84,7 +84,7 @@ pecanpie -o [directory to create] \ # This is the directory you will navigate to
 -b [background proteome] \ # Specified in Step 8
 -n [blib file name] \ # The name of the file you will use in Skyline. No need to include a `.blib` extension.
 -s [species] \ # The species may need to be configured beforehand every time this command is run.
---isolationSchemeType BOARDER \
+--isolationSchemeType BOARDER \ 
 --pecanMemRequest [GB estimate] \ # Specified in Step 12
 [mzML file path list name] \ # Specified in Step 10
 [peptide file path name] \ # Specified in Step 9
