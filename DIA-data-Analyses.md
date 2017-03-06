@@ -74,6 +74,16 @@ The isolation scheme is a list of DIA precursor windows with m/z ratios used to 
 
 [example isolation scheme](https://github.com/RobertsLab/project-oyster-oa/blob/master/analyses/2018-02-28-PECAN/PECAN-inputs/2017-03-03-isolation-windows.csv)
 
+### Step 3c. Add Background Proteome to Pecan
+Pecan needs to be compiled with the background proteome. To do this:  
+
+1. Copy background proteome to `/home/shared/pecan/PECAN/PecanUtil/`  
+
+2. Add the background proteome to the config file via `gedit /home/shared/pecan/PECAN/PecanUtil/config`. It will be added to the end of the file and follow the format `speciesname = file name` ex: `geoduck = geoduck-background-proteome.csv`  
+
+3. Recompile Pecan via `python /home/shared/pecan/setup.py install`  
+
+
 ### 12. Estimate the memory needed
 PECAN will ask you to input a GB estimate of the memory you need. If your estimate is too low, the program will suggest a higher memory for you to use.
 
