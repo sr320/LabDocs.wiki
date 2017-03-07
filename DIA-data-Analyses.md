@@ -115,6 +115,10 @@ The search takes a while to run, especially if you are looking for all possible 
 qstat -f
 ```
 
+When `pecanpie` is done running, navigate to the `pecan2blib` folder within your output directory. Inside that folder, you'll find the .blib file, the name of which is specified by `pecanpie -n`.
+
+The .blib file you create will be used in the Skyline workflow (see below).
+
 #Skyline
 
 2. Get protein and peptide abundance information from Skyline.
@@ -125,6 +129,7 @@ You will need:
 - your .blib file from pecan
 
 - your fasta proteome, including QC protein sequence
+
 You should already have instructions on how to use Skyline. You will put all your data in Skyline and export the peak area integration values (your proxy for peptide/protein abundance). You are relying on Skyline to pick the correct peaks across all samples. I would check how well Skyline is doing by 1) ensuring that all your QC peptides are chosen correctly and 2) ensuring that a certain number (10? 20? 100?) of your peptides were chosen correctly across all samples. From this information you can derive an estimated error rate for Skyline.
 You export your peak areas in a csv file.
 
