@@ -92,7 +92,7 @@ PECAN will ask you to input a GB estimate of the memory you need. If your estima
 ```
 pecanpie -o [directory to create] \ # This is the directory you will navigate to afterwards to run a search.
 -b [background proteome] \ # Specified in Step 8
--n [blib file name] \ # The name of the file you will use in Skyline. No need to include a `.blib` extension.
+-n [blib file name] \ # The name of the file you will use in Skyline. No need to include a .blib extension.
 -s [species] \ # The species may need to be configured beforehand every time this command is run.
 --isolationSchemeType BOARDER \ 
 --pecanMemRequest [GB estimate] \ # Specified in Step 12
