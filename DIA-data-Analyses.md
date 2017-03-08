@@ -106,7 +106,7 @@ This step will be fast, but is just setting up the real PECAN run. Navigate to y
 
 ```
 cd [directory specified by the -o argument for pecanpie] \
-./run_search.sh`
+./run_search.sh
 ```
 
 The search takes a while to run, especially if you are looking for all possible peptides in your proteome. You can check the status of your job with the following code:
