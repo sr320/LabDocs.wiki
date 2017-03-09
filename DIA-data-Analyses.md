@@ -13,7 +13,7 @@ This wiki is based partly on the following [Evernote entry](https://www.evernote
 Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies on Windows-based programs.
 
 ---
-#Step 1. Convert Raw files with MSConvert
+## Step 1. Convert Raw files with MSConvert
 Output files from a mass spectrometer are in the `.raw` format, but PECAN requires `.mzML` files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression.
 
 Below are the settings required for MSConvert:
@@ -26,13 +26,13 @@ After the `.raw` files are converted to `.mzML` files, upload the mzML files to 
 
 ---
 
-# Step 2. Prepare Peptide Database
+## Step 2. Prepare Peptide Database
 This is done be identifying "reference proteome" and performing in silico digestion. 
 
-## Step 2a. Merge reference proteome with Quality Standards.
+### Step 2a. Merge reference proteome with Quality Standards.
 Essentially concatenate the fasta files. Here is an example of a reference proteome- [C. gigas proteome](http://owl.fish.washington.edu/halfshell/bu-git-repos/nb-2017/C_gigas/data/Cg_Gigaton_proteins.fa). A tabular version of the QC peptide list for the January 2017 Lumos run can be found [here](http://owl.fish.washington.edu/generosa/Generosa_DNR/Pierce_PRTC.tabular).
 
-## Step 2b. Run in silico tryptic digestion of reference proteome with quality standards.
+### Step 2b. Run in silico tryptic digestion of reference proteome with quality standards.
 This is done with [Protein Digestion Simulator](https://omics.pnl.gov/software/protein-digestion-simulator), a Windows program.
 
 Settings for the in silico tryptic digest, as discussed on [Issue #483](https://github.com/sr320/LabDocs/issues/483). Each screenshot refers to a different tab in the program window. The screenshots are sequential (Tab #1-Tab #4).
@@ -55,10 +55,18 @@ Ensure the output, a digested reference proteome, is in a .tabular format.
 
 To execute digest, on select "Parse and Digest" on Tab #2.
 
+### Step 2c. Modify .tabular digested proteome
+The digested proteome will provide information unnecessary for PECAN.
+
+![full-digested-proteome](https://cloud.githubusercontent.com/assets/22335838/23740214/790b2008-0457-11e7-8c26-e3aea0881759.png)
+
+The only columns needed for PECAN are the first two: "Protein_Name" and "Sequence". These columns can be cut out using `awk` or in [Galaxy](usegalaxy.org). The final .tabular digested proteome should look like this:
+
+![modified-digested-proteome](https://cloud.githubusercontent.com/assets/22335838/23740215/790e76e0-0457-11e7-911f-aa65f6069b61.png)
 
 ---
 
-# Step 3. Run PECAN
+## Step 3. Run PECAN
 [PECAN](https://bitbucket.org/maccosslab/pecan/overview) correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
 
 ### Step 3a. Create two text files that indicate path for 1) the reference peptide list (in silicon protein digestion) and 2) spectra data (mzML files)
