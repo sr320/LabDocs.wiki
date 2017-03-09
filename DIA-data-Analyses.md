@@ -58,7 +58,7 @@ To execute digest, on select "Parse and Digest" on Tab #2.
 
 ---
 
-# Step 3. PECAN
+# Step 3. Run PECAN
 [PECAN](https://bitbucket.org/maccosslab/pecan/overview) correlates your acquired peptide spectra to a database of known sequences and creates a library of proteins and peptides that you detected in your experiment. PECAN requires several inputs, each of which must be prepared before running PECAN in the command line.
 
 ### Step 3a. Create two text files that indicate path for 1) the reference peptide list (in silicon protein digestion) and 2) spectra data (mzML files)
