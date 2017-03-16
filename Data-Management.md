@@ -23,7 +23,7 @@ Files that you have uploaded to your_folder are publicly viewable: http://owl.fi
 
 You can use the URLs for your files for linking in your notebook.
 
-###IMPORTANT! 
+### IMPORTANT! 
 
 _All folders need to contain a readme file._ 
 
@@ -33,7 +33,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 ---
 
-#NGS Data Management Plan
+# NGS Data Management Plan
 
 **Raw Data**    
 1. As sequencing facility provdes data, files are downloaded to our local NAS (owl), in the correct species subdirectory within `nightingales`.  http://owl.fish.washington.edu/nightingales/
