@@ -1,5 +1,5 @@
-###Computer: Hummingbird
-####OS: OS X (10.9.5)
+###Computer: Hummingbird  
+####OS: OS X (10.9.5)  
 
 FastQC (0.11.2)
 
@@ -79,8 +79,8 @@ Geneious (5.3.6)
 
 ----
 
-###Computer: RoadRunner/Ostrich
-####OS: OS X (10.11.6)
+###Computer: RoadRunner/Ostrich  
+####OS: OS X (10.11.6)  
 
 FastQC (0.11.5)
 
@@ -142,8 +142,8 @@ trinity (2.3.2)
      path = /Users/Shared/bioinformatics/trinityrnaseq-Trinity-V2.3.2
 
 ----
-###Computer: Emu
-####OS: Ubuntu 16.04
+###Computer: Emu  
+####OS: Ubuntu 16.04  
 
 Bismark (0.16.3)
 
@@ -180,11 +180,22 @@ Trim Galore (0.4.2)
 XInteract (v5.0, part of the Trans-Proteomic Pipeline)
 
      path = /usr/tpp_install/tpp/bin/
-
-###Computer: Woodpecker
+---
+###Computer: Woodpecker  
 ####OS: Windows 7
 
-Protein Digest Simulator
+Microsoft Office 2016 Pro Plus
+
+          path = C:\Program Files\Microsoft Office
+
+Protein Digest Simulator v2.2.6138.19320
+
+          path = C:\Program Files (x86)\ProteinDigestionSimulator
+
+Proteowizard v3.0.10577
+
+          path = C:\Program Files\ProteoWizard\ProteoWizard 3.0.10577
+
+Skyline v3.6
 
           path = 
-Skyline 
