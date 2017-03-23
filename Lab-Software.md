@@ -180,3 +180,11 @@ Trim Galore (0.4.2)
 XInteract (v5.0, part of the Trans-Proteomic Pipeline)
 
      path = /usr/tpp_install/tpp/bin/
+
+###Computer: Woodpecker
+####OS: Windows 7
+
+Protein Digest Simulator
+
+          path = 
+Skyline 
