@@ -24,7 +24,7 @@ Below are the settings required for MSConvert in the GUI, followed by the same s
 
 Note that these setting [might vary](https://github.com/sr320/LabDocs/issues/486) based on version.
 
-msconvert.exe --zlib --64 --mzML --filter "peakPicking true 1-2" --filter "demultiplex optimization=overlap_only" *.raw 
+msconvert.exe --zlib --64 --mzML --filter "peakPicking vendor msLevel=1-2" --filter "demultiplex optimization=overlap_only" *.raw 
 
 After the `.raw` files are converted to demultiplexed `.mzML` files, upload the mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
