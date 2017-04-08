@@ -31,6 +31,10 @@ preprint: https://peerj.com/preprints/704/
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
+16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+
+---
 
 4) **Puget Sound Oly Larval Performance**  
 repo-URL: https://github.com/ksil91/PS-Oly-Larvae-Growth  
@@ -95,8 +99,8 @@ draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1giP16iXWPE7oDSN
 
 ---
 
-13) **Oly paper Megan**      
-repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting      
+13) **Oly paper Megan**        
+repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting       
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  - Paperpile
 
@@ -116,7 +120,5 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/1zQf4XiqQrEG0r3dHTzfgk
 
 ---
 
-16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 MORE?
