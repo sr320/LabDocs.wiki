@@ -57,6 +57,12 @@ preprint:  https://peerj.com/preprints/1595/
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 ---
+10) **Geoduck Transcriptome**     
+repo-URL: https://osf.io/3xf6m/    
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+
+---
 
 7) **Oly GBS**    
 repo-URL: https://github.com/kubu4/paper_oly_gbs     
@@ -79,11 +85,7 @@ draft: [google-doc](https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6
 
 ---
 
-10) **Geoduck Transcriptome**     
-repo-URL: https://osf.io/3xf6m/    
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
---- 
 
 11) **Oyster Hatchery Larvae Proteomics**       
 repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae  
@@ -92,7 +94,7 @@ draft: [Google Doc](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRb
 
 ---
 
-12 ) **Geoduck / Oyster DNR proteomics**       
+12) **Geoduck / Oyster DNR proteomics**       
 repo-URL:  https://github.com/RobertsLab/Paper-DNR-Proteomics    
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  -  Paperpile
@@ -120,5 +122,9 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/1zQf4XiqQrEG0r3dHTzfgk
 
 ---
 
+17) **Aquaculture and Epigenetics**  
+Repo-URL:         
+draft: [on GoogleDocs]()     
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 MORE?
