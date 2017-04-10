@@ -80,8 +80,8 @@ draft:
 
 9) **Coral Epi RAD** (Jay) 
 repo-URL: https://github.com/jldimond/Branching-Porites    
-draft: [google-doc](https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6daiojRl1MSwbEL1Hdak/edit?usp=sharing)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+preprint: http://biorxiv.org/content/early/2017/03/22/119156 
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
 
