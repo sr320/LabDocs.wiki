@@ -161,6 +161,10 @@ FastQC (0.11.5)
 
      path = /home/shared/fastQC/fastqc/
 
+kallisto (0.43.1)
+
+    path = /usr/local/bin/kallisto
+
 Pecan (?)
 
      path = /usr/local/bin/pecan
