@@ -31,7 +31,15 @@ preprint: https://peerj.com/preprints/704/
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
+
 16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+
+---
+
+9) **Coral Epi RAD** (Jay) 
+repo-URL: https://github.com/jldimond/Branching-Porites    
+preprint: http://biorxiv.org/content/early/2017/03/22/119156 
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
@@ -77,14 +85,6 @@ draft:
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  - Paperpile
 
 ---
-
-9) **Coral Epi RAD** (Jay) 
-repo-URL: https://github.com/jldimond/Branching-Porites    
-preprint: http://biorxiv.org/content/early/2017/03/22/119156 
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
-
----
-
 
 
 11) **Oyster Hatchery Larvae Proteomics** (Rhonda)      
