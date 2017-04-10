@@ -8,7 +8,7 @@
 
 
 
-1) **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation**    
+1) **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation** (Emma)    
 repo-URL:https://github.com/sr320/supp-geoduck-proteomics     
 draft:         
 preprint: https://doi.org/10.1101/094615   
@@ -16,7 +16,7 @@ preprint: https://doi.org/10.1101/094615
 
 ---
 
-2) **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters**    
+2) **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters** (Megan)   
 repo-URL:  
 draft:      
 preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0  
@@ -43,7 +43,7 @@ draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NK
 
 ---
 
-5) **Juvenile Geoduck OA Exposure: Growth and Methylation**  
+5) **Juvenile Geoduck OA Exposure: Growth and Methylation** (Hollie et al.) 
 repo-URL: https://github.com/hputnam/project_juvenile_geoduck_OA     
 draft: [authorea](https://www.authorea.com/users/73479/articles/117835/_show_article)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
@@ -78,7 +78,7 @@ draft:
 
 ---
 
-9) **Coral Epi RAD**  
+9) **Coral Epi RAD** (Jay) 
 repo-URL: https://github.com/jldimond/Branching-Porites    
 draft: [google-doc](https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6daiojRl1MSwbEL1Hdak/edit?usp=sharing)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
@@ -87,35 +87,35 @@ draft: [google-doc](https://docs.google.com/document/d/1JAGzOHCtuv8C1nVKQgOMc8U6
 
 
 
-11) **Oyster Hatchery Larvae Proteomics**       
+11) **Oyster Hatchery Larvae Proteomics** (Rhonda)      
 repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae  
 draft: [Google Doc](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRbyfmFUEQoyLej-O5a978/edit?usp=sharing)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 ---
 
-12) **Geoduck / Oyster DNR proteomics**       
+12) **Geoduck / Oyster DNR proteomics** (Laura + Yaamini)      
 repo-URL:  https://github.com/RobertsLab/Paper-DNR-Proteomics    
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  -  Paperpile
 
 ---
 
-13) **Oly paper Megan**        
+13) **Oly paper Megan** (Megan)       
 repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting       
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  - Paperpile
 
 ---
 
-14)  **C.gigas methylation analysis**     
+14)  **C.gigas methylation analysis** (Yaamini)    
 repo-URL: https://github.com/RobertsLab/paper-gigas-metaanalysis      
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing)       
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 ---
 
-15) **Climate adaptability in Ostrea lurida**  
+15) **Climate adaptability in Ostrea lurida** (Laura) 
 Repo-URL: https://github.com/laurahspencer/O.lurida_Temp-OA_Gonad     
 draft: [on GoogleDocs](https://docs.google.com/document/d/1zQf4XiqQrEG0r3dHTzfgk2vP1jJ15giUT6SaqS0OTyc/edit?usp=sharing)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
