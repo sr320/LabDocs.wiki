@@ -127,4 +127,9 @@ Repo-URL:
 draft: [on GoogleDocs](https://docs.google.com/document/d/1sd-ziA7ZpxLXzLGe4TwXBfRFQYsCOfWlGQy679SiFCM/edit)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
-MORE?
+---
+
+18) **Flounder Gene Expression**
+Repo-URL:         
+draft: [on GoogleDocs](https://docs.google.com/document/d/11DGq91_NVYl-h0tKXBdTmRuemZ-AthfM2-8KbIV34es/edit?usp=sharing)     
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
