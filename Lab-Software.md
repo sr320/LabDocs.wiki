@@ -1,5 +1,5 @@
-###Computer: Hummingbird  
-####OS: OS X (10.9.5)  
+### Computer: Hummingbird  
+#### OS: OS X (10.9.5)  
 
 FastQC (0.11.2)
 
@@ -79,8 +79,8 @@ Geneious (5.3.6)
 
 ----
 
-###Computer: RoadRunner/Ostrich  
-####OS: OS X (10.11.6)  
+### Computer: RoadRunner/Ostrich  
+#### OS: OS X (10.11.6)  
 
 FastQC (0.11.5)
 
@@ -142,8 +142,8 @@ trinity (2.3.2)
      path = /Users/Shared/bioinformatics/trinityrnaseq-Trinity-V2.3.2
 
 ----
-###Computer: Emu  
-####OS: Ubuntu 16.04  
+### Computer: Emu  
+#### OS: Ubuntu 16.04  
 
 Bismark (0.16.3)
 
@@ -181,8 +181,8 @@ XInteract (v5.0, part of the Trans-Proteomic Pipeline)
 
      path = /usr/tpp_install/tpp/bin/
 ---
-###Computer: Woodpecker  
-####OS: Windows 7
+### Computer: Woodpecker  
+#### OS: Windows 7
 
 Microsoft Office 2016 Pro Plus
 
