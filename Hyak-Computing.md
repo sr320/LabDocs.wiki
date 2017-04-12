@@ -18,21 +18,31 @@
 3. Enter the Entrust passcode that is shown on your Entrust security token device.
 - Press the green power button on the Entrust security token device to display the Entrust passcode.
 
+---
+### Advanced Hyak (MOX) usage
 
 #### Installing software from RPM packages (Guide based on this [Stack Exchange question](http://unix.stackexchange.com/questions/61283/yum-install-in-user-home-for-non-admins))
 1. Download the desired software: 
 
 ```wget http://address.to.software.rpm```
 
-2. Unpack the RPM: 
+2. Initiate a build node:
+
+```srun -p srlab --pty /bin/bash```
+
+3. Load Intel MPI and Intel compiler module (not sure if this is needed):
+
+```module load icc_17-impi_2017```
+
+4. Unpack the RPM: 
 
 ```rpm2cpio downloaded_software.rpm > desired_filename.cpio```
 
-3. Extract the CPIO created in Step 2: 
+5. Extract the CPIO created in Step 2: 
 
 ```cpio -idv < desired_filename.cpio```
 
-4. Copy the executable file to a location in your ```$PATH``` (e.g.```/usr/lusers/UWnetID/bin```): 
+6. Copy the executable file to a location in your ```$PATH``` (e.g.```/usr/lusers/UWnetID/bin```): 
 
 ```cp ./usr/bin/software /usr/lusers/UWnetID/bin```
 
