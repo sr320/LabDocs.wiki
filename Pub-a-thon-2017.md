@@ -19,7 +19,7 @@ preprint: https://doi.org/10.1101/094615
 2) **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters** (Megan)   
 repo-URL:  
 draft:      
-preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0  
+preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0      
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
@@ -27,7 +27,7 @@ preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=
 3) **Evidence of Ostrea lurida (Carpenter 1864) population structure in Puget Sound, WA**    
 repo-URL: https://github.com/RobertsLab/OluridaSurvey2014      
 draft:       
-preprint: https://peerj.com/preprints/704/           
+preprint: https://peerj.com/preprints/704/            
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
@@ -37,9 +37,9 @@ preprint: https://peerj.com/preprints/704/
 
 ---
 
-9) **Coral Epi RAD** (Jay) 
+9) **Coral Epi RAD** (Jay)     
 repo-URL: https://github.com/jldimond/Branching-Porites    
-preprint: http://biorxiv.org/content/early/2017/03/22/119156 
+preprint: http://biorxiv.org/content/early/2017/03/22/119156     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
@@ -51,7 +51,7 @@ draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NK
 
 ---
 
-5) **Juvenile Geoduck OA Exposure: Growth and Methylation** (Hollie et al.) 
+5) **Juvenile Geoduck OA Exposure: Growth and Methylation** (Hollie et al.)      
 repo-URL: https://github.com/hputnam/project_juvenile_geoduck_OA     
 draft: [authorea](https://www.authorea.com/users/73479/articles/117835/_show_article)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
@@ -129,7 +129,14 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/1sd-ziA7ZpxLXzLGe4TwXB
 
 ---
 
-18) **Flounder Gene Expression**
+18) **Flounder Gene Expression**    
 Repo-URL:         
 draft: [on GoogleDocs](https://docs.google.com/document/d/11DGq91_NVYl-h0tKXBdTmRuemZ-AthfM2-8KbIV34es/edit?usp=sharing)     
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+
+---
+
+19) **Shellfish Functional Genomics**    
+Repo-URL:         
+draft: [on GoogleDocs](https://docs.google.com/document/d/1X59r-i-KMeX2g86-kKXurhZRWxwWOBxCesD46teWBrA/edit)        
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
