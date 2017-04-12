@@ -16,3 +16,13 @@
 3. Enter the Entrust passcode that is shown on your Entrust security token device.
 - Press the green power button on the Entrust security token device to display the Entrust passcode.
 
+
+#### Installing software from RPM packages (Guide based off on this [Stack Exchange question](http://unix.stackexchange.com/questions/61283/yum-install-in-user-home-for-non-admins))
+1. Download the desired software: ```wget http:/address.to.software.rpm```
+2. Unpack the RPM: ```rpm2cpio downloaded_software.rpm > desired_filename.cpio```
+3. Extract the CPIO created in Step 2: ```cpio -idv < desired_filename.cpio```
+4. Copy the executable file to a location in your ```$PATH``` (e.g.```/usr/lusers/UWnetID/bin```): ```cp ./usr/bin/software /usr/lusers/UWnetID/bin```
+
+- If software depends on any libraries, the libraries need to be added to the ```$PATH``` (e.g. ```/usr/lusers/UWnetID/lib```): ```export LD_LIBRARY_PATH=/usr/lusers/UWnetID/lib:$LD_LIBRARY_PATH```
+
+- It may be worthwhile to put the library export command above in your ```~./bashrc``` file.
