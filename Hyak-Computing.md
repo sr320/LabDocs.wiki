@@ -19,7 +19,7 @@
 - Press the green power button on the Entrust security token device to display the Entrust passcode.
 
 
-#### Installing software from RPM packages (Guide based off on this [Stack Exchange question](http://unix.stackexchange.com/questions/61283/yum-install-in-user-home-for-non-admins))
+#### Installing software from RPM packages (Guide based on this [Stack Exchange question](http://unix.stackexchange.com/questions/61283/yum-install-in-user-home-for-non-admins))
 1. Download the desired software: 
 
 ```wget http://address.to.software.rpm```
