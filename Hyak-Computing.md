@@ -22,7 +22,7 @@
 #### Installing software from RPM packages (Guide based off on this [Stack Exchange question](http://unix.stackexchange.com/questions/61283/yum-install-in-user-home-for-non-admins))
 1. Download the desired software: 
 
-```wget http:/address.to.software.rpm```
+```wget http://address.to.software.rpm```
 
 2. Unpack the RPM: 
 
