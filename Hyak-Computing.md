@@ -9,7 +9,9 @@
 2. Contact Sean Bennett to add you as a user to the ```srlab``` Hyak (MOX) group.
 
 #### Quick start (all commands below are intended to be executed in a shell/terminal)
-1. Login to Hyak (MOX): ```ssh UWNetID@mox.hyak.uw.edu``` 
+1. Login to Hyak (MOX): 
+
+```ssh UWNetID@mox.hyak.uw.edu``` 
 - Replace ```UWNetID``` with your own UW Net ID.
 2. Enter your corresponding UW Net ID password when prompted.
 - Your password will <em>not</em> be displayed on the screen when you type.
@@ -18,11 +20,24 @@
 
 
 #### Installing software from RPM packages (Guide based off on this [Stack Exchange question](http://unix.stackexchange.com/questions/61283/yum-install-in-user-home-for-non-admins))
-1. Download the desired software: ```wget http:/address.to.software.rpm```
-2. Unpack the RPM: ```rpm2cpio downloaded_software.rpm > desired_filename.cpio```
-3. Extract the CPIO created in Step 2: ```cpio -idv < desired_filename.cpio```
-4. Copy the executable file to a location in your ```$PATH``` (e.g.```/usr/lusers/UWnetID/bin```): ```cp ./usr/bin/software /usr/lusers/UWnetID/bin```
+1. Download the desired software: 
 
-- If software depends on any libraries, the libraries need to be added to the ```$PATH``` (e.g. ```/usr/lusers/UWnetID/lib```): ```export LD_LIBRARY_PATH=/usr/lusers/UWnetID/lib:$LD_LIBRARY_PATH```
+```wget http:/address.to.software.rpm```
+
+2. Unpack the RPM: 
+
+```rpm2cpio downloaded_software.rpm > desired_filename.cpio```
+
+3. Extract the CPIO created in Step 2: 
+
+```cpio -idv < desired_filename.cpio```
+
+4. Copy the executable file to a location in your ```$PATH``` (e.g.```/usr/lusers/UWnetID/bin```): 
+
+```cp ./usr/bin/software /usr/lusers/UWnetID/bin```
+
+- If software depends on any libraries, the libraries need to be added to the ```$PATH``` (e.g. ```/usr/lusers/UWnetID/lib```): 
+
+```export LD_LIBRARY_PATH=/usr/lusers/UWnetID/lib:$LD_LIBRARY_PATH```
 
 - It may be worthwhile to put the library export command above in your ```~./bashrc``` file.
