@@ -66,3 +66,14 @@
 ```export LD_LIBRARY_PATH=/usr/lusers/UWnetID/lib:$LD_LIBRARY_PATH```
 
 - It may be worthwhile to put the library export command above in your ```~./bashrc``` file.
+
+### Utilizing Slurm resource manager
+
+1. Create bash script to run all of your programs at once.   
+    `#!/bin/bash`   
+    `runprogram.one -a argument1 -b argument2`   
+    `runprogram.two -a argument1 -b argument2`   
+2. Test this on a local machine to make sure everything works as intended.   
+3. Log in to Hyak.  
+4. Queue the job using the `sbatch -p srlab -A srlab job.sh` command. Record the jobID number returned.  
+5. Check the status of your job via `scontrol show job jobID#`  
