@@ -68,7 +68,7 @@
 
 2. Initiate a build node:
 
-```srun -p srlab --pty /bin/bash```
+```srun -p build --pty /bin/bash```
 
 3. Load Intel MPI and Intel compiler module (not sure if this is needed):
 
