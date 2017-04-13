@@ -79,7 +79,7 @@ Geneious (5.3.6)
 
 ----
 
-### Computer: RoadRunner/Ostrich  
+### Computer: Ostrich  
 #### OS: OS X (10.11.6)  
 
 FastQC (0.11.5)
@@ -142,16 +142,25 @@ trinity (2.3.2)
      path = /Users/Shared/bioinformatics/trinityrnaseq-Trinity-V2.3.2
 
 ----
-### Computer: Emu  
+### Computer: Emu/RoadRunner  
 #### OS: Ubuntu 16.04  
+
+Abacus ()
+
+    path = /home/shared/abacus
 
 Bismark (0.16.3)
 
      path = /home/shared/Bismark
 
+BisSNP (0.82.2)
+
+    path = /home/shared/BisSNP
+
 BSMap (2.90)
 
      path = /home/shared/bsmap
+
 
 Comet (2016.01 rev2)
 
@@ -161,13 +170,41 @@ FastQC (0.11.5)
 
      path = /home/shared/fastQC/fastqc/
 
+HMMER (2.3)
+
+     path = /home/shared/hmmer-2.3  
+
+HMMER (3.1b2)
+
+     path = /home/shared/hmmer-3.1b2-linux-intel-x86_64
+
+igvtools (2.3.90)
+
+     path = /home/shared/igvtools
+
 kallisto (0.43.1)
 
     path = /usr/local/bin/kallisto
 
+jellyfish (2.2.6)
+
+     path = /home/shared/jellyfish-2.2.6
+
 Pecan (?)
 
      path = /usr/local/bin/pecan
+
+macau (1.00alpha)
+
+     path = /home/shared/macau
+
+methpipe (3.4.3)
+
+     path = /home/shared/methpipe
+
+ncbi-blast (2.6.0+)
+
+     path = /home/shared/ncbi-blast-2.6.0+
 
 ProteinDigestionSimulator (2.2.6318.19320)
 
@@ -177,9 +214,38 @@ ReAdW (4.3.1)
 
      path = /home/shared/ReAdW/ReAdW.2016012.msfilereader.exe
 
+RepeatMasker (open-4.0)
+
+     path = /home/shared/RepeatMasker
+
+SignalP (4.1)
+
+     path = /home/shared/signalp-4.1
+
+tmhmm (2.0c)
+
+     path = /home/shared/tmhmm-2.0c
+
+TransDecoder (3.0.1)
+
+     path = /home/shared/TransDecoder-3.0.1
+
 Trim Galore (0.4.2)
 
      path = /home/shared/trimgalore
+
+Trimmomatic (0.36)
+
+     path = /home/shared/Trimmomatic-0.36
+
+Trinity (2.4.0)
+
+     path = /home/shared/trinityrnaseq-Trinity-v2.4.0
+
+
+Trinotate (3.0.2)
+
+     path = /home/shared/Trinotate-3.0.2
 
 XInteract (v5.0, part of the Trans-Proteomic Pipeline)
 
@@ -202,4 +268,4 @@ Proteowizard v3.0.10577
 
 Skyline v3.6
 
-          path = 
+          path = C:\Users\srlab\Desktop\
