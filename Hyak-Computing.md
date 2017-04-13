@@ -2,7 +2,7 @@
 
 - [Official Hyak MOX Overview](https://wiki.cac.washington.edu/display/hyakusers/Hyak+mox+Overview)
 
-- [Official Hyak How-To](https://wiki.cac.washington.edu/display/hyakusers/Hyak+HOWTO) - NOTE: It's important to look for items starting with ```mox```, as other commands listed may not work properly.
+- [Official Hyak How-To](https://wiki.cac.washington.edu/display/hyakusers/Hyak+HOWTO) - NOTE: It's important to look for topics starting with ```mox```, as other topics listed (i.e. hyak) may not work properly.
 
 #### Before proceeding, you'll need two things:
 1. [Request a security token from UW IT](https://itconnect.uw.edu/service/authentication/) - This will take a few days.
@@ -22,7 +22,20 @@
 ---
 ### Understanding Hyak (MOX)
 
-There are three aspects of Hyak (MOX):
+#### Storage
+1. User-specific storage
+- Storage allocation: 5GB
+- Located on your login node (e.g. ```/usr/lusers/UWnetID```)
+2. Group-specific storage
+- Storage allocation: 1500GB
+- Located: ```/gscratch/srlab/```
+- Shared by all srlab members
+3. Temporary storage
+- Storage allocation: ?
+- Located: ```/gscratch/scrubbed/```
+- Files are automatically deleted 30 days after creation.
+
+#### Nodes:
 1. Log in node.
 - Add explanation/example(s)
 2. Interactive node.
