@@ -18,6 +18,18 @@
 3. Enter the Entrust passcode that is shown on your Entrust security token device.
 - Press the green power button on the Entrust security token device to display the Entrust passcode.
 
+
+---
+### Understanding Hyak (MOX)
+
+There are three aspects of Hyak (MOX):
+1. Log in node.
+- Add explanation/example(s)
+2. Interactive node.
+- Add explanation/example(s)
+3. Computing node.
+- Add explanation/example(s)
+
 ---
 ### Advanced Hyak (MOX) usage
 
