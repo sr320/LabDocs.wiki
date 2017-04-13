@@ -119,4 +119,39 @@
 2. Test this on a local machine to make sure everything works as intended.   
 3. Log in to Hyak.  
 4. Queue the job using the `sbatch -p srlab -A srlab job.sh` command. Record the jobID number returned.  
-5. Check the status of your job via `scontrol show job jobID#`  
+
+#### Checking the status of a running job
+
+1. Log in to Hyak.
+2. At the login type `scontrol show job <JobID#> which produces output that looks like the example below. Bolded sections are important to look at.  
+   JobState indicates if the job is Running, or has timed out  
+   RunTime indicates current run time. Displayed in day-hour:minute:second format.
+   TimeLimit indicates maximum allowed run time. Displayed in day-hour:minute:second format.  
+  
+   ```JobId=7308 JobName=Oly-Gap-Filling
+   UserId=seanb80(557445) GroupId=hyak-srlab(415510) MCS_label=N/A
+   Priority=120 Nice=0 Account=srlab QOS=normal
+   **JobState=RUNNING** Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   **RunTime=02:18:13** **TimeLimit=10-00:00:00** TimeMin=N/A
+   SubmitTime=2017-04-13T09:22:26 EligibleTime=2017-04-13T09:22:26
+   StartTime=2017-04-13T09:22:26 EndTime=2017-04-23T09:22:26 Deadline=N/A
+   PreemptTime=None SuspendTime=None SecsPreSuspend=0
+   Partition=srlab AllocNode:Sid=mox1:45801
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=n2185
+   BatchHost=n2185
+   NumNodes=1 NumCPUs=28 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   TRES=cpu=28,mem=400G,node=1
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=1 MinMemoryNode=400G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   Gres=(null) Reservation=(null)
+   OverSubscribe=NO Contiguous=0 Licenses=(null) Network=(null)
+   Command=/gscratch/srlab/data/Oly_gap_filling/PBRun.sh
+   WorkDir=/gscratch/srlab/data/Oly_gap_filling/
+   StdErr=/gscratch/srlab/data/Oly_gap_filling//slurm-7308.out
+   StdIn=/dev/null
+   StdOut=/gscratch/srlab/data/Oly_gap_filling//slurm-7308.out
+   Power=   
+```
