@@ -37,10 +37,14 @@
 
 #### Nodes:
 1. Log in node.
-- Add explanation/example(s)
+- ```[UWnetIDe@mox ~]$```
+- Use for submitting jobs to the queue
+- Use for transferring files to/from Hyak (MOX)
 2. Interactive node.
+- ```[UWnetID@nNNNN ~]$```
 - Add explanation/example(s)
 3. Computing node.
+- ```[UWnetID@nNNNN ~]$```
 - Add explanation/example(s)
 
 ---
