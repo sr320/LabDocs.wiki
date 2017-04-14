@@ -283,6 +283,10 @@ Burrowers-Wheeler Aligner (0.7.15)
 
      path = /gscratch/srlab/programs/bwa-0.7.15
 
+Genome Analysis ToolKit (3.7)
+
+     path = /gscratch/srlab/programs/GATK
+
 HMMER (3.1b2)
 
      path = /gscratch/srlab/programs/hmmer-3.1b2
