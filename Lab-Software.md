@@ -283,6 +283,10 @@ Burrowers-Wheeler Aligner (0.7.15)
 
      path = /gscratch/srlab/programs/bwa-0.7.15
 
+HMMER (3.1b2)
+
+     path = /gscratch/srlab/programs/hmmer-3.1b2
+
 NCBI Blast (2.6.0+)
 
      path = /gscratch/srlab/programs/ncbi-blast-2.6.0+
@@ -295,9 +299,17 @@ Pitchfork ()
 
      path = /gscratch/srlab/programs/pitchfork
 
+SignalP (4.1)
+
+     path = /gscratch/srlab/programs/signalp-4.1
+
 SQLite ()
 
      path = /gscratch/srlab/programs/sqlite
+
+TMHMM (2.0c)
+
+     path = /gscratch/srlab/programs/tmhmm-2.0c
 
 TransDecoder (3.0.1)
 
