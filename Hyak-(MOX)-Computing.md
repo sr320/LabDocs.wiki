@@ -42,7 +42,14 @@
 - Use for transferring files to/from Hyak (MOX)
 2. Interactive node.
 - ```[UWnetID@nNNNN ~]$```
-- Add explanation/example(s)
+- Has access to physical node computing specs (but not parallel "supercomputing")
+- Can be used in two modes: basic or build
+    - Basic
+        - No internet access
+        - Can only be used by one user at a time
+    - Build
+        - Has internet access
+        - Intended for compiling programs for use in parallel computing.
 3. Computing node.
 - ```[UWnetID@nNNNN ~]$```
 - Add explanation/example(s)
