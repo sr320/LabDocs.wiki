@@ -269,3 +269,46 @@ Proteowizard v3.0.10577
 Skyline v3.6
 
           path = C:\Users\srlab\Desktop\
+
+### Computer: Hyak  
+#### OS: CentOS 7.2.1511
+
+Blasr (2.6)
+
+     path = /gscratch/srlab/programs/pitchfork/deployment/bin
+
+Burrowers-Wheeler Aligner (0.7.15)
+
+     path = /gscratch/srlab/programs/bwa-0.7.15
+
+NCBI Blast (2.6.0+)
+
+     path = /gscratch/srlab/programs/ncbi-blast-2.6.0+
+
+PBSuite (15.2.20.p1)
+
+     path = /gscratch/srlab/programs/PBSuite
+
+Pitchfork ()
+
+     path = /gscratch/srlab/programs/pitchfork
+
+SQLite ()
+
+     path = /gscratch/srlab/programs/sqlite
+
+TransDecoder (3.0.1)
+
+     path = /gscratch/srlab/programs/transdecoder
+
+Trinity (2.4.0)
+
+     path = /gscratch/srlab/programs/trinity
+
+Trinotate (3.0.2)
+
+     path = /gscratch/srlab/programs/trinotate
+
+Trimmomatic (0.36)
+
+     path = /gscratch/srlab/programs/Trimmomatic-0.36
