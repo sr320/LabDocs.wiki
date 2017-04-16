@@ -17,6 +17,8 @@
 - Your password will <em>not</em> be displayed on the screen when you type.
 3. Enter the Entrust passcode that is shown on your Entrust security token device.
 - Press the green power button on the Entrust security token device to display the Entrust passcode.
+4. Run a job on Hyak (MOX).
+- 
 
 
 ---
