@@ -2,7 +2,7 @@
 
 - [Official Hyak MOX Overview](https://wiki.cac.washington.edu/display/hyakusers/Hyak+mox+Overview)
 
-- [Official Hyak MOX How-To](https://wiki.cac.washington.edu/display/hyakusers/Hyak_mox_HOWTO) - NOTE: It's important to look for topics starting with ```mox```, as other topics listed (i.e. hyak) may not work properly.
+- [Official Hyak MOX How-To](https://wiki.cac.washington.edu/display/hyakusers/Hyak_mox_HOWTO)
 
 #### Before proceeding, you'll need two things:
 1. [Request a security token from UW IT](https://itconnect.uw.edu/service/authentication/) - This will take a few days.
