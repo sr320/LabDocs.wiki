@@ -33,7 +33,7 @@
 - Located: ```/gscratch/srlab/```
 - Shared by all srlab members
 3. Temporary storage
-- Storage allocation: ?
+- Storage allocation: 200TB shared by all UW Hyak MOX users.
 - Located: ```/gscratch/scrubbed/```
 - Files are automatically deleted 30 days after creation.
 
