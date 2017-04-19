@@ -16,9 +16,9 @@ Note: this might be a little less intuitive than the [DDA pipeline](https://gith
 
 ---
 ## Step 1a. Convert Raw files with MSConvert (No demultiplexing)
-Output files from a mass spectrometer are in the `.raw` format, but PECAN requires demultiplexed `.mzML` files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression. However, demultiplexing has not been incorporated into the GUI so if you are demultiplexing you must use command line.
+Output files from a mass spectrometer are in the .raw format, but PECAN requires demultiplexed .mzML files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression. However, demultiplexing has not been incorporated into the GUI so if you are demultiplexing you must use command line (see Step 1b).
 
-Below are the settings required for MSConvert in the GUI, followed by the same settings for demultiplexing in the command line:
+Below are the settings required for MSConvert in the GUI:
 
 ![MSConvert-settings](https://raw.githubusercontent.com/sr320/LabDocs/master/img/MSConvert-settings.png)
 
