@@ -44,6 +44,16 @@ preprint: http://biorxiv.org/content/early/2017/03/22/119156
 
 ---
 
+7) **Oly GBS** (Sam)    
+data records repo-URL: https://osf.io/j8rc2/    
+draft repo-URL: https://github.com/kubu4/paper_oly_gbs     
+draft: https://www.authorea.com/users/4974/articles/149442   
+preprint (Overleaf): https://www.overleaf.com/7707215xfdfgvcnhybg    
+preprint (PDF): https://osf.io/cdj7m/     
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+
+---
+
 4) **Puget Sound Oly Larval Performance**  
 repo-URL: https://github.com/ksil91/PS-Oly-Larvae-Growth  
 draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing)      
@@ -68,14 +78,6 @@ preprint:  https://peerj.com/preprints/1595/
 10) **Geoduck Transcriptome**     
 repo-URL: https://osf.io/3xf6m/    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
-
-
----
-
-7) **Oly GBS**    
-repo-URL: https://github.com/kubu4/paper_oly_gbs     
-draft: https://www.authorea.com/users/4974/articles/149442     
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 ---
 
