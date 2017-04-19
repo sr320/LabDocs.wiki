@@ -48,7 +48,7 @@ preprint: http://biorxiv.org/content/early/2017/03/22/119156
 data records repo-URL: https://osf.io/j8rc2/    
 draft repo-URL: https://github.com/kubu4/paper_oly_gbs     
 draft: https://www.authorea.com/users/4974/articles/149442   
-preprint (Overleaf): https://www.overleaf.com/7707215xfdfgvcnhybg    
+preprint (Overleaf): https://www.overleaf.com/read/mqbbvmwxhncg   
 preprint (PDF): https://osf.io/cdj7m/     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
