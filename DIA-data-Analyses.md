@@ -4,7 +4,7 @@ Data-Independent Mass Spectrometry is a bottom-up proteomics method that separat
 
 ### **Basic overview of the DIA pipeline**:
 
-1) Demultiplex raw data files using MSConvert if data were collected with overlapping windows.
+1) Convert raw files using MSConvert. Simultaneously demultiplex raw data files if data were collected with overlapping windows.
 
 2) Use PECAN to create a peptide spectral library from data 
 
@@ -15,7 +15,7 @@ This wiki is based partly on the following [Evernote entry](https://www.evernote
 Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies on Windows-based programs.
 
 ---
-## Step 1. Convert Raw files with MSConvert
+## Step 1a. Convert Raw files with MSConvert (No demultiplexing)
 Output files from a mass spectrometer are in the `.raw` format, but PECAN requires demultiplexed `.mzML` files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression. However, demultiplexing has not been incorporated into the GUI so if you are demultiplexing you must use command line.
 
 Below are the settings required for MSConvert in the GUI, followed by the same settings for demultiplexing in the command line:
@@ -24,9 +24,17 @@ Below are the settings required for MSConvert in the GUI, followed by the same s
 
 Note that these setting [might vary](https://github.com/sr320/LabDocs/issues/486) based on version.
 
-msconvert.exe --zlib --64 --mzML --filter "peakPicking true 1-2" --filter "demultiplex optimization=overlap_only" *.raw 
+## Step 1b. Convert Raw files with MSConvert (With demultiplexing)
 
-After the `.raw` files are converted to demultiplexed `.mzML` files, upload the mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
+If data were collected with overlapping m/z windows, they need to be demultiplexed. This allows us to parse out peptide abundance data from each individual window. Demultiplexing requires use of the MSConvert command line interface. Before demultiplexing, check for any irregularities in the isolation scheme that will require additional arguments (one example of such a case is found [here](https://github.com/RobertsLab/project-oyster-oa/blob/master/notebooks/2017-04-12-Demultiplex-Raw-Files.ipynb)).
+
+If there are no irregularities, the following code can be used to both convert .raw to .mzML and simultaneously demultiplex:
+
+```
+[path to msconvert.exe] --zlib --64 --mzML --filter "peakPicking true 1-2" --filter "demultiplex optimization=overlap_only" *.raw 
+```
+
+After the .raw files are converted to demultiplexed .mzML files, upload the .mzML files to the desired location. This information will be used to generate the mzML file path list, an input for the `pecanpie` command used later on.
 
 ---
 
