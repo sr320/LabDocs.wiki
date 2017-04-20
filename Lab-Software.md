@@ -330,3 +330,27 @@ Trinotate (3.0.2)
 Trimmomatic (0.36)
 
      path = /gscratch/srlab/programs/Trimmomatic-0.36
+
+
+---
+
+### Computer: Genefish  
+#### OS: OS X (10.12)  
+
+Bedtools (2.17.0)
+Blast (2.6.0+)
+Blast (2.2.29+)
+Bowtie (1.1.2)
+Bowtie2 (2.3.0)
+Cufflinks (2.2.1)
+FastQC (0.11.5)
+FastX_Toolkit (0.0.14_1)
+RSEM (1.3.0)
+samtools (0.1.20)
+SignalP (4.1)
+Stacks (1.1.3)
+Tophat (2.2.1)
+TransDecoder (3.0.1)
+Trinity (2.3.2)
+Trinotate (3.0.0)
+Trimmomatic (0.36)
