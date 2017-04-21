@@ -167,7 +167,15 @@
      StdIn=/dev/null   
      StdOut=/gscratch/srlab/data/Oly_gap_filling//slurm-7308.out  
      Power=   
-```  
+```
+
+#### Interacting with the Execute Node during a job
+
+1. Log in to Hyak
+2. Find your execute node via `scontrol show job JOBID#`
+3. ssh in to the execute node via `ssh NODEID`
+4. You now have access to the execute node via terminal, useful for using top for looking at resource usage.
+  
 ---
 ### Considerations for Hyak Jobs
 
@@ -183,4 +191,5 @@
 
  ![](https://github.com/seanb80/seanb80.github.io/blob/master/images/Screen%20Shot%202017-04-20%20at%208.40.51%20AM.png?raw=true)
 
-   
+### While your job is running
+
