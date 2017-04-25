@@ -1,31 +1,31 @@
 ### <a name="rna_isolation"></a>RNA Isolation 
 
-####Standard Operating Protocol (SOP)
+#### Standard Operating Protocol (SOP)
 Written 20150616 by Sam White.
 
-#####Reagents:
+##### Reagents:
 - RNAzol RT ([MRC: RN 190](http://mrcgene.com/rna-isolation/rnazol-rt)) [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#rnazol_rt)
 - Isopropanol (2-propanol) [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#isopropanol)
 - 75% Ethanol made with 0.1% DEPC-treated H2O
 - 0.1% DEPC-treated H2O [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#depc)
 - ice
 
-#####Personal Protective Equipment (PPE):
+##### Personal Protective Equipment (PPE):
 - Gloves
 - Safety glasses
 - Long sleeves
 - Fume hood
 
-#####Equipment:
+##### Equipment:
 - Pipettes (10 - 1000uL)
 - Filtered pipette tips
 - Sterile 1.7mL snap-cap microfuge tubes ([Genesee: 22-281S](https://geneseesci.com/shop-online/product-details/?product=22-281S))
 - Microfuge (capable of 12,000g)
 - Disposable mortar and "pestle" tubes ([Fisher: K7495200090](https://www.fishersci.com/shop/products/kimble-chase-kontes-pellet-pestle-disposable-pellet-pestle-100-microtubes-rnase-free-1-5ml/k7495200090?krypto=JJxJGZ1Bqeowj8y2IempqiF2Jn5UBXnAEOo%2FNY%2BICgo%3D&ddkey=http:Search))
 
-####Procedure
-#####Total Time: ~ 1.5 - 2.5hrs
-#####Cost/sample: ~ $1.50
+#### Procedure
+##### Total Time: ~ 1.5 - 2.5hrs
+##### Cost/sample: ~ $1.50
 1. Read the SOPs for each of the reagents used in this protocol.
 2. Read the manufacturer's [RNAzol RT protocol for Total RNA Isolation](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/MRC_RNAzol-RT-May-2014.pdf).
 3. Read <em>this</em> protocol.
@@ -55,19 +55,19 @@ Written 20150616 by Sam White.
 27. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
 
 ***
-###<a name="dnase"></a>DNase RNA
-####Standard Operating Protocol (SOP)
+### <a name="dnase"></a>DNase RNA
+#### Standard Operating Protocol (SOP)
 Written 20150616 by Sam White.
 
 
-#####Reagents:
+##### Reagents:
 - Turbo DNA-free Kit ([Life Technologies: AM1907](http://www.lifetechnologies.com/order/catalog/product/AM1907?ICID=search-am1907)) - NOTE: This should be purchased at [UW Biochem Stores](http://128.95.12.98:88/stores/dataSearch.asp?to=search&cat=0)
 - DNase-free H2O (supplied in kit)
 
-#####Personal Protective Equipment (PPE):
+##### Personal Protective Equipment (PPE):
 - Gloves
 
-#####Equipment:
+##### Equipment:
 - Pipettes (10 - 200uL)
 - Filtered pipette tips
 - 0.5mL snap-cap microfuge tubes ([Genesee: 22-178A](https://geneseesci.com/shop-online/product-details/923/?product=22-178A))
@@ -76,9 +76,9 @@ Written 20150616 by Sam White.
 - Thermal cycler, water bath, or heating block capable of 37C.
 - ice
 
-####Procedure
-#####Total Time: ~ 1.5 - 2.0hrs
-#####Cost/sample: ~ $2.00
+#### Procedure
+##### Total Time: ~ 1.5 - 2.0hrs
+##### Cost/sample: ~ $2.00
 1. Read the manufacturer's [Turbo DNA-free <em>rigorous</em> protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Ambion_Turbo_DNA_Free.pdf).
 2. Read <em>this</em> protocol.
 3. Verify sufficient quantities/availability of reagents/equipment.
@@ -99,19 +99,19 @@ Written 20150616 by Sam White.
 18. Keep sample on ice for short-term storage (i.e. no more than 2hrs) or store @ -80C.
 
 ***
-###<a name="reverse_transcription"></a>Reverse Transcription
-####Standard Operating Protocol (SOP)
+### <a name="reverse_transcription"></a>Reverse Transcription
+#### Standard Operating Protocol (SOP)
 Written 20150702 by Sam White.
 
-#####Reagents:
+##### Reagents:
 - M-MLV Reverse Transcriptase ([Promega: M1701](https://www.promega.com/products/pcr/rt-pcr/m_mlv-reverse-transcriptase/))
 - Primers (oligo dT: [Promega: C1101](https://www.promega.com/products/pcr/routine-pcr/oligonucleotides-and-primers_-cdna-synthesis-and-cloning/) OR random: [Promega: C1181](https://www.promega.com/products/pcr/routine-pcr/oligonucleotides-and-primers_-cdna-synthesis-and-cloning/))
 - 10mM dNTPs ([Promega: U1511](https://www.promega.com/products/pcr/routine-pcr/dntp-mix/))
 
-#####Personal Protective Equipment (PPE):
+##### Personal Protective Equipment (PPE):
 - Gloves
 
-#####Equipment:
+##### Equipment:
 - Pipettes (10 - 1000uL)
 - Filtered pipette tips
 - 0.5mL snap-cap microfuge tubes ([Genesee: 22-178A](https://geneseesci.com/shop-online/product-details/923/?product=22-178A))
@@ -120,9 +120,9 @@ Written 20150702 by Sam White.
 - vortexer
 - ice
 
-####Procedure
-#####Total Time: ~ 1.5 - 2.0hrs
-#####Cost/sample: ~ $1.50
+#### Procedure
+##### Total Time: ~ 1.5 - 2.0hrs
+##### Cost/sample: ~ $1.50
 <em>IMPORTANT: A single reaction volume = 25uL. The volume of RNA, primer(s) and M-MLV RT used in this protocol are <em>variable</em> and will be specific to your current experiment. The directions below apply to a reaction using 1ug of total RNA. You may need to make changes to accommodate your own conditions.</em>
 
 1. Read the [manufacturer's protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Promega_MMLV_RT.pdf).
@@ -152,19 +152,19 @@ Written 20150702 by Sam White.
 13. Spot spin and store @-20C.
 
 ***
-###<a name="qPCR"></a>qPCR
-####Standard Operating Protocol (SOP)
+### <a name="qPCR"></a>qPCR
+#### Standard Operating Protocol (SOP)
 Written 20150702 by Sam White.
 
-#####Reagents:
+##### Reagents:
 - SsoFast EvaGreen Supermix ([BioRad: 172-5203](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/BioRad_Sso_Fast_EvaGreen_Supermix.pdf))
 - Primer working stocks (10uM)
 - DNase-free H2O (NanoPure H2O)
 
-#####Personal Protective Equipment (PPE):
+##### Personal Protective Equipment (PPE):
 - Gloves
 
-#####Equipment:
+##### Equipment:
 - Pipettes (10 - 1000uL)
 - Filtered pipette tips
 - White PCR plates, non-skirted, low profile ([USA Scientific: 1402-9590](http://www.usascientific.com/non-skirted-96-well-PCR-plate-low-profile-white.aspx))
@@ -173,9 +173,9 @@ Written 20150702 by Sam White.
 - Real-time PCR machine
 - ice
 
-####Procedure
-#####Total Time: ~ 2.0 - 4.0hrs
-#####Cost/sample: ~ $0.42
+#### Procedure
+##### Total Time: ~ 2.0 - 4.0hrs
+##### Cost/sample: ~ $0.42
 
 1. Read the [manufacturer's protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Promega_MMLV_RT.pdf).
 2. Read <em>this</em> protocol.
@@ -210,8 +210,8 @@ Written 20150702 by Sam White.
     Step 6 - Melt curve 65C - 95C, increment 0.5C, wait 2secs, plate read.
 
 ***
-###<a name="medip"></a>MeDIP (Methylated DNA Immunoprecipitation)
-####Standard Operating Protocol (SOP)
+### <a name="medip"></a>MeDIP (Methylated DNA Immunoprecipitation)
+#### Standard Operating Protocol (SOP)
 Written 20130513 by Sam White
 
 Adapted from:
@@ -220,7 +220,7 @@ http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2763296/
 
 http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0013100
 
-#####Reagents:
+##### Reagents:
 - DNAzol (Molecular Research Center) [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#dnazol)
 - TE [(SOP)]()
 - Ice cold 100% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#ethanol)
@@ -233,18 +233,18 @@ http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0013100
 - MeDIP Digestion Buffer (50mM Tris-HCl, pH=8.0, 10mM EDTA, pH=8.0, 0.5% SDS)
 - Proteinase K [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#proteinase_k)
 
-#####Personal Protective Equipment (PPE):
+##### Personal Protective Equipment (PPE):
 - Gloves
 
-#####Equipment:
+##### Equipment:
 - Refrigerated microfuge
 - Room temp microfuge
 - Sonicator
 
 
-####Procedure
-#####Total Time: 3 days
-#####Cost/sample:
+#### Procedure
+##### Total Time: 3 days
+##### Cost/sample:
 
 Notes:
 - Both MeDIP Buffers should be made up from liquid stocks of each individual component, as each individual component are common molecular biology stock reagents that all lab members should have at their benches. Do NOT attempt to make the MeDIP Buffers by weighing out and dissolving powdered chemicals for each individual component; it cannot be done accurately with the small quantities required.
@@ -291,30 +291,30 @@ DAY 3
 9. Quantify DNAs.
 
 ---
-###<a name="DNA_isolation_from_water_filters"></a>DNA Isolation from Water Filters
-####Standard Operating Protocol (SOP)
+### <a name="DNA_isolation_from_water_filters"></a>DNA Isolation from Water Filters
+#### Standard Operating Protocol (SOP)
 Written 20170227 by Sam White
 
 Based on [DNeasy Blood & Tissue Kit protocol](https://github.com/sr320/LabDocs/blob/master/protocols/Commercial_Protocols/Qiagen_DNeasy_Blood_and_Tissue.pdf)
 
 
-#####Reagents:
+##### Reagents:
 - DNeasy Blood & Tissue Kit ([Qiagen: 69504 (50 sample prep)](https://www.qiagen.com/us/shop/sample-technologies/dna/dna-preparation/dneasy-blood-and-tissue-kit/?autoSuggest=true#orderinginformation)) ([SOP](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#qiagen_kits))
 
 - 100% ethanol [(SOP)](https://github.com/sr320/LabDocs/wiki/Chemical-Standard-Operating-Protocols-(SOP)#ethanol)
 
-#####Personal Protective Equipment (PPE):
+##### Personal Protective Equipment (PPE):
 - Gloves
 
-#####Equipment:
+##### Equipment:
 - Heating block/incubator at 56C
 - Room temp microfuge
 - 2mL microfuge tubes ([Genesee: 22-283A](https://geneseesci.com/shop-online/product-details/?product=22-283A))
 
 
-####Procedure
-#####Total Time: 2 days
-#####Cost/sample: ~$2.75
+#### Procedure
+##### Total Time: 2 days
+##### Cost/sample: ~$2.75
 
 NOTES: 
 
