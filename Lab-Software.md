@@ -222,6 +222,10 @@ SignalP (4.1)
 
      path = /home/shared/signalp-4.1
 
+SRA-Toolkit (2.8.2-1)
+
+     path = /home/shared/sra-toolkit
+
 tmhmm (2.0c)
 
      path = /home/shared/tmhmm-2.0c
