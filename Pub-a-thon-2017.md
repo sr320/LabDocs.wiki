@@ -147,5 +147,5 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/1X59r-i-KMeX2g86-kKXur
 
 20) **Assessment of Toxicant Impact to Coho Salmon using a Novel Toxicogenetic Biomarker Assay**    
 Repo-URL:         
-draft: [on GoogleDocs](https://docs.google.com/document/d/1Ps1UaSti5rUu2H872yqvCADLZ0gKcLpLraBuPznzv0E/pub)        
+draft: [on GoogleDocs](https://docs.google.com/document/d/1Ps1UaSti5rUu2H872yqvCADLZ0gKcLpLraBuPznzv0E/edit?usp=sharing)        
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
