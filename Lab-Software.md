@@ -303,9 +303,17 @@ PBSuite (15.2.20.p1)
 
      path = /gscratch/srlab/programs/PBSuite
 
+Picard (2.9.1)
+
+     path = /gscratch/srlab/programs/picard-2.9.1
+
 Pitchfork ()
 
      path = /gscratch/srlab/programs/pitchfork
+
+Samtools (1.4)
+
+     path = /gscratch/srlab/programs/samtools-1.4
 
 SignalP (4.1)
 
@@ -342,19 +350,35 @@ Trimmomatic (0.36)
 #### OS: OS X (10.12)  
 
 Bedtools (2.17.0)
+
 Blast (2.6.0+)
+
 Blast (2.2.29+)
+
 Bowtie (1.1.2)
+
 Bowtie2 (2.3.0)
+
 Cufflinks (2.2.1)
+
 FastQC (0.11.5)
+
 FastX_Toolkit (0.0.14_1)
+
 RSEM (1.3.0)
+
 samtools (0.1.20)
+
 SignalP (4.1)
+
 Stacks (1.1.3)
+
 Tophat (2.2.1)
+
 TransDecoder (3.0.1)
+
 Trinity (2.3.2)
+
 Trinotate (3.0.0)
+
 Trimmomatic (0.36)
