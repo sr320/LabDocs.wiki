@@ -1,4 +1,4 @@
-##Roberts Lab SOPs
+## Roberts Lab SOPs
 
 ### [University of Washington Lab Safety Manual](https://www.ehs.washington.edu/manuals/lsm/index.shtm)
 
@@ -6,7 +6,7 @@
 
 ---
 
-###[RNAzol RT](#rnazol_rt)
+### [RNAzol RT](#rnazol_rt)
 
 <em>**Purpose:**</em> RNAzol RT is used for separating RNA from cells.
 
@@ -32,7 +32,7 @@
 
 ---
 
-###[Isopropanol (2-propanol)](#isopropanol)
+### [Isopropanol (2-propanol)](#isopropanol)
 
 <em>**Purpose:**</em> Used in the precipitation of nucleic acids.
 
@@ -56,7 +56,7 @@
 
 ---
 
-###[Diethylpyrocarbonate (DEPC)](#depc)
+### [Diethylpyrocarbonate (DEPC)](#depc)
 
 <em>**Purpose:**</em> Used as an RNase inhibitor during handling and storage of RNA.
 
@@ -80,7 +80,7 @@
 
 ---
 
-###[DNAzol](#dnazol)
+### [DNAzol](#dnazol)
 
 <em>**Purpose:**</em> DNAzol is used for separating DNA from cells.
 
@@ -104,7 +104,7 @@
 
 ---
 
-###[Ethanol](#ethanol)
+### [Ethanol](#ethanol)
 
 <em>**Purpose:**</em> Used in the precipitation of nucleic acids.
 
@@ -128,7 +128,7 @@
 
 ---
 
-###[Phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
+### [Phenol:chloroform:IAA (25:24:1)](#phenol_chloroform_IAA)
 
 <em>**Purpose:**</em> Used for purification of nucleic acids.
 
@@ -154,7 +154,7 @@
 
 ---
 
-###[Proteinase K](#proteinase_k)
+### [Proteinase K](#proteinase_k)
 
 <em>**Purpose:**</em> Enzyme used to degrade proteins during DNA isolation.
 
@@ -170,7 +170,7 @@
 
 ---
 
-###[Sodium acetate](#sodium_acetate)
+### [Sodium acetate](#sodium_acetate)
 
 <em>**Purpose:**</em> Used to precipitate nucleic acids.
 
@@ -190,7 +190,7 @@
 
 ---
 
-###[Ethidium bromide (EtBr)](#ethidium_bromide)
+### [Ethidium bromide (EtBr)](#ethidium_bromide)
 
 <em>**Purpose:**</em> Use for staining nucleic acids in agarose gels.
 
@@ -213,7 +213,7 @@ NOTE: Disposal instructions are only for dilute EtBr concentrations (< 10ug/mL) 
 <em>**Prepared by:**</em> Sam White, 20161024
 
 ---
-###[Qiagen Kits](#qiagen_kits)
+### [Qiagen Kits](#qiagen_kits)
 
 <em>**Purpose:**</em> Use for isolation of nucleic acids.
 
