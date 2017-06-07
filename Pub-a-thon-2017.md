@@ -60,7 +60,16 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/1sd-ziA7ZpxLXzLGe4TwXB
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
+19) **Shellfish Functional Genomics**    
+Repo-URL:         
+draft: [on GoogleDocs](https://docs.google.com/document/d/1X59r-i-KMeX2g86-kKXurhZRWxwWOBxCesD46teWBrA/edit)        
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
+
+
+
+
+---
 4) **Puget Sound Oly Larval Performance**  
 repo-URL: https://github.com/ksil91/PS-Oly-Larvae-Growth  
 draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing)      
@@ -137,12 +146,7 @@ Repo-URL:
 draft: [on GoogleDocs](https://docs.google.com/document/d/11DGq91_NVYl-h0tKXBdTmRuemZ-AthfM2-8KbIV34es/edit?usp=sharing)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
----
 
-19) **Shellfish Functional Genomics**    
-Repo-URL:         
-draft: [on GoogleDocs](https://docs.google.com/document/d/1X59r-i-KMeX2g86-kKXurhZRWxwWOBxCesD46teWBrA/edit)        
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 ---
 
