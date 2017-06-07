@@ -30,7 +30,42 @@ The proper acid to use for titration is 0.1N HCl acid, located in a jug with a r
 
 ![](https://raw.githubusercontent.com/seanb80/seanb80.github.io/master/images/TAMachine/3d.JPG)
 
-- While the acid purges, weigh out 60-80 grams of the Certified Reference Material (CRM) sample on the balance into another HgCl marked sample cup. Record this weight, we will need it in the next step. 
+
+- Next, recalibrate the probe, to combat day to day drift via:
+
+Steps to recalibrate probe:
+
+1. Obtain 4/7/10 buffer solutions. These are in stock bottles on the left hand side of the upper shelf in the lab. 
+2. Fill a sample cup ~1/3rd full with each solution. These don't need to be weighed, they just need to cover the pH probe bulb completely.
+3. Run the Probe Calibration Method on the Titratior. You'll load the 4.0 buffer, hit ok, then it will run for a while, then load the 7.0 and then the 10.
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2111.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2111.jpg?w=776" alt="IMG_2111" class="size-full wp-image" id="i-2315" /></a>
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2112.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2112.jpg?w=776" alt="IMG_2112" class="size-full wp-image" id="i-2316" /></a>
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2113.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2113.jpg?w=776" alt="IMG_2113" class="size-full wp-image" id="i-2317" /></a>
+
+
+4. When the calibration has finished it will show a summary screen like:
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2110.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2110.jpg?w=776" alt="IMG_2110" class="size-full wp-image" id="i-2310" /></a>
+
+and the number we're after is the second SLOPECAL value, -58.18mV/pH. This is the number that lets us equate the millivolt readings from the pH probe to the pH of the sample. For reference, last week the SLOPECAL value was -58.90mV/pH so a little change, but not much.
+
+5. After we have our slope value, we need to calculate mV values for pH 3.5, where the initial offgas spin starts, and 3.0, where the titration ends. To do this, we just figure out how many pH units we move from 7 (7 has a mV reading of 0) to 3.5, or 3.5 units, and multiply that time the SLOPECAL value, and get 203.63. Then we calculate our end mV reading, a change of 4 units and get 232.72. 
+
+6. These numbers we take to the laptop, and go in to the Analysis Tab, then double click on the New TA Titration method. This brings up a graphical flow chart of the entire process, and we want the "Titration (EQP) [1] method. There we want to check the Predispense Potential, and the Termination Potential values. According to Micah we choose the nearest 10s value to our targets, due to granularity in the dispensing protocol, we won't actually hit exactly 203 or 232. I chose 200, and 230.
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2114.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2114.jpg?w=776" alt="IMG_2114" class="size-full wp-image" id="i-2311" /></a>
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2115.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2115.jpg?w=776" alt="IMG_2115" class="size-full wp-image" id="i-2312" /></a>
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2116.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2116.jpg?w=776" alt="IMG_2116" class="size-full wp-image" id="i-2313" /></a>
+
+<a href="http://genefish.files.wordpress.com/2017/06/img_2117.jpg"><img src="http://genefish.files.wordpress.com/2017/06/img_2117.jpg?w=776" alt="IMG_2117" class="size-full wp-image" id="i-2314" /></a>
+
+
+- After Calibration , weigh out 60-80 grams of the Certified Reference Material (CRM) sample on the balance into another HgCl marked sample cup. Record this weight, we will need it in the next step. 
 
 Note: 60-80g of sample is an important range. If the sample cup is filled too full and the acid input line is submerged, it completes an electrical circuit back to the acid pump, increasing the charge measured by the pH probe, which incorrectly interprets that as a lower pH than intended. 
 
@@ -110,3 +145,4 @@ Alkalinity parameters are known to a high degree of certainty for the CRMs, so i
 - Run 2-3 CRM samples. Ideally, the CRM samples would all be +/- 10 units from the UCSD published standard, but if not, there is the option of taking the difference from the mean of your CRM samples from the published standard, and using that as an offset for your unknowns. 
 
 - After you feel comfortable that the CRMs are reading properly, proceed with unknown samples following the same protocol. Re-run CRMs every 5-6 unknowns, to ensure there's no probe drift or anything else odd.
+
