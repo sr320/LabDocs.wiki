@@ -8,6 +8,15 @@
 
 
 
+2) **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters** (Megan)   
+repo-URL:  
+draft:[google doc](https://docs.google.com/document/d/1AyY6LKe9PRfMd6eplD_c-JDqcoZlj_IdOZ5FGLp5NmI/edit?disco=AAAAAn46GVY)     
+preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0      
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-green.svg)
+
+---
+
+
 1) **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation** (Emma)    
 repo-URL:https://github.com/sr320/supp-geoduck-proteomics     
 draft:         
@@ -16,13 +25,6 @@ preprint: https://doi.org/10.1101/094615
 
 ---
 
-2) **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters** (Megan)   
-repo-URL:  
-draft:[google doc](https://docs.google.com/document/d/1AyY6LKe9PRfMd6eplD_c-JDqcoZlj_IdOZ5FGLp5NmI/edit?disco=AAAAAn46GVY)     
-preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0      
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
-
----
 
 3) **Evidence of Ostrea lurida (Carpenter 1864) population structure in Puget Sound, WA**    
 repo-URL: https://github.com/RobertsLab/OluridaSurvey2014      
