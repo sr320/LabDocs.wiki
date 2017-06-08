@@ -12,7 +12,7 @@
 repo-URL:  
 draft:[google doc](https://docs.google.com/document/d/1AyY6LKe9PRfMd6eplD_c-JDqcoZlj_IdOZ5FGLp5NmI/edit?disco=AAAAAn46GVY)     
 preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0      
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-purple.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)
 
 ---
 
