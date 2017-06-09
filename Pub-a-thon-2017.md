@@ -111,27 +111,31 @@ Repo-URL:
 draft: [on GoogleDocs](https://docs.google.com/document/d/1Ps1UaSti5rUu2H872yqvCADLZ0gKcLpLraBuPznzv0E/edit?usp=sharing)        
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
+
+---
+
+
 13) **Oly paper Megan** (Megan)       
 repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting       
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  - Paperpile
 
+---
 
 
 15) **Climate adaptability in Ostrea lurida** (Laura)     
 Repo-URL: https://github.com/laurahspencer/O.lurida_Temp-OA_Gonad     
 draft: [on GoogleDocs](https://docs.google.com/document/d/1zQf4XiqQrEG0r3dHTzfgk2vP1jJ15giUT6SaqS0OTyc/edit?usp=sharing)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
+---
 
 14)  **C.gigas methylation analysis** (Yaamini)    
 repo-URL: https://github.com/RobertsLab/paper-gigas-metaanalysis      
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing)       
-![status](https://img.shields.io/badge/pub--a--thon%20status--in%20progress-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
-
-
+---
 
 
 11) **Oyster Hatchery Larvae Proteomics** (Rhonda)      
@@ -146,10 +150,8 @@ repo-URL:  https://github.com/RobertsLab/Paper-DNR-Proteomics
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  -  Paperpile
 
+
 ---
-
-
-
 
 
 18) **Flounder Gene Expression**    
