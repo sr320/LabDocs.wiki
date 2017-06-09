@@ -99,12 +99,7 @@ repo-URL: https://osf.io/3xf6m/
 
 ---
 
-8) **Oly Pop Gen (2bRAD - BS)**      
-repo-URL:    
-draft:    
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  - Paperpile
 
----
 
 20) **Assessment of Toxicant Impact to Coho Salmon using a Novel Toxicogenetic Biomarker Assay**    
 Repo-URL:         
@@ -163,3 +158,10 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/11DGq91_NVYl-h0tKXBdTm
 
 
 ---
+
+8) **Oly Pop Gen (2bRAD - BS)**      
+repo-URL:    
+draft:    
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
+---
+
