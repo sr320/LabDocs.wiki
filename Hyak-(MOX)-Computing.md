@@ -113,22 +113,22 @@
 --time is an estimate of the run time, the more correct this better limited shared resources are used.   
 --mem is the amount of memory to be allocated by the node, we have a max of 512gb available.  
 --workdir is the working directory for your project, where slurm output will be written.    
-
-    `## Job Name`  
-    `#SBATCH --job-name=<name>`  
-    `## Resources`  
-    `## Nodes`  
-    `#SBATCH --nodes=1`     
-    `## Walltime (run time)`  
-    `#SBATCH --time=<hh:mm:ss>`  
-    `## Memory per node`    
-    `#SBATCH --mem=<XXXG>`    
-    `## Specify the working directory for this job`    
-    `#SBATCH --workdir=</gscratch/srlab/your/directory/here>`  
-    `command.1 -a argument1 -b argument2`   
-    ` ... `   
-    `command.n -a argument1 -b argument2`   
-     
+```
+    ## Job Name
+    #SBATCH --job-name=<name>
+    ## Resources
+    ## Nodes
+    #SBATCH --nodes=1
+    ## Walltime (run time)
+    #SBATCH --time=<hh:mm:ss>
+    ## Memory per node
+    #SBATCH --mem=<XXXG>
+    ## Specify the working directory for this job
+    #SBATCH --workdir=</gscratch/srlab/your/directory/here>
+    command.1 -a argument1 -b argument2
+    ...
+    command.n -a argument1 -b argument2
+```     
 2. Test this on a local machine to make sure everything works as intended.   
 3. Log in to Hyak.  
 4. Queue the job using the `sbatch -p srlab -A srlab job.sh` command. Record the jobID number returned.  
