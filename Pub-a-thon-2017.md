@@ -12,8 +12,13 @@
 repo-URL:  
 draft:[google doc](https://docs.google.com/document/d/1AyY6LKe9PRfMd6eplD_c-JDqcoZlj_IdOZ5FGLp5NmI/edit?disco=AAAAAn46GVY)     
 preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0      
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
+Journal: Journal of Shellfish Research
+---
 
+16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
+Journal: Fisheries Oceanography
 ---
 
 
@@ -32,10 +37,7 @@ draft:
 preprint: https://peerj.com/preprints/704/            
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
----
 
-16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
 
