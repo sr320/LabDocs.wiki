@@ -60,19 +60,7 @@
 ### Advanced Hyak (MOX) usage
 
 #### Use Jupyter Notebook
-1. Login to Hyak (MOX).
 
-2. Load the Anaconda module:
-
-```module load anaconda2_4.3.1```
-
-3. Start Jupyter notebook without a browser and specified port:
-
-```jupyter notebook --no-browser --port=8899```
-
-4. In your browser, enter the following URL:
-
-```http://localhost:8899```
 
 #### Installing software from RPM packages (Guide based on this [Stack Exchange question](http://unix.stackexchange.com/questions/61283/yum-install-in-user-home-for-non-admins))
 1. Download the desired software: 
