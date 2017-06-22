@@ -53,7 +53,8 @@ data records repo-URL: https://osf.io/j8rc2/
 draft repo-URL: https://github.com/kubu4/paper_oly_gbs     
 draft: https://www.authorea.com/users/4974/articles/149442   
 preprint (Overleaf): https://www.overleaf.com/read/mqbbvmwxhncg   
-preprint (PDF): https://osf.io/cdj7m/     
+preprint (PDF): https://osf.io/cdj7m/    
+Reviewer response letter: https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing 
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 [_Status Details_](http://mts-scidata.nature.com/cgi-bin/main.plex?form_type=status_details&j_id=129&ms_id=156747&ms_rev_no=0&ms_id_key=ftdw8nEBGI38bCtdSNE9aqDIw)
 ---
