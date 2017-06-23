@@ -89,12 +89,13 @@ draft: [authorea](https://www.authorea.com/users/73479/articles/117835/_show_art
 
 ---
 
-6) **Differential response to stress in _Ostrea lurida_ (Carpenter 1864)**    
+6) **Differential response to stress in _Ostrea lurida_ (Carpenter 1864) as indicated by GENE EXPRESSION**    
 repo-URL: https://github.com/RobertsLab/paper-Olurida-gene  
 draft:  (see repo)      
 preprint:  https://peerj.com/preprints/1595/  
-Reviewer response letter: https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing         
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)   
+Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing)         
+
 
 ---
 10) **Geoduck Transcriptome**     
