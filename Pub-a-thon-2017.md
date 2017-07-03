@@ -70,6 +70,14 @@ Repo-URL: https://github.com/sr320/fun-gen
 draft: [on GoogleDocs](https://docs.google.com/document/d/1X59r-i-KMeX2g86-kKXurhZRWxwWOBxCesD46teWBrA/edit)        
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
+---
+
+6) **Differential response to stress in _Ostrea lurida_ (Carpenter 1864) as indicated by GENE EXPRESSION**    
+repo-URL: https://github.com/RobertsLab/paper-Olurida-gene  
+draft:  (see repo)      
+preprint:  https://peerj.com/preprints/1595/  
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   
+Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing)         
 
 
 
@@ -87,14 +95,6 @@ repo-URL: https://github.com/hputnam/project_juvenile_geoduck_OA
 draft: [authorea](https://www.authorea.com/users/73479/articles/117835/_show_article)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
----
-
-6) **Differential response to stress in _Ostrea lurida_ (Carpenter 1864) as indicated by GENE EXPRESSION**    
-repo-URL: https://github.com/RobertsLab/paper-Olurida-gene  
-draft:  (see repo)      
-preprint:  https://peerj.com/preprints/1595/  
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)   
-Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing)         
 
 
 ---
