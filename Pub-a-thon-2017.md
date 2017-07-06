@@ -19,8 +19,18 @@ Journal: Journal of Shellfish Research
 16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
 Journal: Fisheries Oceanography
+
 ---
 
+9) **Coral Epi RAD** (Jay)     
+repo-URL: https://github.com/jldimond/Branching-Porites    
+preprint: http://biorxiv.org/content/early/2017/03/22/119156     
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)    
+Journal: Molecular Ecology
+
+
+
+---
 
 1) **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation** (Emma)    
 repo-URL:https://github.com/sr320/supp-geoduck-proteomics     
@@ -39,12 +49,6 @@ preprint: https://peerj.com/preprints/704/
 
 
 
----
-
-9) **Coral Epi RAD** (Jay)     
-repo-URL: https://github.com/jldimond/Branching-Porites    
-preprint: http://biorxiv.org/content/early/2017/03/22/119156     
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 ---
 
