@@ -90,7 +90,7 @@ Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92IC
 4) **Puget Sound Oly Larval Performance**  
 repo-URL: https://github.com/ksil91/PS-Oly-Larvae-Growth  
 draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing)      
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg) - F1000
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg) - Paperpile
 
 ---
 
