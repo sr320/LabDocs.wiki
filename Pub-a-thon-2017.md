@@ -146,7 +146,7 @@ draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDa
 11) **Oyster Hatchery Larvae Proteomics** (Rhonda)      
 repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae  
 draft: [2016 Google Doc](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRbyfmFUEQoyLej-O5a978/edit?usp=sharing)    
-draft: [2015 Google Doc](https://docs.google.com/document/d/11AjYtMvMImLUVDKnwy8aFNsGbKDVZWfSP8DNiUE1IOE/edit?usp=sharing) 
+draft: [2015 Google Doc](https://docs.google.com/document/d/11AjYtMvMImLUVDKnwy8aFNsGbKDVZWfSP8DNiUE1IOE/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 
 ---
