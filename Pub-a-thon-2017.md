@@ -36,7 +36,8 @@ Journal: Molecular Ecology
 repo-URL:https://github.com/sr320/supp-geoduck-proteomics     
 draft:         
 preprint: https://doi.org/10.1101/094615   
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
+Journal of Proteome Research 
 
 ---
 
@@ -174,4 +175,3 @@ repo-URL:
 draft:    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
 ---
-
