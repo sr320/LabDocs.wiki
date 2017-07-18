@@ -175,3 +175,9 @@ repo-URL:
 draft:    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
 ---
+
+21) **Oyster Reproduction  / Genetics and Epigenetics**    
+repo-URL:    
+draft: [googledoc](https://docs.google.com/document/d/1DdXcX2yvFB89unKV2nFdXAwYnq4cOUz5OdmsHLkYXL0/edit)   
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
+   
