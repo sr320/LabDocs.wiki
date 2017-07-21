@@ -32,11 +32,9 @@ This option is used if you want to select targets that are differentially expres
 1. Export Skyline report using "SkylinetoMSstats" setting on Roberts Lab Windows machine.
 2. Install MSstats
 
----
-source("http://bioconductor.org/biocLite.R")
-biocLite("MSstats")
-library(MSstats)
----
+    source("http://bioconductor.org/biocLite.R")
+    biocLite("MSstats")
+    library(MSstats)
 
 3. Import data and process using `SkylinetoMSstatsFormat`
   - Can use default settings, which include UseUniquePeptide = TRUE
