@@ -32,9 +32,11 @@ This option is used if you want to select targets that are differentially expres
 1. Export Skyline report using "SkylinetoMSstats" setting on Roberts Lab Windows machine.
 2. Install MSstats
 
-    source("http://bioconductor.org/biocLite.R")
-    biocLite("MSstats")
-    library(MSstats)
+```
+source("http://bioconductor.org/biocLite.R")
+biocLite("MSstats")
+library(MSstats)
+```
 
 3. Import data and process using `SkylinetoMSstatsFormat`
   - Can use default settings, which include UseUniquePeptide = TRUE
@@ -70,6 +72,9 @@ SRM targets must be high-quality peaks, with data present for each sample from t
     - There are greater than five transitions per peptide, and it is one of the lower quality or lower abundance transitions
 3. [Modify peak boundaries](https://github.com/sr320/LabDocs/wiki/DIA-data-Analyses#step-5b-spot-check-peptides) if needed.
 4. Filter down list until there are 150 transition targets, including QC peptides.
-5. When finished, export the target transitions using File >> Export, select "Transition List". Save the file as a .csv
+5. When finished, export the target transitions using File >> Export, select "Transition List". Under "Instrument Type" specify the type of mass spectrometer you will use. Save the file as a .csv
 
+<img width="485" alt="screen shot 2017-07-21 at 10 59 24 am" src="https://user-images.githubusercontent.com/22335838/28476130-b6199a4a-6e03-11e7-977a-b196388a00a3.png">
+
+<img width="343" alt="screen shot 2017-07-21 at 10 59 18 am" src="https://user-images.githubusercontent.com/22335838/28476131-b755319e-6e03-11e7-80d4-d8b7c56213c7.png">
 
