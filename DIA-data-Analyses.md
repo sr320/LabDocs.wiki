@@ -15,7 +15,12 @@ This wiki is based partly on the following [Evernote entry](https://www.evernote
 Note: this might be a little less intuitive than the [DDA pipeline](https://github.com/sr320/LabDocs/wiki/DDA-data-Analyses). Additionally, the pipeline relies on Windows-based programs.
 
 ---
-## Step 1a. Convert Raw files with MSConvert (No demultiplexing)
+
+## Step 1: Convert RAW files
+
+Based on data collection methods, you will choose either Step 1a OR Step 1b.
+
+### Step 1a. Convert Raw files with MSConvert (No demultiplexing)
 Output files from a mass spectrometer are in the .raw format, but PECAN requires demultiplexed .mzML files. [MSConvert](http://proteowizard.sourceforge.net/tools.shtml) is a GUI used to generate these files with the appropriate centroid peaks using 64-bit and zlib compression. However, demultiplexing has not been incorporated into the GUI so if you are demultiplexing you must use command line (see Step 1b).
 
 Below are the settings required for MSConvert in the GUI:
@@ -24,7 +29,7 @@ Below are the settings required for MSConvert in the GUI:
 
 Note that these setting [might vary](https://github.com/sr320/LabDocs/issues/486) based on version.
 
-## Step 1b. Convert Raw files with MSConvert (With demultiplexing)
+### Step 1b. Convert Raw files with MSConvert (With demultiplexing)
 
 If data were collected with overlapping m/z windows, they need to be demultiplexed. This allows us to parse out peptide abundance data from each individual window. Demultiplexing requires use of the MSConvert command line interface. Before demultiplexing, check for any irregularities in the isolation scheme that will require additional arguments (one example of such a case is found [here](https://github.com/RobertsLab/project-oyster-oa/blob/master/notebooks/2017-04-12-Demultiplex-Raw-Files.ipynb)).
 
@@ -140,6 +145,8 @@ When `pecanpie` is done running, navigate to the `pecan2blib` folder within your
 
 The .blib file you create will be used in the Skyline workflow (see below).
 
+---
+
 ## Step 4: Add files to Skyline
 
 The workflow below was adapted from [these tutorial slides](https://github.com/RobertsLab/project-pacific.oyster-larvae/blob/master/Skyline-example-files-ETS.sky/slides01.pdf).
@@ -249,7 +256,9 @@ Then, go to View >> Results Grid and add Condition and BioReplicate information.
 
 ![4](https://user-images.githubusercontent.com/22335838/27007797-8b538d34-4e14-11e7-88ad-921b7b4f009d.png)
 
-## Step 5: Obtain a general error rate
+---
+
+## Step 5: Within-Skyline Analyses
 
 ### Step 5a: Check that all QC peptides are chosen correctly
 
