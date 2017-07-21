@@ -37,7 +37,7 @@ repo-URL:https://github.com/sr320/supp-geoduck-proteomics
 draft:         
 preprint: https://doi.org/10.1101/094615   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
-Journal of Proteome Research 
+Journal: Journal of Proteome Research 
 
 ---
 
@@ -46,8 +46,8 @@ Journal of Proteome Research
 repo-URL: https://github.com/RobertsLab/OluridaSurvey2014     
 draft:     
 preprint: https://peerj.com/preprints/704/    
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
-
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)       
+Journal: Marine Ecology
 
 
 
