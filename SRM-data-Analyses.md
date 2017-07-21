@@ -70,6 +70,19 @@ SRM targets must be high-quality peaks, with data present for each sample from t
   - Remove a transition if
     - There is not a clear, single peak in both technical replicates collected in DIA
     - There are greater than five transitions per peptide, and it is one of the lower quality or lower abundance transitions
+
+An example of an ideal peak:
+
+![ideal](https://user-images.githubusercontent.com/22335838/28181239-bfa598b8-67bc-11e7-9d2e-2c9ac7f3ba57.png)
+
+An example of peak interference that indicates the peptide should be deleted:
+
+![noisy peptide](https://user-images.githubusercontent.com/22335838/28151874-3384909c-6752-11e7-8c5f-aedacc1669f8.png)
+
+An example of a noisy transition (highlighted in red) that should be deleted:
+
+![noisy transition](https://user-images.githubusercontent.com/22335838/28181196-91d0eeba-67bc-11e7-976a-2716159a9e58.png)
+
 3. [Modify peak boundaries](https://github.com/sr320/LabDocs/wiki/DIA-data-Analyses#step-5b-spot-check-peptides) if needed.
 4. Filter down list until there are 150 transition targets, including QC peptides.
 5. When finished, export the target transitions using File >> Export, select "Transition List". Under "Instrument Type" specify the type of mass spectrometer you will use. Save the file as a .csv
