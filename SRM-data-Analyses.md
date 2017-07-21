@@ -78,3 +78,4 @@ SRM targets must be high-quality peaks, with data present for each sample from t
 
 <img width="343" alt="screen shot 2017-07-21 at 10 59 18 am" src="https://user-images.githubusercontent.com/22335838/28476131-b755319e-6e03-11e7-80d4-d8b7c56213c7.png">
 
+## Analyze data
