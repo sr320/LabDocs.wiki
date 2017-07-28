@@ -59,9 +59,10 @@ draft repo-URL: https://github.com/kubu4/paper_oly_gbs
 draft: https://www.authorea.com/users/4974/articles/149442   
 preprint (Overleaf): https://www.overleaf.com/read/mqbbvmwxhncg   
 preprint (PDF): https://osf.io/cdj7m/    
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
 [_Status Details_](http://mts-scidata.nature.com/cgi-bin/main.plex?el=A2CZ2BFyT5B2WFw3F7A9ftdYh1mFxh7hifAvvIkSd1qQZ)   
 Review Response: [on GoogleDocs](https://docs.google.com/document/d/10opU5XFNcTvRuRPdF9RyJ4Rb450-xFbdeYcZo-y4Wuk/edit?usp=sharing)
+Journal: Scientific Data
 ---
 
 17) **Aquaculture and Epigenetics**  
