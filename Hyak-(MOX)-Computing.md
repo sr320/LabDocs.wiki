@@ -4,6 +4,8 @@
 
 - [Official Hyak MOX How-To](https://wiki.cac.washington.edu/display/hyakusers/Hyak_mox_HOWTO)
 
+- [Sean's Notes](https://github.com/seanb80/seanb80.github.io/wiki)
+
 #### Before proceeding, you'll need two things:
 1. [Request a security token from UW IT](https://itconnect.uw.edu/service/authentication/) - This will take a few days.
 2. Contact Sean Bennett to add you as a user to the ```srlab``` Hyak (MOX) group.
