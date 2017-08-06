@@ -85,8 +85,13 @@ preprint:  https://peerj.com/preprints/1595/
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   
 Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing)         
 
+---
 
-
+21) **Oyster Reproduction  / Genetics and Epigenetics**    
+repo-URL:    
+draft: [googledoc](https://docs.google.com/document/d/1DdXcX2yvFB89unKV2nFdXAwYnq4cOUz5OdmsHLkYXL0/edit)   
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   
+   
 
 ---
 4) **Puget Sound Oly Larval Performance**  
@@ -177,8 +182,3 @@ draft:
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
 ---
 
-21) **Oyster Reproduction  / Genetics and Epigenetics**    
-repo-URL:    
-draft: [googledoc](https://docs.google.com/document/d/1DdXcX2yvFB89unKV2nFdXAwYnq4cOUz5OdmsHLkYXL0/edit)   
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
-   
