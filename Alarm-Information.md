@@ -2,7 +2,7 @@ Description of active alarms in the lab, how to configure, and what phone calls 
 
 
 #Alarm: Sensaphone Model 1104
-User Manual [here](http://www.sensaphone.com/legacy-products/1104Manual.pdf)
+User Manual [here](https://github.com/sr320/LabDocs/blob/master/equipment_manuals/sensaphone_1104_manual_20170807.pdf)
 
 Incoming Phone Number: 1-206-685-7806
 >This allows for you to call the alarm and receive updates on connected alarms, as well as listen to what is happening
