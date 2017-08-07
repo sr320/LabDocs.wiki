@@ -1,7 +1,7 @@
 Description of active alarms in the lab, how to configure, and what phone calls mean.
 
 
-#Alarm: Sensaphone Model 1104
+# Alarm: Sensaphone Model 1104
 User Manual [here](https://github.com/sr320/LabDocs/blob/master/equipment_manuals/sensaphone_1104_manual_20170807.pdf)
 
 Incoming Phone Number: 1-206-685-7806
@@ -16,12 +16,12 @@ Current numbers programmed to be called in the event of an alarm state:
 
 Alarms:
 - 1: Temperature sensor for ambient temperature inside of room.
-- 2: Power on/off sensor for power being supplied to freezer 1
-- 3: Power on/off sensor for power being supplied to freezer 2
+- 2: Normally closed trigger for -80C VWR freezer (Roberts Lab)
+- 3: Normally closed trigger for -80C Revco freezer (formerly Horner-Devine Lab)
 - 4: Not hooked to anything.
 
 Alarm meaning and acknowledgement: 
->The alarm indicates only lack of power being supplied to freezer 1. To acknowledge receipt of the alarm, press "555" at any >time during the recorded message. This only acknowledges receipt, the alarm condition still exists.
+>When an alarm is triggered, the temperature on either freezer has risen above the set point temperature. To acknowledge receipt of the alarm, press "555" at any >time during the recorded message. This only acknowledges receipt, the alarm condition still exists.
 
 Alarm sequence:
 >Currently, When the power goes off, Alarm 2 waits 10 minutes, then issues an alarm status. It then waits 5 further minutes >to begin calling numbers on the list. There is a 1 minute pause between phone number calls. Upshot: We currently do not >know of a power outage until a minimum of 15 minutes after it happens.
