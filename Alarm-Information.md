@@ -8,7 +8,7 @@ Sensaphone Phone Number: 1-206-685-7806
 >This allows for you to call the alarm and receive updates on connected alarms, as well as listen to what is happening
 >inside of the room for 15 seconds.
 
-Current numbers programmed to be called in the event of an alarm state:
+Alarm call list:
 - 1: 206-866-5141 : Steven
 - 2: Sam
 - 3: 206-914-3735 :
