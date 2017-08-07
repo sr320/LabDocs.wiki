@@ -4,7 +4,7 @@ Description of active alarms in the lab, how to configure, and what phone calls 
 # Alarm: Sensaphone Model 1104
 User Manual [here](https://github.com/sr320/LabDocs/blob/master/equipment_manuals/sensaphone_1104_manual_20170807.pdf)
 
-Incoming Phone Number: 1-206-685-7806
+Sensaphone Phone Number: 1-206-685-7806
 >This allows for you to call the alarm and receive updates on connected alarms, as well as listen to what is happening
 >inside of the room for 15 seconds.
 
@@ -20,13 +20,13 @@ Alarms:
 - 3: Normally closed trigger for -80C Revco freezer (formerly Horner-Devine Lab)
 - 4: Not hooked to anything.
 
-Alarm meaning and acknowledgement: 
->When an alarm is triggered, the temperature on either freezer has risen above the set point temperature. To acknowledge receipt of the alarm, press "555" at any >time during the recorded message. This only acknowledges receipt, the alarm condition still exists.
 
-Alarm sequence:
->Currently, When the power goes off, Alarm 2 waits 10 minutes, then issues an alarm status. It then waits 5 further minutes >to begin calling numbers on the list. There is a 1 minute pause between phone number calls. Upshot: We currently do not >know of a power outage until a minimum of 15 minutes after it happens.
+Temperature alarm sequence:
 
-To add/change phone numbers (The sensaphone can hold 4 phone numbers):
+Power outage alarm sequence:
+>When the power goes off, Sensaphone waits 10 minutes, then issues an alarm status. It then waits 5 additional minutes to begin calling numbers on the list. There is a 1 minute pause between phone number calls.
+
+To add/change phone numbers (The Sensaphone can hold 4 phone numbers):
 - Press Set
 - Press Phone Number
 - Press Number on number pad corresponding to number you would like to change
@@ -34,7 +34,9 @@ To add/change phone numbers (The sensaphone can hold 4 phone numbers):
 - Press Enter
 - Sensaphone should respond with "Enter" if number updated correctly.
 
-VWR Fridge Alarm set points: -60* High, -90* Low.
+VWR alarm set points: -60* High, -90* Low.
+
+Revco alarm set point: 
 
 ---
 
