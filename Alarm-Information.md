@@ -40,7 +40,7 @@ Revco alarm set point:
 
 ---
 
-#Alarm: Avtech
+# Alarm: Avtech
 
 Alarms:
 - 1: FTR-209 Freezer [High Alarm: 5, Low Alarm: -50]
