@@ -1,69 +1,10 @@
 ### This page list all the major products in Pub-a-thon 2017.
 
 
-* [Video Recording of Pub-a-thon Events! 🍺 ](https://www.youtube.com/playlist?list=PLLDVqNxOKWsRXl3dLq-8sZRBppaWugEQh)
-
 * [G+ Discussions](https://plus.google.com/u/0/communities/113620706114893538778/stream/81bc1d79-28e5-4233-a509-6044a51bba4d)
 ***
 
 
-
-2) **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters** (Megan)   
-repo-URL:  
-draft:[google doc](https://docs.google.com/document/d/1AyY6LKe9PRfMd6eplD_c-JDqcoZlj_IdOZ5FGLp5NmI/edit?disco=AAAAAn46GVY)     
-preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0      
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
-Journal: Journal of Shellfish Research
----
-
-16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
-Journal: Fisheries Oceanography
-
----
-
-9) **Coral Epi RAD** (Jay)     
-repo-URL: https://github.com/jldimond/Branching-Porites    
-preprint: http://biorxiv.org/content/early/2017/03/22/119156     
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)    
-Journal: Molecular Ecology
-
-
-
----
-
-1) **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation** (Emma)    
-repo-URL:https://github.com/sr320/supp-geoduck-proteomics     
-draft:         
-preprint: https://doi.org/10.1101/094615   
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
-Journal: Journal of Proteome Research 
-
----
-
-
-3) **Evidence of Ostrea lurida (Carpenter 1864) population structure in Puget Sound, WA**    
-repo-URL: https://github.com/RobertsLab/OluridaSurvey2014     
-draft:     
-preprint: https://peerj.com/preprints/704/    
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)       
-Journal: Marine Ecology
-
-
-
----
-
-7) **Oly GBS** (Sam)    
-data records repo-URL: https://osf.io/j8rc2/    
-draft repo-URL: https://github.com/kubu4/paper_oly_gbs     
-draft: https://www.authorea.com/users/4974/articles/149442   
-preprint (Overleaf): https://www.overleaf.com/read/mqbbvmwxhncg   
-preprint (PDF): https://osf.io/cdj7m/    
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
-[_Status Details_](http://mts-scidata.nature.com/cgi-bin/main.plex?el=A2CZ2BFyT5B2WFw3F7A9ftdYh1mFxh7hifAvvIkSd1qQZ)   
-Review Response: [on GoogleDocs](https://docs.google.com/document/d/10opU5XFNcTvRuRPdF9RyJ4Rb450-xFbdeYcZo-y4Wuk/edit?usp=sharing)           
-Journal: Scientific Data
----
 
 17) **Aquaculture and Epigenetics**  
 Repo-URL:         
@@ -181,3 +122,62 @@ repo-URL:
 draft:    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
 ---
+
+
+2) **A non-lethal, field-based anesthesia protocol for sampling the mantle cavity of Olympia oysters** (Megan)   
+repo-URL:  
+draft:[google doc](https://docs.google.com/document/d/1AyY6LKe9PRfMd6eplD_c-JDqcoZlj_IdOZ5FGLp5NmI/edit?disco=AAAAAn46GVY)     
+preprint: https://www.dropbox.com/s/dfwtw8e2s2ix6zf/AnesthesiaPaper_v87.docx?dl=0      
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
+Journal: Journal of Shellfish Research
+---
+
+16) **What goes up must come down: Diel vertical migration in the deepwater sablefish (Anoplopoma fimbria) revealed by satellite popup tags**    
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
+Journal: Fisheries Oceanography
+
+---
+
+9) **Coral Epi RAD** (Jay)     
+repo-URL: https://github.com/jldimond/Branching-Porites    
+preprint: http://biorxiv.org/content/early/2017/03/22/119156     
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)    
+Journal: Molecular Ecology
+
+
+
+---
+
+1) **Integrating discovery-driven proteomics and selected reaction monitoring to develop a non-invasive assay for geoduck reproductive maturation** (Emma)    
+repo-URL:https://github.com/sr320/supp-geoduck-proteomics     
+draft:         
+preprint: https://doi.org/10.1101/094615   
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
+Journal: Journal of Proteome Research 
+
+---
+
+
+3) **Evidence of Ostrea lurida (Carpenter 1864) population structure in Puget Sound, WA**    
+repo-URL: https://github.com/RobertsLab/OluridaSurvey2014     
+draft:     
+preprint: https://peerj.com/preprints/704/    
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)       
+Journal: Marine Ecology
+
+
+
+---
+
+7) **Oly GBS** (Sam)    
+data records repo-URL: https://osf.io/j8rc2/    
+draft repo-URL: https://github.com/kubu4/paper_oly_gbs     
+draft: https://www.authorea.com/users/4974/articles/149442   
+preprint (Overleaf): https://www.overleaf.com/read/mqbbvmwxhncg   
+preprint (PDF): https://osf.io/cdj7m/    
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
+[_Status Details_](http://mts-scidata.nature.com/cgi-bin/main.plex?el=A2CZ2BFyT5B2WFw3F7A9ftdYh1mFxh7hifAvvIkSd1qQZ)   
+Review Response: [on GoogleDocs](https://docs.google.com/document/d/10opU5XFNcTvRuRPdF9RyJ4Rb450-xFbdeYcZo-y4Wuk/edit?usp=sharing)           
+Journal: Scientific Data
+---
+
