@@ -26,7 +26,7 @@ Journal: JSR
 repo-URL: https://github.com/RobertsLab/paper-Olurida-gene  
 draft:  (see repo)      
 preprint:  https://peerj.com/preprints/1595/  
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  
 Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing)         
 
 ---
@@ -96,11 +96,20 @@ draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDa
 ---
 
 
-11) **Oyster Hatchery Larvae Proteomics** (Rhonda)      
+11) **Oyster Hatchery 2015 Proteomics** 
 repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae  
-draft: [2016 Google Doc](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRbyfmFUEQoyLej-O5a978/edit?usp=sharing)    
 draft: [2015 Google Doc](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)    
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+
+---
+
+22) **Oyster Hatchery 2016 Proteomics**     
+repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae      
+draft: [2016 Google Doc](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRbyfmFUEQoyLej-O5a978/edit?usp=sharing)      
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)        
+
+
 
 ---
 
