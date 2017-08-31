@@ -98,6 +98,14 @@ draft: [2015 Google Doc](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--
 
 
 ---
+23) **Geoduck OA Larval Proteomics** Jose     
+repo-URL:      
+draft: [GoogleDoc]()     
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)   
+
+
+
+---
 
 20) **Assessment of Toxicant Impact to Coho Salmon using a Novel Toxicogenetic Biomarker Assay**    
 Repo-URL:         
