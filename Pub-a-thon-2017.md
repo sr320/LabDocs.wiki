@@ -63,11 +63,6 @@ repo-URL: https://osf.io/3xf6m/
 
 
 
-20) **Assessment of Toxicant Impact to Coho Salmon using a Novel Toxicogenetic Biomarker Assay**    
-Repo-URL:         
-draft: [on GoogleDocs](https://docs.google.com/document/d/1Ps1UaSti5rUu2H872yqvCADLZ0gKcLpLraBuPznzv0E/edit?usp=sharing)        
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
-
 
 ---
 
@@ -100,6 +95,16 @@ draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDa
 repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae  
 draft: [2015 Google Doc](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+
+---
+
+20) **Assessment of Toxicant Impact to Coho Salmon using a Novel Toxicogenetic Biomarker Assay**    
+Repo-URL:         
+draft: [on GoogleDocs](https://docs.google.com/document/d/1Ps1UaSti5rUu2H872yqvCADLZ0gKcLpLraBuPznzv0E/edit?usp=sharing)        
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)   
+
+
 
 
 ---
