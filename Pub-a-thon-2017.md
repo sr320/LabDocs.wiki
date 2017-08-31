@@ -8,14 +8,17 @@
 
 17) **Aquaculture and Epigenetics**  
 Repo-URL:         
-draft: [on GoogleDocs](https://docs.google.com/document/d/1sd-ziA7ZpxLXzLGe4TwXBfRFQYsCOfWlGQy679SiFCM/edit)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+draft: [on GoogleDocs](https://docs.google.com/document/d/1sd-ziA7ZpxLXzLGe4TwXBfRFQYsCOfWlGQy679SiFCM/edit)      
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+Journal 1: NOAA Technical Note
+Journal 2: PeerJ     
 
 ---
 19) **Shellfish Functional Genomics**    
 Repo-URL: https://github.com/sr320/fun-gen              
 draft: [on GoogleDocs](https://docs.google.com/document/d/1X59r-i-KMeX2g86-kKXurhZRWxwWOBxCesD46teWBrA/edit)        
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+Journal: JSR   
 
 ---
 
