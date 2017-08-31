@@ -86,7 +86,7 @@ draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDa
 ---
 
 
-11) **Oyster Hatchery 2015 Proteomics** 
+11) **Oyster Hatchery 2015 Proteomics**      
 repo-URL: https://github.com/RobertsLab/project-pacific.oyster-larvae  
 draft: [2015 Google Doc](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
