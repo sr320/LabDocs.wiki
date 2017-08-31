@@ -62,11 +62,6 @@ repo-URL: https://osf.io/3xf6m/
 ---
 
 
-
-
----
-
-
 13) **Oly paper Megan** (Megan)       
 repo-URL: https://github.com/MeganHintz/Paper---Oly-fingerprinting       
 draft: [google-doc](https://docs.google.com/a/uw.edu/document/d/1WTC7KaU6UBgPzTA1deSVzFE_qfVY8Kf7UuDEMqPVKPk/edit?usp=sharing)    
