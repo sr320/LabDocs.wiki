@@ -10,7 +10,7 @@
 Repo-URL:         
 draft: [on GoogleDocs](https://docs.google.com/document/d/1sd-ziA7ZpxLXzLGe4TwXBfRFQYsCOfWlGQy679SiFCM/edit)      
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
-Journal 1: NOAA Technical Note
+Journal 1: NOAA Technical Note      
 Journal 2: PeerJ     
 
 ---
