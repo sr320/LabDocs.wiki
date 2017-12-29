@@ -9,7 +9,7 @@
 17) **Aquaculture and Epigenetics**  
 Repo-URL:         
 draft: [on GoogleDocs](https://docs.google.com/document/d/1sd-ziA7ZpxLXzLGe4TwXBfRFQYsCOfWlGQy679SiFCM/edit)      
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)       
 Journal 1: NOAA Technical Note      
 Journal 2: PeerJ     
 Response to Reviews: [on GoogleDocs](https://docs.google.com/document/d/1_X4R0OeuEfeAhyMMqQ78kryLQIlsazKba8sA0JuRtqU/edit)    
@@ -28,7 +28,7 @@ Journal: JSR
 repo-URL: https://github.com/RobertsLab/paper-Olurida-gene  
 draft:  (see repo)      
 preprint:  https://peerj.com/preprints/1595/  
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)       
 Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92ICOIL8FFilFW6O-aqQLSz0K-j0tXn1Q/edit?usp=sharing)         
 
 ---
@@ -36,7 +36,7 @@ Review Response: [GoogleDocs](https://docs.google.com/document/d/1oP-X0rByes92IC
 21) **Oyster Reproduction  / Genetics and Epigenetics**    
 repo-URL:    
 draft: [googledoc](https://docs.google.com/document/d/1DdXcX2yvFB89unKV2nFdXAwYnq4cOUz5OdmsHLkYXL0/edit)   
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)      
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)       
 Submission - Book Chapter    
    
 
